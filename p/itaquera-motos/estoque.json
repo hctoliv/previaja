@@ -1,0 +1,386 @@
+{
+ "total": 198,
+ "marcas": {
+  "Dafra": 2,
+  "Haojue": 2,
+  "Honda": 106,
+  "Suzuki": 7,
+  "Yamaha": 81
+ },
+ "modelos": [
+  {
+   "cod": "CG 160",
+   "nome": "CG 160",
+   "qtd": 30,
+   "marca": "Honda",
+   "tipo": "Street"
+  },
+  {
+   "cod": "NMAX 160",
+   "nome": "NMAX 160",
+   "qtd": 25,
+   "marca": "Yamaha",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "CG 150",
+   "nome": "CG 150",
+   "qtd": 17,
+   "marca": "Honda",
+   "tipo": "Street"
+  },
+  {
+   "cod": "YBR",
+   "nome": "YBR",
+   "qtd": 16,
+   "marca": "Yamaha",
+   "tipo": "Street"
+  },
+  {
+   "cod": "ELITE 125",
+   "nome": "Elite 125",
+   "qtd": 10,
+   "marca": "Honda",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "XTZ",
+   "nome": "XTZ",
+   "qtd": 10,
+   "marca": "Yamaha",
+   "tipo": "Trail"
+  },
+  {
+   "cod": "PCX 150",
+   "nome": "PCX 150",
+   "qtd": 9,
+   "marca": "Honda",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "CG 125",
+   "nome": "CG 125",
+   "qtd": 8,
+   "marca": "Honda",
+   "tipo": "Street"
+  },
+  {
+   "cod": "FAZER FZ25",
+   "nome": "Fazer FZ25",
+   "qtd": 8,
+   "marca": "Yamaha",
+   "tipo": "Street"
+  },
+  {
+   "cod": "YS",
+   "nome": "YS Fazer",
+   "qtd": 8,
+   "marca": "Yamaha",
+   "tipo": "Street"
+  },
+  {
+   "cod": "NEO",
+   "nome": "Neo",
+   "qtd": 7,
+   "marca": "Yamaha",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "BIZ",
+   "nome": "Biz",
+   "qtd": 6,
+   "marca": "Honda",
+   "tipo": "Cub"
+  },
+  {
+   "cod": "CB 300R",
+   "nome": "CB 300R",
+   "qtd": 5,
+   "marca": "Honda",
+   "tipo": "Street"
+  },
+  {
+   "cod": "ADV 150",
+   "nome": "ADV 150",
+   "qtd": 4,
+   "marca": "Honda",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "FLUO 125",
+   "nome": "Fluo 125",
+   "qtd": 4,
+   "marca": "Yamaha",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "BURGMAN",
+   "nome": "Burgman",
+   "qtd": 3,
+   "marca": "Suzuki",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "CBX 250 TWISTER",
+   "nome": "CBX 250 Twister",
+   "qtd": 3,
+   "marca": "Honda",
+   "tipo": "Street"
+  },
+  {
+   "cod": "EN",
+   "nome": "EN",
+   "qtd": 3,
+   "marca": "Suzuki",
+   "tipo": "Street"
+  },
+  {
+   "cod": "NXR 150 BROS",
+   "nome": "Bros 150",
+   "qtd": 3,
+   "marca": "Honda",
+   "tipo": "Trail"
+  },
+  {
+   "cod": "LEAD 110",
+   "nome": "Lead 110",
+   "qtd": 2,
+   "marca": "Honda",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "XRE 190",
+   "nome": "XRE 190",
+   "qtd": 2,
+   "marca": "Honda",
+   "tipo": "Trail"
+  },
+  {
+   "cod": "XRE 300",
+   "nome": "XRE 300",
+   "qtd": 2,
+   "marca": "Honda",
+   "tipo": "Trail"
+  },
+  {
+   "cod": "AXIS",
+   "nome": "Axis",
+   "qtd": 1,
+   "marca": "Yamaha",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "BROS 160",
+   "nome": "Bros 160",
+   "qtd": 1,
+   "marca": "Honda",
+   "tipo": "Trail"
+  },
+  {
+   "cod": "CITYCOM",
+   "nome": "Citycom",
+   "qtd": 1,
+   "marca": "Dafra",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "DK 150",
+   "nome": "DK 150",
+   "qtd": 1,
+   "marca": "Haojue",
+   "tipo": "Street"
+  },
+  {
+   "cod": "INTRUDER",
+   "nome": "Intruder",
+   "qtd": 1,
+   "marca": "Suzuki",
+   "tipo": "Street"
+  },
+  {
+   "cod": "MASTER RIDE",
+   "nome": "Master Ride",
+   "qtd": 1,
+   "marca": "Haojue",
+   "tipo": "Street"
+  },
+  {
+   "cod": "MT-03",
+   "nome": "MT-03",
+   "qtd": 1,
+   "marca": "Yamaha",
+   "tipo": "Street"
+  },
+  {
+   "cod": "NXR 125 BROS",
+   "nome": "Bros 125",
+   "qtd": 1,
+   "marca": "Honda",
+   "tipo": "Trail"
+  },
+  {
+   "cod": "POP 110 I",
+   "nome": "Pop 110i",
+   "qtd": 1,
+   "marca": "Honda",
+   "tipo": "Street"
+  },
+  {
+   "cod": "RIVA 150",
+   "nome": "Riva 150",
+   "qtd": 1,
+   "marca": "Dafra",
+   "tipo": "Street"
+  },
+  {
+   "cod": "SH 150I",
+   "nome": "SH 150i",
+   "qtd": 1,
+   "marca": "Honda",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "SH 300I",
+   "nome": "SH 300i",
+   "qtd": 1,
+   "marca": "Honda",
+   "tipo": "Scooter"
+  },
+  {
+   "cod": "XMAX",
+   "nome": "XMAX",
+   "qtd": 1,
+   "marca": "Yamaha",
+   "tipo": "Scooter"
+  }
+ ],
+ "ofertas": [
+  {
+   "id": "elite-2026",
+   "marca": "Honda",
+   "modelo": "Elite 125",
+   "ano": "2026",
+   "preco": "15.899,99",
+   "km": "1.900 km",
+   "tag": "Mais barata que zero",
+   "nota": "Protetor de carenagem de brinde",
+   "reel": "https://www.instagram.com/reel/DgNzamVNg-F/",
+   "img": "media/st-elite-2026.webp",
+   "clip": "media/cl-elite-2026.mp4"
+  },
+  {
+   "id": "crosser-2026",
+   "marca": "Yamaha",
+   "modelo": "Crosser 150",
+   "ano": "2026",
+   "preco": "21.399,99",
+   "km": "1.500 km",
+   "tag": "Cara de zero",
+   "reel": "https://www.instagram.com/reel/Df5VVP8hc1C/",
+   "img": "media/st-crosser-2026.webp",
+   "clip": "media/cl-crosser-2026.mp4"
+  },
+  {
+   "id": "fan150-2015",
+   "marca": "Honda",
+   "modelo": "CG 150 Fan",
+   "ano": "2015",
+   "preco": "13.499,99",
+   "tag": "Completa, rodas de liga",
+   "reel": "https://www.instagram.com/reel/DgQYQkDhj_S/",
+   "img": "media/st-fan150-2015.webp",
+   "clip": "media/cl-fan150-2015.mp4"
+  },
+  {
+   "id": "cg150-2013",
+   "marca": "Honda",
+   "modelo": "CG 150 Titan EX",
+   "ano": "2013",
+   "preco": "11.999,99",
+   "tag": "Raríssima",
+   "reel": "https://www.instagram.com/reel/DgQbcGNPtFP/",
+   "img": "media/st-cg150-2013.webp",
+   "clip": "media/cl-cg150-2013.mp4"
+  },
+  {
+   "id": "crosser-2016",
+   "marca": "Yamaha",
+   "modelo": "Crosser 150",
+   "ano": "2016",
+   "preco": "13.899,99",
+   "km": "68 mil km",
+   "tag": "Bem cuidada",
+   "reel": "https://www.instagram.com/reel/DgLc0dlpCHy/",
+   "img": "media/st-crosser-2016.webp",
+   "clip": "media/cl-crosser-2016.mp4"
+  },
+  {
+   "id": "titan150-2015",
+   "marca": "Honda",
+   "modelo": "CG 150 Titan",
+   "ano": "2015",
+   "preco": "12.999,99",
+   "tag": "Vermelha, inteira",
+   "reel": "https://www.instagram.com/itaqueramotos/",
+   "img": "media/st-titan150-2015.webp",
+   "clip": "media/cl-titan150-2015.mp4"
+  },
+  {
+   "id": "elite125-2025",
+   "marca": "Honda",
+   "modelo": "Elite 125",
+   "ano": "2025",
+   "preco": "14.899,99",
+   "km": "20 mil km",
+   "tag": "Azul",
+   "reel": "https://www.instagram.com/itaqueramotos/",
+   "img": "media/st-elite125-2025.webp",
+   "clip": "media/cl-elite125-2025.mp4"
+  },
+  {
+   "id": "elite125-2021",
+   "marca": "Honda",
+   "modelo": "Elite 125",
+   "ano": "2021",
+   "preco": "12.699,99",
+   "tag": "Preta",
+   "reel": "https://www.instagram.com/itaqueramotos/",
+   "img": "media/st-elite125-2021.webp",
+   "clip": "media/cl-elite125-2021.mp4"
+  },
+  {
+   "id": "fan125-2010",
+   "marca": "Honda",
+   "modelo": "CG 125 Fan",
+   "ano": "2010",
+   "preco": "9.399,99",
+   "tag": "Menos de 10 mil",
+   "reel": "https://www.instagram.com/reel/Df48ymXhIH5/",
+   "img": "media/st-fan125-2010.webp",
+   "clip": "media/cl-fan125-2010.mp4"
+  }
+ ],
+ "mais": [
+  {
+   "marca": "Honda",
+   "modelo": "CG 160 Titan",
+   "ano": "2024",
+   "preco": "19.499,99",
+   "reel": "https://www.instagram.com/reel/DgLM2a3pFex/"
+  },
+  {
+   "marca": "Yamaha",
+   "modelo": "Fazer 250",
+   "ano": "2024",
+   "preco": "22.499,99",
+   "reel": "https://www.instagram.com/reel/DgI4L2vOVZZ/"
+  },
+  {
+   "marca": "Honda",
+   "modelo": "NXR 150 Bros ESD",
+   "ano": "2005",
+   "preco": "9.499,99",
+   "reel": "https://www.instagram.com/reel/DgAjrDZSdIR/"
+  }
+ ]
+}
