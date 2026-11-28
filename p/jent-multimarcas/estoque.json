@@ -1,30 +1,28 @@
 {
  "atualizado": "2026-11-28",
- "loja": { "whatsapp": "5511913268587", "instagram": "jentmultimarcas" },
  "carros": [
   {
-   "id": "fiat-palio-1997",
-   "marca": "Fiat", "modelo": "Palio", "versao": "", "ano": "1997", "categoria": "Hatch",
-   "selos": ["Zeradinho", "Laudo aprovado 100%"],
-   "texto": "Palio 97 zeradinho: econômico, prático e pronto para o dia a dia.",
-   "capa": "img/palio-capa.webp", "video": "media/palio.mp4",
-   "post": "https://www.threads.com/@jentmultimarcas/post/DgPx5JOAH5R"
+   "id": "fiat-idea-2014", "marca": "Fiat", "modelo": "Idea", "versao": "Attractive 1.4", "ano": "2014",
+   "selo": "Novidade", "nota": "Roda de liga, trava elétrica, kit multimídia",
+   "cond": "Entrada de cerca de R$ 10 mil + 48x de R$ 1.300 (simulação do vídeo)",
+   "video": "media/idea.mp4", "poster": "media/idea.webp",
+   "post": "https://www.threads.com/@jentmultimarcas/post/DgFfnlOjqhj"
   },
   {
-   "id": "fiat-idea-2014",
-   "marca": "Fiat", "modelo": "Idea", "versao": "Attractive 1.4", "ano": "2014", "categoria": "Monovolume",
-   "selos": ["Espaço e conforto"],
-   "texto": "Fiat Idea Attractive 2014: espaço, conforto e praticidade para o dia a dia.",
-   "capa": "img/idea-capa.webp", "video": "",
-   "post": "https://www.threads.com/@jentmultimarcas/post/DgFfnlOjqhj"
+   "id": "fiat-palio-1997", "marca": "Fiat", "modelo": "Palio", "versao": "", "ano": "1997",
+   "selo": "Zeradinho", "nota": "Laudo cautelar aprovado 100%",
+   "cond": "Econômico, prático e pronto para o dia a dia",
+   "video": "media/palio-reel.mp4", "poster": "media/palio-reel.webp",
+   "post": "https://www.threads.com/@jentmultimarcas/post/DgPx5JOAH5R"
   }
  ],
+ "tour": { "video": "media/tour.mp4", "poster": "media/tour.webp" },
  "salao": [
   { "img": "img/loja-4.webp", "nome": "Hyundai HB20 prata" },
   { "img": "img/loja-3.webp", "nome": "Renault Sandero prata" },
-  { "img": "img/loja-2.webp", "nome": "Sedã cinza, adesivo 23" },
-  { "img": "img/loja-5.webp", "nome": "Carro branco, adesivo 26" },
+  { "img": "img/loja-2.webp", "nome": "Sedã cinza (adesivo 23)" },
+  { "img": "img/loja-5.webp", "nome": "Branco (adesivo 26)" },
   { "img": "img/loja-9.webp", "nome": "Fiat cinza na entrada" },
-  { "img": "img/loja-6.webp", "nome": "Hatch preto no salão" }
+  { "img": "img/loja-6.webp", "nome": "Hatch preto" }
  ]
 }
