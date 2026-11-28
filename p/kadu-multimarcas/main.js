@@ -6,9 +6,7 @@
   var norm = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var brl = function (v) { return v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 }); };
 
-  var nav = $('#nav'), mb = $('#menuBtn'), hdr = $('.hdr');
-  var sc = function () { hdr.classList.toggle('solid', window.scrollY > 30 || nav.classList.contains('open')); };
-  window.addEventListener('scroll', sc, { passive: true }); sc();
+  var nav = $('#nav'), mb = $('#menuBtn'); var sc = function () {};
   mb.addEventListener('click', function () { var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o); sc(); });
   $$('#nav a').forEach(function (a) { a.addEventListener('click', function () { nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); sc(); }); });
 
@@ -21,12 +19,9 @@
 
   function title(c) { return c.marca + ' ' + c.modelo + ' ' + c.versao; }
   function msg(c) { return 'Olá! Vi no site o ' + title(c) + ' ' + c.ano + ' ' + c.cor.toLowerCase() + '. Ainda está disponível? Qual o valor?'; }
-  function contact(c, cls) {
-    var out = '';
-    if (L.whatsapp) out += '<a class="btn btn-wa ' + (cls || '') + '" href="https://wa.me/' + L.whatsapp + '?text=' + encodeURIComponent(msg(c)) + '" target="_blank" rel="noopener">Chamar no WhatsApp</a>';
-    out += '<a class="btn ' + (L.whatsapp ? 'btn-g' : 'btn-r') + ' ' + (cls || '') + ' ig-ask" href="https://ig.me/m/' + L.instagram + '" target="_blank" rel="noopener" data-msg="' + esc(msg(c)) + '"><svg width="18" height="18" aria-hidden="true"><use href="#ig"/></svg>Perguntar no Instagram</a>';
-    out += '<a class="btn btn-g ' + (cls || '') + '" href="tel:' + L.telefoneLink + '"><svg width="18" height="18" aria-hidden="true"><use href="#tel"/></svg>Ligar</a>';
-    return out;
+  function contact(c) {
+    return '<a class="btn btn-wa" href="https://wa.me/' + L.whatsapp + '?text=' + encodeURIComponent(msg(c)) + '" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>' +
+      '<a class="btn btn-line btn-s ig-ask" href="https://ig.me/m/' + L.instagram + '" target="_blank" rel="noopener" data-msg="' + esc(msg(c)) + '"><svg width="18" height="18" aria-hidden="true"><use href="#ig"/></svg>Instagram</a>';
   }
   function price(c) { return c.preco ? '<span class="pr">' + brl(c.preco) + '</span>' : '<span class="pr pr-c">Preço com a loja</span>'; }
   function specs(c) {
@@ -38,7 +33,7 @@
     if (!c) return;
     $('#feature').innerHTML = '<article class="ft">' +
       '<div class="ft-ph"><button type="button" class="ft-main" data-open="' + c.id + '" aria-label="Ver as ' + c.fotos.length + ' fotos do ' + esc(title(c)) + '"><img src="' + c.fotos[0] + '" alt="' + esc(title(c) + ' ' + c.ano + ' ' + c.cor + ', ' + c.legendas[0]) + '" width="900" height="1200"><span class="ft-n">' + c.fotos.length + ' fotos</span></button>' +
-      '<div class="ft-mini">' + [3, 6, 7].map(function (i) { return '<button type="button" data-open="' + c.id + '" data-i="' + i + '"><img src="' + c.fotos[i].replace('.webp', '-t.webp') + '" alt="' + esc(c.legendas[i]) + '" loading="lazy" width="360" height="480"></button>'; }).join('') + '</div></div>' +
+      '<div class="ft-mini">' + [3, 6, 7, 8].map(function (i) { return '<button type="button" data-open="' + c.id + '" data-i="' + i + '"><img src="' + c.fotos[i].replace('.webp', '-t.webp') + '" alt="' + esc(c.legendas[i]) + '" loading="lazy" width="360" height="480"></button>'; }).join('') + '</div></div>' +
       '<div class="ft-tx"><div class="selos">' + c.selos.map(function (s) { return '<span>' + esc(s) + '</span>'; }).join('') + '</div>' +
       '<p class="mk">' + esc(c.marca) + '</p><h3>' + esc(c.modelo) + ' <em>' + esc(c.versao) + '</em></h3>' +
       '<p class="yr">' + c.ano + ' · ' + esc(c.cor) + '</p><dl class="spec">' + specs(c) + '</dl>' +
@@ -48,32 +43,27 @@
   }
 
   function filters() {
-    var cats = {}, marcas = {}, camb = {};
-    CARS.forEach(function (c) { cats[c.categoria] = (cats[c.categoria] || 0) + 1; marcas[c.marca] = (marcas[c.marca] || 0) + 1; camb[c.cambio] = (camb[c.cambio] || 0) + 1; });
-    var all = ['Hatch', 'Sedã', 'SUV', 'Picape', 'Utilitário'];
-    $('#fCat').innerHTML = '<button type="button" class="chip" data-v="" aria-pressed="true">Todos <small>' + CARS.length + '</small></button>' +
-      all.concat(Object.keys(cats).filter(function (k) { return all.indexOf(k) < 0; })).map(function (k) {
-        return '<button type="button" class="chip" data-v="' + esc(k) + '" aria-pressed="false"' + (cats[k] ? '' : ' disabled') + '>' + esc(k) + ' <small>' + (cats[k] || 0) + '</small></button>';
-      }).join('');
-    $('#fMarca').innerHTML = '<option value="">Todas as marcas</option>' + Object.keys(marcas).sort().map(function (k) { return '<option>' + esc(k) + '</option>'; }).join('');
+    var rest = CARS.slice(1); if (!rest.length) return;
+    $('#moreCars').hidden = false;
+    var cats = {}, camb = {};
+    rest.forEach(function (c) { cats[c.categoria] = (cats[c.categoria] || 0) + 1; camb[c.cambio] = (camb[c.cambio] || 0) + 1; });
+    $('#fCat').innerHTML = '<button type="button" class="chip" data-v="" aria-pressed="true">Todos</button>' + Object.keys(cats).sort().map(function (k) { return '<button type="button" class="chip" data-v="' + esc(k) + '" aria-pressed="false">' + esc(k) + ' (' + cats[k] + ')</button>'; }).join('');
     $('#fCambio').innerHTML = '<option value="">Manual e automático</option>' + Object.keys(camb).sort().map(function (k) { return '<option>' + esc(k) + '</option>'; }).join('');
-    $('#fCat').addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (!b || b.disabled) return; st.cat = b.dataset.v; render(); });
-    $('#fMarca').addEventListener('change', function () { st.marca = this.value; render(); });
+    $('#fCat').addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (!b) return; st.cat = b.dataset.v; render(); });
     $('#fCambio').addEventListener('change', function () { st.cambio = this.value; render(); });
-    $('#fOrd').addEventListener('change', function () { st.ord = this.value; render(); });
     $('#q').addEventListener('input', function () { st.q = this.value.trim(); render(); });
   }
-
   function render() {
+    var rest = CARS.slice(1); if (!rest.length) return;
     $$('#fCat .chip').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === st.cat); });
     var q = norm(st.q).split(/\s+/).filter(Boolean);
-    var R = CARS.filter(function (c) {
-      if (st.cat && c.categoria !== st.cat) return false; if (st.marca && c.marca !== st.marca) return false; if (st.cambio && c.cambio !== st.cambio) return false;
+    var R = rest.filter(function (c) {
+      if (st.cat && c.categoria !== st.cat) return false; if (st.cambio && c.cambio !== st.cambio) return false;
       var h = norm([c.marca, c.modelo, c.versao, c.ano, c.cor, c.categoria, c.combustivel, c.cambio].join(' '));
       return q.every(function (w) { return h.indexOf(w) >= 0; });
-    }).sort(function (a, b) { return st.ord === 'az' ? (a.marca + a.modelo).localeCompare(b.marca + b.modelo) : b.anoModelo - a.anoModelo; });
-    $('#count').innerHTML = '<b>' + R.length + '</b> ' + (R.length === 1 ? 'carro' : 'carros') + ' no site';
-    $('#grid').innerHTML = R.map(card).join('') + more();
+    }).sort(function (a, b) { return b.anoModelo - a.anoModelo; });
+    $('#count').innerHTML = '<b>' + R.length + '</b> ' + (R.length === 1 ? 'carro' : 'carros');
+    $('#grid').innerHTML = R.map(card).join('');
   }
   function card(c) {
     return '<article class="card"><button type="button" class="cd-ph" data-open="' + c.id + '" aria-label="Ver fotos e ficha do ' + esc(title(c)) + '">' +
@@ -81,11 +71,7 @@
       '<span class="cd-sel">' + c.selos.slice(0, 2).map(function (s) { return '<i>' + esc(s) + '</i>'; }).join('') + '</span><span class="cd-n">' + c.fotos.length + ' fotos</span></button>' +
       '<div class="cd-b"><p class="mk">' + esc(c.marca) + ' · ' + esc(c.categoria) + '</p><h3>' + esc(c.modelo) + ' <em>' + esc(c.versao) + '</em></h3>' +
       '<ul class="tags"><li>' + c.ano + '</li><li>' + esc(c.cambio) + '</li><li>' + esc(c.combustivel) + '</li><li>' + esc(c.cor) + '</li></ul>' +
-      '<div class="cd-f">' + price(c) + '<button type="button" class="btn btn-r btn-s" data-open="' + c.id + '">Ver ficha</button></div></div></article>';
-  }
-  function more() {
-    return '<article class="card card-more"><div><p class="eyebrow">Tem mais no salão</p><h3>Procurando outro modelo?</h3><p>O estoque muda toda semana. Diga o carro que você quer e a gente avisa quando chegar.</p>' +
-      '<a class="btn btn-r" href="https://ig.me/m/' + (L ? L.instagram : 'kadumultimarcas') + '" target="_blank" rel="noopener">Falar com a loja</a></div></article>';
+      '<div class="cd-f">' + price(c) + '<button type="button" class="btn btn-red btn-s" data-open="' + c.id + '">Ver fotos</button></div></div></article>';
   }
 
   // ficha do carro (galeria)
@@ -105,7 +91,7 @@
     $('#carInfo').innerHTML = '<div class="selos">' + cur.selos.map(function (s) { return '<span>' + esc(s) + '</span>'; }).join('') + '</div><p class="mk">' + esc(cur.marca) + '</p><h3 id="carT">' + esc(cur.modelo) + ' <em>' + esc(cur.versao) + '</em></h3><p class="yr">' + cur.ano + ' · ' + esc(cur.cor) + '</p>' +
       '<dl class="spec">' + specs(cur) + '</dl><p class="laudo"><span aria-hidden="true">✓</span>' + esc(cur.laudo) + '</p>' +
       '<details class="ops"><summary>' + cur.opcionais.length + ' opcionais</summary><ul>' + cur.opcionais.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('') + '</ul></details>' +
-      '<div class="ft-pr">' + price(cur) + '</div><div class="ft-cta">' + contact(cur) + '</div><p class="tip">Ao tocar em "Perguntar no Instagram", a mensagem com o carro é copiada. É só colar na conversa.</p>';
+      '<div class="ft-pr">' + price(cur) + '</div><div class="ft-cta">' + contact(cur) + '</div>';
     show(i || 0);
     if (!dlg.open) dlg.showModal();
     history.replaceState(null, '', '#carro-' + cur.id);

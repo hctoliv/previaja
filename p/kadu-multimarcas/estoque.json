@@ -3,10 +3,10 @@
  "loja": {
   "nome": "Kadu Multimarcas",
   "instagram": "kadumultimarcas",
-  "telefone": "(11) 5521-0958",
-  "telefoneLink": "+551155210958",
-  "whatsapp": "",
-  "endereco": "Av. Washington Luís, 603 · Santo Amaro, São Paulo, SP · 04662-000",
+  "telefone": "(11) 97274-4274",
+  "telefoneLink": "+5511972744274",
+  "whatsapp": "5511972744274",
+  "endereco": "Av. Washington Luís, 603 · Santo Amaro, São Paulo, SP · 04662-001",
   "mapa": "https://www.google.com/maps/search/?api=1&query=Avenida+Washington+Lu%C3%ADs+603+Santo+Amaro+S%C3%A3o+Paulo"
  },
  "carros": [
@@ -25,10 +25,46 @@
    "km": null,
    "preco": null,
    "laudo": "Laudo cautelar aprovado",
-   "selos": ["Oferta", "Completo", "Baixa km"],
-   "opcionais": ["Airbag do motorista", "Ar-condicionado", "Freios ABS", "Vidros elétricos dianteiros", "Travas elétricas", "Alarme", "Computador de bordo", "Conexão Bluetooth", "Entrada USB", "Rádio AM/FM", "Volante com regulagem de altura"],
-   "fotos": ["img/kwid-1.webp", "img/kwid-2.webp", "img/kwid-3.webp", "img/kwid-4.webp", "img/kwid-5.webp", "img/kwid-6.webp", "img/kwid-7.webp", "img/kwid-8.webp", "img/kwid-9.webp"],
-   "legendas": ["Frente no salão", "Frente, três quartos", "Lateral", "Traseira", "Traseira, três quartos", "Traseira no salão", "Painel e central multimídia", "Bancos traseiros", "Motor 1.0"]
+   "selos": [
+    "Oferta",
+    "Completo",
+    "Baixa km"
+   ],
+   "opcionais": [
+    "Airbag do motorista",
+    "Ar-condicionado",
+    "Freios ABS",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Alarme",
+    "Computador de bordo",
+    "Conexão Bluetooth",
+    "Entrada USB",
+    "Rádio AM/FM",
+    "Volante com regulagem de altura"
+   ],
+   "fotos": [
+    "img/kwid-1.webp",
+    "img/kwid-2.webp",
+    "img/kwid-3.webp",
+    "img/kwid-4.webp",
+    "img/kwid-5.webp",
+    "img/kwid-6.webp",
+    "img/kwid-7.webp",
+    "img/kwid-8.webp",
+    "img/kwid-9.webp"
+   ],
+   "legendas": [
+    "Frente no salão",
+    "Frente, três quartos",
+    "Lateral",
+    "Traseira",
+    "Traseira, três quartos",
+    "Traseira no salão",
+    "Painel e central multimídia",
+    "Bancos traseiros",
+    "Motor 1.0"
+   ]
   }
  ]
 }
