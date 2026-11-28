@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#0B0B0C">
 <meta property="og:title" content="Kadu Multimarcas | Seminovos em Santo Amaro">
 <meta property="og:description" content="Estoque com fotos reais. WhatsApp (11) 97274-4274 · Av. Washington Luís, 603.">
-<meta property="og:image" content="img/h-fachada.webp">
+<meta property="og:image" content="img/fachada.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -44,32 +44,35 @@
       <a href="#loja">A loja</a>
       <a href="https://www.instagram.com/kadumultimarcas/" target="_blank" rel="noopener">Instagram</a>
     </nav>
-    <a class="btn btn-wa hdr-wa" href="https://wa.me/5511972744274?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Kadu%20Multimarcas." target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg><span>(11) 97274-4274</span></a>
+    <a class="btn btn-wa hdr-wa" href="https://wa.me/5511972744274?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Kadu%20Multimarcas." target="_blank" rel="noopener"><img class="ico" src="icons/whatsapp.svg" alt="" width="18" height="18"><span>(11) 97274-4274</span></a>
     <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
   </div>
 </header>
 
 <main>
 <section class="hero" aria-label="Destaque">
-  <div class="hero-media" aria-hidden="true">
-    <img class="hero-img on" src="img/h-kwid.webp" alt="" data-pos="62% 50%">
-    <img class="hero-img" src="img/h-fachada.webp" alt="" data-pos="40% 50%">
-  </div>
+  <div class="stage" aria-hidden="true"><span class="stage-word">KADU</span></div>
   <div class="wrap hero-in">
-    <p class="kick"><span class="dot"></span>Santo Amaro · Zona Sul de SP</p>
-    <h1>Seu próximo carro<br><em>está na Kadu.</em></h1>
-    <p class="hero-sub">Seminovos com laudo cautelar aprovado, fotos reais de cada carro e atendimento direto pelo WhatsApp. Av. Washington Luís, 603.</p>
-    <div class="hero-cta">
-      <a class="btn btn-red" href="#estoque">Ver o estoque <span aria-hidden="true">→</span></a>
-      <a class="btn btn-ghost" href="https://wa.me/5511972744274?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20o%20estoque." target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>
+    <div class="hero-copy">
+      <p class="kick"><img src="icons/ui-map-pin.svg" alt="" width="16" height="16">Santo Amaro · Zona Sul de SP</p>
+      <h1>Seu próximo carro<br><em>está na Kadu.</em></h1>
+      <p class="hero-sub">Seminovos com laudo cautelar aprovado e fotos reais de cada carro. Escolha aqui e fale direto com a loja.</p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="#estoque">Ver o estoque <img src="icons/ui-arrow-right.svg" alt="" width="18" height="18"></a>
+        <a class="btn btn-ghost" href="https://wa.me/5511972744274?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20o%20estoque." target="_blank" rel="noopener"><img src="icons/whatsapp.svg" alt="" width="20" height="20">Chamar no WhatsApp</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b>4,6</b><span><img src="icons/google-maps.svg" alt="" width="12" height="16">nota no Google</span></li>
+        <li><b>Laudo</b><span>cautelar aprovado</span></li>
+        <li><b>Seg a sáb</b><span>loja aberta</span></li>
+      </ul>
     </div>
-    <ul class="hero-stats">
-      <li><b>4,6 <i aria-hidden="true">★</i></b><span>nota no Google</span></li>
-      <li><b>Laudo</b><span>cautelar aprovado</span></li>
-      <li><b>Seg a sáb</b><span>atendimento na loja</span></li>
-    </ul>
+    <figure class="hero-car">
+      <img class="car-img" src="img/kwid-recorte.webp" alt="Renault Kwid Zen 1.0 2024/2025 preto, à venda na Kadu Multimarcas" width="994" height="782">
+      <img class="car-ref" src="img/kwid-recorte.webp" alt="" aria-hidden="true" width="994" height="782">
+      <button type="button" class="car-tag" data-open="renault-kwid-zen-2025-preto"><span class="ct-k">Destaque do salão</span><b>Renault Kwid Zen 1.0</b><span class="ct-m">2024/2025 · Ver as 9 fotos</span></button>
+    </figure>
   </div>
-  <div class="hero-dots" id="heroDots" aria-hidden="true"></div>
 </section>
 
 <section class="sec stock" id="estoque" aria-labelledby="stT">
@@ -87,7 +90,7 @@
           <span class="ti-go">Abrir catálogo <span aria-hidden="true">→</span></span>
         </a>
         <a class="tile tile-ig" href="https://www.instagram.com/kadumultimarcas/" target="_blank" rel="noopener">
-          <span class="ti-k"><svg width="16" height="16" aria-hidden="true"><use href="#ig"/></svg>@kadumultimarcas</span>
+          <span class="ti-k"><img class="ico" src="icons/instagram-icon.svg" alt="" width="16" height="16">@kadumultimarcas</span>
           <strong>Chegou carro novo? Sai primeiro no Instagram</strong>
           <span class="ti-go">Seguir <span aria-hidden="true">→</span></span>
         </a>
@@ -127,10 +130,10 @@
       </dl>
       <div class="loja-cta">
         <a class="btn btn-red" href="https://www.google.com/maps/search/?api=1&query=Kadu+Multimarcas+Av.+Washington+Lu%C3%ADs+603+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar</a>
-        <a class="btn btn-line" href="https://www.instagram.com/kadumultimarcas/" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#ig"/></svg>Instagram</a>
+        <a class="btn btn-line" href="https://www.instagram.com/kadumultimarcas/" target="_blank" rel="noopener"><img class="ico" src="icons/instagram-icon.svg" alt="" width="18" height="18">Instagram</a>
       </div>
     </div>
-    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Kadu+Multimarcas+Av.+Washington+Lu%C3%ADs+603+S%C3%A3o+Paulo" target="_blank" rel="noopener"><img src="img/fachada.webp" alt="Fachada da Kadu Multimarcas, com o letreiro e o WhatsApp" loading="lazy" width="1536" height="1152"><span class="map-go"><svg width="18" height="18" aria-hidden="true"><use href="#pin"/></svg>Abrir no Google Maps</span></a>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Kadu+Multimarcas+Av.+Washington+Lu%C3%ADs+603+S%C3%A3o+Paulo" target="_blank" rel="noopener"><img src="img/fachada.webp" alt="Fachada da Kadu Multimarcas, com o letreiro e o WhatsApp" loading="lazy" width="1536" height="1152"><span class="map-go"><img class="ico" src="icons/google-maps.svg" alt="" width="13" height="18">Abrir no Google Maps</span></a>
   </div>
 </section>
 </main>
@@ -151,7 +154,7 @@
   </div>
 </dialog>
 
-<a class="float" href="https://wa.me/5511972744274?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Kadu%20Multimarcas." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg width="28" height="28" aria-hidden="true"><use href="#wa"/></svg></a>
+<a class="float" href="https://wa.me/5511972744274?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Kadu%20Multimarcas." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><img class="ico" src="icons/whatsapp.svg" alt="" width="28" height="28"></a>
 
 <script src="main.js" defer></script>
 </body>

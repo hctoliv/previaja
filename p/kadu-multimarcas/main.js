@@ -10,17 +10,6 @@
   mb.addEventListener('click', function () { var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o); sc(); });
   $$('#nav a').forEach(function (a) { a.addEventListener('click', function () { nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); sc(); }); });
 
-  // abertura: troca das fotos
-  (function () {
-    var imgs = $$('.hero-img'), dots = $('#heroDots'), i = 0, t;
-    imgs.forEach(function (im) { im.style.objectPosition = im.dataset.pos || '50% 50%'; });
-    if (imgs.length < 2) return;
-    dots.innerHTML = imgs.map(function (_, k) { return '<button type="button" aria-current="' + (k === 0) + '"></button>'; }).join('');
-    function go(n) { imgs[i].classList.remove('on'); dots.children[i].setAttribute('aria-current', 'false'); i = (n + imgs.length) % imgs.length; imgs[i].classList.add('on'); dots.children[i].setAttribute('aria-current', 'true'); }
-    $$('button', dots).forEach(function (b, k) { b.addEventListener('click', function () { go(k); clearInterval(t); t = setInterval(function () { go(i + 1); }, 6000); }); });
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(function () { go(i + 1); }, 6000);
-  })();
-
   var L, CARS = [], st = { q: '', cat: '', marca: '', cambio: '', ord: 'novo' };
   fetch('estoque.json').then(function (r) { return r.json(); }).then(function (d) {
     L = d.loja; CARS = d.carros;
@@ -31,8 +20,8 @@
   function title(c) { return c.marca + ' ' + c.modelo + ' ' + c.versao; }
   function msg(c) { return 'Olá! Vi no site o ' + title(c) + ' ' + c.ano + ' ' + c.cor.toLowerCase() + '. Ainda está disponível? Qual o valor?'; }
   function contact(c) {
-    return '<a class="btn btn-wa" href="https://wa.me/' + L.whatsapp + '?text=' + encodeURIComponent(msg(c)) + '" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>' +
-      '<a class="btn btn-line btn-s ig-ask" href="https://ig.me/m/' + L.instagram + '" target="_blank" rel="noopener" data-msg="' + esc(msg(c)) + '"><svg width="18" height="18" aria-hidden="true"><use href="#ig"/></svg>Instagram</a>';
+    return '<a class="btn btn-wa" href="https://wa.me/' + L.whatsapp + '?text=' + encodeURIComponent(msg(c)) + '" target="_blank" rel="noopener"><img class="ico" src="icons/whatsapp.svg" alt="" width="20" height="20">Chamar no WhatsApp</a>' +
+      '<a class="btn btn-line btn-s ig-ask" href="https://ig.me/m/' + L.instagram + '" target="_blank" rel="noopener" data-msg="' + esc(msg(c)) + '"><img class="ico" src="icons/instagram-icon.svg" alt="" width="18" height="18">Instagram</a>';
   }
   function price(c) { return c.preco ? '<span class="pr">' + brl(c.preco) + '</span>' : '<span class="pr pr-c">Preço com a loja</span>'; }
   function specs(c) {
