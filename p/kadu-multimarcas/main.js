@@ -10,6 +10,17 @@
   mb.addEventListener('click', function () { var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o); sc(); });
   $$('#nav a').forEach(function (a) { a.addEventListener('click', function () { nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); sc(); }); });
 
+  // abertura: troca das fotos
+  (function () {
+    var imgs = $$('.hero-img'), dots = $('#heroDots'), i = 0, t;
+    imgs.forEach(function (im) { im.style.objectPosition = im.dataset.pos || '50% 50%'; });
+    if (imgs.length < 2) return;
+    dots.innerHTML = imgs.map(function (_, k) { return '<button type="button" aria-current="' + (k === 0) + '"></button>'; }).join('');
+    function go(n) { imgs[i].classList.remove('on'); dots.children[i].setAttribute('aria-current', 'false'); i = (n + imgs.length) % imgs.length; imgs[i].classList.add('on'); dots.children[i].setAttribute('aria-current', 'true'); }
+    $$('button', dots).forEach(function (b, k) { b.addEventListener('click', function () { go(k); clearInterval(t); t = setInterval(function () { go(i + 1); }, 6000); }); });
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(function () { go(i + 1); }, 6000);
+  })();
+
   var L, CARS = [], st = { q: '', cat: '', marca: '', cambio: '', ord: 'novo' };
   fetch('estoque.json').then(function (r) { return r.json(); }).then(function (d) {
     L = d.loja; CARS = d.carros;
