@@ -41,7 +41,7 @@
     $('#grid').innerHTML = L.length ? L.map(function (c, i) {
       var big = i < 2 && !st.q && !st.tipo;
       return '<article class="card' + (big ? ' big' : '') + '"><button type="button" class="ph" data-open="' + c.id + '" aria-label="Ver fotos do ' + esc(nome(c)) + '">' +
-        '<img src="' + c.fotos[0] + '" alt="' + esc(nome(c) + ' ' + c.cor.toLowerCase() + ' na JENT Multimarcas') + '" loading="lazy" width="1080" height="1920">' +
+        '<img class="bg" src="' + c.fotos[0] + '" alt="" aria-hidden="true" loading="lazy">' + '<img src="' + c.fotos[0] + '" alt="' + esc(nome(c) + ' ' + c.cor.toLowerCase() + ' na JENT Multimarcas') + '" loading="lazy" width="1080" height="1920">' +
         '<span class="sel' + (c.selo === 'No salão' ? ' gray' : '') + '">' + esc(c.selo) + '</span>' +
         '<span class="cnt">' + (c.video ? '▶ Vídeo · ' : '') + c.fotos.length + (c.fotos.length > 1 ? ' fotos' : ' foto') + '</span></button>' +
         '<div class="bd"><p class="mk">' + esc([c.marca, c.tipo].filter(Boolean).join(' · ')) + '</p><h3>' + esc(c.modelo) + (c.versao ? ' <em>' + esc(c.versao) + '</em>' : '') + '</h3>' +
