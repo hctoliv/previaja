@@ -12,11 +12,15 @@
   mb.addEventListener('click', function () { var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o); sc(); });
   $$('#nav a').forEach(function (a) { a.addEventListener('click', function () { nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); }); });
 
-  var D, st = { marca: '', tipo: '' };
-  fetch('estoque.json').then(function (r) { return r.json(); }).then(function (d) {
-    D = d;
-    $('#nTotal').textContent = d.total;
-    offers(); chips(); models();
+  var D, C, st = { marca: '', tipo: '' };
+  fetch('estoque.json').then(function (r) { return r.json(); }).then(function (d) { D = d; offers(); })
+    .catch(function () { $('#offers').innerHTML = '<p class="hint">Não foi possível carregar as ofertas. Chame no WhatsApp (11) 94008-9613.</p>'; });
+  fetch('catalogo.json').then(function (r) { return r.json(); }).then(function (c) {
+    C = c; $('#nTotal').textContent = c.total; $('#nCat').textContent = c.total;
+    var f = {}; c.motos.forEach(function (m) { var k = m.familia; if (!f[k]) f[k] = { nome: k, qtd: 0, marca: m.marca, tipo: m.estilo }; f[k].qtd++; });
+    C.modelos = Object.keys(f).map(function (k) { return f[k]; }).sort(function (x, y) { return y.qtd - x.qtd; });
+    C.marcas = {}; c.motos.forEach(function (m) { C.marcas[m.marca] = (C.marcas[m.marca] || 0) + 1; });
+    chips(); models();
   }).catch(function () { $('#models').innerHTML = '<p class="hint">Não foi possível carregar o estoque. Chame no WhatsApp (11) 94008-9613.</p>'; });
 
   function offers() {
@@ -53,19 +57,19 @@
     }
   }
   function chips() {
-    var b = Object.keys(D.marcas).sort(function (x, y) { return D.marcas[y] - D.marcas[x]; });
-    $('#brands').innerHTML = '<button type="button" class="chip" data-m="" aria-pressed="true">Todas <small>' + D.total + '</small></button>' +
-      b.map(function (m) { return '<button type="button" class="chip" data-m="' + m + '" aria-pressed="false">' + m + ' <small>' + D.marcas[m] + '</small></button>'; }).join('');
-    var t = {}; D.modelos.forEach(function (m) { t[m.tipo] = (t[m.tipo] || 0) + m.qtd; });
+    var b = Object.keys(C.marcas).sort(function (x, y) { return C.marcas[y] - C.marcas[x]; });
+    $('#brands').innerHTML = '<button type="button" class="chip" data-m="" aria-pressed="true">Todas <small>' + C.total + '</small></button>' +
+      b.map(function (m) { return '<button type="button" class="chip" data-m="' + esc(m) + '" aria-pressed="false">' + esc(m) + ' <small>' + C.marcas[m] + '</small></button>'; }).join('');
+    var t = {}; C.modelos.forEach(function (m) { t[m.tipo] = (t[m.tipo] || 0) + m.qtd; });
     $('#types').innerHTML = '<button type="button" class="chip" data-t="" aria-pressed="true">Todos os estilos</button>' +
       Object.keys(t).sort(function (x, y) { return t[y] - t[x]; }).map(function (k) { return '<button type="button" class="chip" data-t="' + k + '" aria-pressed="false">' + k + ' <small>' + t[k] + '</small></button>'; }).join('');
     $$('#brands .chip').forEach(function (c) { c.addEventListener('click', function () { $$('#brands .chip').forEach(function (x) { x.setAttribute('aria-pressed', x === c); }); st.marca = c.dataset.m; models(); }); });
     $$('#types .chip').forEach(function (c) { c.addEventListener('click', function () { $$('#types .chip').forEach(function (x) { x.setAttribute('aria-pressed', x === c); }); st.tipo = c.dataset.t; models(); }); });
   }
   function models() {
-    var L = D.modelos.filter(function (m) { return (!st.marca || m.marca === st.marca) && (!st.tipo || m.tipo === st.tipo); });
+    var L = C.modelos.filter(function (m) { return (!st.marca || m.marca === st.marca) && (!st.tipo || m.tipo === st.tipo); }).slice(0, 12);
     $('#models').innerHTML = L.length ? L.map(function (m, i) {
-      return '<a class="model' + (i === 0 && L.length > 3 ? ' big' : '') + '" href="' + wa('Olá! Quero ver as ' + m.nome + ' disponíveis na loja (fotos, ano e preço).') + '" target="_blank" rel="noopener">' +
+      return '<a class="model' + (i === 0 && L.length > 3 ? ' big' : '') + '" href="catalogo.html?modelo=' + encodeURIComponent(m.nome) + '">' +
         '<span class="go" aria-hidden="true">↗</span><span class="q">' + m.qtd + '<small>' + (m.qtd > 1 ? 'motos' : 'moto') + '</small></span>' +
         '<span><span class="n">' + esc(m.nome) + '</span><span class="m">' + esc(m.marca) + ' · ' + esc(m.tipo) + '</span></span></a>';
     }).join('') : '<p class="hint">Nenhum modelo com esse filtro. Chame no WhatsApp que a gente procura pra você.</p>';
