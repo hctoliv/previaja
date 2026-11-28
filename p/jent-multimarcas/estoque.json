@@ -1,28 +1,23 @@
 {
  "atualizado": "2026-11-28",
  "carros": [
-  {
-   "id": "fiat-idea-2014", "marca": "Fiat", "modelo": "Idea", "versao": "Attractive 1.4", "ano": "2014",
-   "selo": "Novidade", "nota": "Roda de liga, trava elétrica, kit multimídia",
-   "cond": "Entrada de cerca de R$ 10 mil + 48x de R$ 1.300 (simulação do vídeo)",
-   "video": "media/idea.mp4", "poster": "media/idea.webp",
-   "post": "https://www.threads.com/@jentmultimarcas/post/DgFfnlOjqhj"
-  },
-  {
-   "id": "fiat-palio-1997", "marca": "Fiat", "modelo": "Palio", "versao": "", "ano": "1997",
-   "selo": "Zeradinho", "nota": "Laudo cautelar aprovado 100%",
-   "cond": "Econômico, prático e pronto para o dia a dia",
-   "video": "media/palio-reel.mp4", "poster": "media/palio-reel.webp",
-   "post": "https://www.threads.com/@jentmultimarcas/post/DgPx5JOAH5R"
-  }
- ],
- "tour": { "video": "media/tour.mp4", "poster": "media/tour.webp" },
- "salao": [
-  { "img": "img/loja-4.webp", "nome": "Hyundai HB20 prata" },
-  { "img": "img/loja-3.webp", "nome": "Renault Sandero prata" },
-  { "img": "img/loja-2.webp", "nome": "Sedã cinza (adesivo 23)" },
-  { "img": "img/loja-5.webp", "nome": "Branco (adesivo 26)" },
-  { "img": "img/loja-9.webp", "nome": "Fiat cinza na entrada" },
-  { "img": "img/loja-6.webp", "nome": "Hatch preto" }
+  { "id": "fiat-idea-2014", "marca": "Fiat", "modelo": "Idea", "versao": "Attractive 1.4", "ano": "2014", "tipo": "Monovolume", "cor": "Vermelho",
+    "selo": "Novidade", "itens": ["Roda de liga leve", "Ar-condicionado", "Vidros e travas elétricos", "Kit multimídia", "Faróis de milha", "4 pneus novos"],
+    "cond": "Entrada de cerca de R$ 10 mil + 48x de R$ 1.300 (simulação mostrada no vídeo da loja)",
+    "fotos": ["foto/idea-34.webp", "foto/idea-interior.webp"], "video": "media/idea.mp4", "poster": "media/idea.webp",
+    "post": "https://www.threads.com/@jentmultimarcas/post/DgFfnlOjqhj" },
+  { "id": "fiat-palio-1997", "marca": "Fiat", "modelo": "Palio", "versao": "", "ano": "1997", "tipo": "Hatch", "cor": "Prata",
+    "selo": "Zeradinho", "itens": ["Laudo cautelar aprovado 100%", "Econômico", "Pronto para o dia a dia", "Parcela no cartão"],
+    "cond": "Parcelamos no cartão. Consulte as condições com a equipe.",
+    "fotos": ["foto/palio-lado.webp"], "video": "media/palio-reel.mp4", "poster": "media/palio-reel.webp",
+    "post": "https://www.threads.com/@jentmultimarcas/post/DgPx5JOAH5R" },
+  { "id": "hyundai-i30-prata", "marca": "Hyundai", "modelo": "i30", "versao": "", "ano": "", "tipo": "Hatch", "cor": "Prata",
+    "selo": "No salão", "itens": [], "cond": "", "fotos": ["foto/i30-13.webp", "foto/i30-prata.webp"] },
+  { "id": "renault-sandero-prata", "marca": "Renault", "modelo": "Sandero", "versao": "", "ano": "", "tipo": "Hatch", "cor": "Prata",
+    "selo": "No salão", "itens": [], "cond": "", "fotos": ["foto/sandero-prata.webp", "foto/fachada-rua.webp"] },
+  { "id": "minivan-preta", "marca": "Chevrolet", "modelo": "Zafira", "versao": "", "ano": "", "tipo": "Monovolume", "cor": "Preta",
+    "selo": "No salão", "itens": [], "cond": "", "fotos": ["foto/zafira-preta.webp", "foto/salao.webp"] },
+  { "id": "branco-26", "marca": "", "modelo": "Hatch branco", "versao": "", "ano": "", "tipo": "Hatch", "cor": "Branco",
+    "selo": "No salão", "itens": [], "cond": "", "fotos": ["foto/branco-26.webp"] }
  ]
 }
