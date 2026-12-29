@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>2675 Barber Shop</title>
+<meta property="og:title" content="2675 Barber Shop">
+<meta property="og:description" content="Casa nova, o mesmo legado. No coração das Colinas do Cruzeiro, em Odivelas. Proposta de site.">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/2675-barber-shop/og.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="../barbearia-modelo/estilo.css">
+</head>
+<body>
+<header>
+  <a class="marca" href="#inicio" data-marca></a>
+  <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#espaco">Espaço</a><a href="#visita">Visita</a></nav>
+  <a class="botao" href="#marcar">Marcar</a>
+</header>
+<main>
+<section id="inicio">
+  <div class="palco">
+    <canvas id="cena" aria-hidden="true"></canvas>
+    <div class="sombra"></div>
+    <div class="fala f1"><h1 data-nome></h1><p data-frase></p>
+      <div class="linha"><a class="botao" href="#marcar">Marcar hora</a><span id="estado"></span></div><p id="avaliacao"></p></div>
+    <div class="fala f2"><h2>Entre e escolha a cadeira.</h2></div>
+    <div class="fala f3"><h2>A casa é sua.</h2><a class="botao" href="#marcar">Marcar hora</a></div>
+  </div>
+</section>
+<section id="servicos" class="claro">
+  <h2>Serviços</h2>
+  <ul id="lista"></ul>
+  <p class="nota" data-nota-servicos></p>
+</section>
+<section id="espaco">
+  <h2>O espaço</h2>
+  <div id="fotos"></div>
+  <p class="nota" data-nota-fotos></p>
+</section>
+<section id="marcar" class="destaque">
+  <div><h2>Marque em três toques</h2><p id="como"></p>
+    <div class="recado"><p id="recado" aria-live="polite"></p><a class="botao escuro" id="enviar" href="#marcar">Pedir por WhatsApp</a><small id="nota" role="status"></small></div></div>
+  <form id="pedido">
+    <fieldset><legend>Serviço</legend><div id="q-servico" class="opcoes"></div></fieldset>
+    <fieldset id="c-barbeiro"><legend>Barbeiro</legend><div id="q-barbeiro" class="opcoes"></div></fieldset>
+    <fieldset><legend>Dia</legend><div id="q-dia" class="opcoes"></div></fieldset>
+    <fieldset><legend>Hora preferida</legend><div id="q-hora" class="opcoes"></div></fieldset>
+  </form>
+</section>
+<section id="visita" class="claro">
+  <div><h2>Visite-nos</h2><p class="grande" data-morada></p><p id="contactos"></p></div>
+  <dl id="horario"></dl>
+</section>
+</main>
+<footer><p class="gigante" data-nome aria-hidden="true"></p><p id="aviso"></p></footer>
+<a id="selo" href="#aviso" hidden>Proposta de site</a>
+<details id="painel" hidden><summary>Experimentar outra marca</summary>
+  <label for="p-nome">Nome da barbearia</label><input id="p-nome" maxlength="22" autocomplete="off">
+  <p id="p-rot">Cores</p><div id="p-cores" role="group" aria-labelledby="p-rot"></div>
+</details>
+<script src="marca.js"></script>
+<script src="../barbearia-modelo/site.js"></script>
+<script src="../barbearia-modelo/three.min.js"></script>
+<script src="../barbearia-modelo/cena.js"></script>
+</body>
+</html>
