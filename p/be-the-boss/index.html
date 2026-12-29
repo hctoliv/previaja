@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Be The Boss Barber Shop | Porto</title>
+<meta name="description" content="Corte e barba na Rua Formosa, Porto, desde 2015. De terça a sábado, das 10h às 19h.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0c0c0c">
+<meta property="og:title" content="Be The Boss Barber Shop | Porto">
+<meta property="og:description" content="Corte e barba na Rua Formosa, Porto, desde 2015. De terça a sábado, das 10h às 19h.">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/be-the-boss/m/og.jpg">
+<link rel="icon" href="m/logo.svg" type="image/svg+xml">
+<link rel="preload" href="m/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Titulo;src:url(m/titulo.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Texto;src:url(m/texto.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Texto;src:url(m/texto6.woff2) format("woff2");font-weight:500 700;font-display:swap}
+:root{--preto:#0c0c0c;--carvao:#17171b;--verde:#0c0c0c;--ouro:#f5b921;--ouro2:#ffd05a;--creme:#f6f5f2;--cinza:#b8b8be;--m:clamp(20px,4.5vw,72px);--ar:clamp(80px,11vw,168px);--h:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%;touch-action:pan-x pan-y;background:var(--preto)}
+body{background:var(--preto);color:var(--creme);font:400 17px/1.55 Texto,system-ui,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased;touch-action:pan-x pan-y}
+img,video{display:block;width:100%;max-width:100%;object-fit:cover}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+ul,ol{list-style:none}
+h1,h2,.nota b,#factos b,.hist li b{font-family:Titulo,Rockwell,serif;font-weight:400;text-transform:uppercase;line-height:.86;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(2.7rem,6.2vw,6rem)}
+:focus-visible{outline:2px solid var(--ouro2);outline-offset:3px}
+svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;flex:none;transition:transform .25s}
+a:hover>svg{transform:translateX(4px)}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:44px;padding:0 20px;background:var(--ouro);color:#14110a;font-weight:600;border-radius:4px;transition:background .2s;white-space:nowrap}
+.botao:hover{background:var(--ouro2)}
+.grande{min-height:56px;padding:0 28px}
+.vaz{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 1px #ffffff55}
+.vaz:hover{background:#ffffff14}
+.liga{display:inline-flex;align-items:center;gap:.5em;min-height:44px;color:var(--ouro2);font-weight:500;text-decoration:underline;text-decoration-color:#e2c06a66;text-underline-offset:5px}
+.liga:hover{text-decoration-color:currentColor}
+.acoes{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:clamp(32px,5vw,64px)}
+.cab p{max-width:38ch;color:var(--cinza)}
+
+#topo{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:max(10px,env(safe-area-inset-top)) var(--m) 10px;transition:background .3s}
+#topo::before{content:"";position:absolute;inset:0 0 -40px;background:linear-gradient(#0c0c0ccc,#0c0c0c00);z-index:-1;pointer-events:none;transition:opacity .3s}
+#topo.cheio{background:var(--preto)}#topo.cheio::before{opacity:0}
+#topo nav{display:none;gap:34px;font-weight:500}
+#topo nav a{padding:10px 0}#topo nav a:hover{color:var(--ouro2)}
+.marca img{width:auto;height:54px;margin:0;object-fit:contain;opacity:0;transition:opacity .3s}#topo.cheio .marca img{opacity:1}
+
+
+#inicio{position:relative;height:100svh}.anda #inicio{height:175vh}
+.palco{position:relative;height:100vh;height:100svh;min-height:540px;overflow:hidden;--dw:66vw;--s:1;--cy:37%}.anda .palco{position:sticky;top:0}
+.palco>img{position:absolute;inset:0;height:100%;object-position:68% 30%}.palco .pb{filter:brightness(.42)}
+@property --i{syntax:"<number>";inherits:true;initial-value:1}
+.palco{animation:abre 1.3s cubic-bezier(.2,.8,.2,1) both}@keyframes abre{from{--i:.25}}
+.janela{--a:calc(var(--dw)*var(--s)*var(--i)*.86);--b:calc(var(--a)*.8474);clip-path:polygon(50% calc(var(--cy) - var(--b)),calc(50% + var(--a)) var(--cy),50% calc(var(--cy) + var(--b)),calc(50% - var(--a)) var(--cy))}
+.losango{fill:none;stroke:#fff;stroke-width:1.1;overflow:visible}.losango:hover{transform:none}.losango .t{stroke-width:3.6;stroke-dasharray:7 2.4}
+.palco>.losango{position:absolute;left:50%;top:var(--cy);width:calc(var(--dw)*var(--s)*var(--i)*2);height:auto;translate:-50% -50%;transition:none}
+.palco::after{content:"";position:absolute;inset:0;background:linear-gradient(#0c0c0c80,#0c0c0c00 20% 46%,#0c0c0cd0 72%,#0c0c0c)}
+.fala{position:absolute;z-index:2;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:max(14px,env(safe-area-inset-top)) var(--m) calc(28px + env(safe-area-inset-bottom))}
+.logo{width:clamp(104px,30vw,150px);height:auto;filter:drop-shadow(0 2px 8px #000)}
+h1{font-size:clamp(4rem,23.6vw,9rem);line-height:.84}h1 span{display:block;animation:sobe .9s .3s cubic-bezier(.2,.8,.2,1) both}h1 span+span{animation-delay:.42s}
+@keyframes sobe{from{transform:translateY(36px);opacity:0}}
+.fala p{margin:16px 0 18px;font-size:1.12rem;max-width:30ch}
+
+/* parede de quadros: a câmara anda de quadro em quadro */
+.tela{position:relative;overflow:hidden;background:#161616}
+.muro{display:grid;gap:26px;padding:90px var(--m)}
+.q{background:#050505;padding:10px;aspect-ratio:.82}.q>div{position:relative;height:100%;background:#f3f1ec;padding:5.5%}.q img{height:100%}
+.q .cor{position:absolute;inset:0;padding:5.5%}.q.lg>div{background:#0c0c0c}.q.lg img{object-fit:contain}
+.ditos{padding:0 var(--m) var(--ar);display:grid;gap:30px}
+.ditos h2{font-size:clamp(3rem,14.4vw,6rem);margin-bottom:12px}.ditos p{font-size:1.12rem}
+.anda #parede{height:560vh}.anda .tela{position:sticky;top:0;height:100vh;height:100svh}
+.anda .muro{position:absolute;inset:0;padding:0;display:block}
+.anda .q{position:absolute;left:0;top:0;padding:calc(var(--u)*.016);transform-origin:0 0;box-shadow:0 calc(var(--u)*.02) calc(var(--u)*.05) #000c;aspect-ratio:auto}
+.anda .q>div,.anda .q .cor{padding:calc(var(--u)*.045)}
+.anda .cor{opacity:0;transition:opacity .45s}.anda .on .cor{opacity:1}
+.anda .tela::after{content:"";position:absolute;inset:0;background:linear-gradient(#0c0c0c59,#0c0c0c00 22% 48%,#0c0c0ce0 76%,#0c0c0c);pointer-events:none}
+.anda .ditos{position:absolute;z-index:3;inset:auto 0 calc(104px + env(safe-area-inset-bottom));display:block}.anda .ditos{padding:0 var(--m)}
+.anda .ditos>div{position:absolute;inset:auto var(--m) 0;opacity:0;visibility:hidden;transition:opacity .22s,visibility 0s .22s}
+.anda .ditos .on{opacity:1;visibility:visible;transition:opacity .45s}.anda .ditos .on h2{animation:sobe .7s cubic-bezier(.2,.8,.2,1) both}
+.ditos h2{text-shadow:0 3px 26px #0c0c0ccc}
+
+#servicos{padding:var(--ar) var(--m);display:grid;gap:60px;overflow:hidden}
+.oficio h2{font-size:clamp(2.5rem,11vw,5.6rem);line-height:.94}.lista{margin-top:34px}
+#servicos li a{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-top:2px solid #fff;transition:background .2s,color .2s,padding .3s}#servicos li:last-child a{border-bottom:2px solid #fff}
+#servicos li a::after{content:"Marcar";font-weight:600;color:var(--ouro);white-space:nowrap}#servicos li a:hover{background:var(--ouro);color:#0c0c0c;padding-inline:18px}#servicos li a:hover::after{color:#0c0c0c}
+.s-nome{font:400 clamp(1.9rem,8.4vw,4.4rem)/1 Titulo,serif;text-transform:uppercase}
+#servicos figure{position:relative;width:min(100%,560px);margin:0 auto;aspect-ratio:1.18}#servicos figure>svg{position:absolute;inset:0;width:100%;height:100%}
+#servicos figure>div{position:absolute;inset:7%;clip-path:polygon(50% 1%,99% 50%,50% 99%,1% 50%)}#servicos video{height:100%;object-position:35% 20%}
+
+#opinioes{position:relative;overflow:hidden;min-height:100svh;display:flex;align-items:flex-end}
+.fundo{position:absolute;inset:0;height:100%;object-position:55% 50%}
+#opinioes::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(#0c0c0c,#0c0c0c00 18% 26%,#0c0c0cd9 58%,#0c0c0c)}
+#opinioes .txt{position:relative;z-index:2;padding:46svh var(--m) var(--ar);max-width:900px}
+.nota b{display:block;font-size:clamp(7rem,38vw,16rem);line-height:.9;color:var(--ouro)}.nota p{margin:10px 0 24px;font-size:1.1rem}
+blockquote p{font-size:clamp(1.5rem,2.9vw,2.6rem);line-height:1.28;font-weight:500;text-wrap:balance}
+cite{display:block;margin:12px 0 14px;font-style:normal;color:var(--cinza)}
+
+#marcar{background:var(--creme);color:#17110d;padding:var(--ar) var(--m)}
+.cartao .sub{max-width:44ch;margin:18px 0 36px;color:#574a40}#pedido{max-width:1100px}
+.campos{display:grid;gap:18px}
+label,legend{font-weight:600;font-size:1rem}
+select{display:block;width:100%;height:58px;margin-top:8px;padding:0 46px 0 16px;font:500 17px Texto,sans-serif;color:#17110d;border:1px solid #17110d66;border-radius:4px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317110d' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/22px;appearance:none;-webkit-appearance:none}
+fieldset{border:0;margin-top:28px;min-width:0}
+.fila{display:flex;gap:8px;overflow-x:auto;margin:10px calc(var(--m)*-1) 0;padding:3px var(--m) 8px;scrollbar-width:none}
+.fila::-webkit-scrollbar{display:none}
+.fila button{flex:none;min-width:68px;min-height:52px;padding:8px 14px;border:1px solid #17110d66;border-radius:4px;background:#fff;color:#17110d;font:500 16px/1.2 Texto,sans-serif;cursor:pointer;touch-action:manipulation}
+.fila button small{display:block;font-size:.85rem;color:#574a40;font-weight:400}
+.fila button[aria-pressed=true]{background:#17110d;color:#fff;border-color:#17110d}.fila button[aria-pressed=true] small{color:#e4dad0}
+.fila button:disabled{background:none;color:#75685e;border-style:dashed;cursor:default}
+.fecho{margin-top:34px;padding-top:26px;border-top:1px solid #17110d33;display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+#resumo{flex:1 1 100%;font-size:1.2rem;font-weight:500;max-width:56ch}
+
+
+#visita{display:grid}
+.info{padding:var(--ar) var(--m)}.info h2{font-size:clamp(3rem,5.6vw,5.4rem)}.local{margin:16px 0 26px;font-size:1.15rem;color:var(--cinza)}
+dl{margin-top:36px;max-width:460px}dl div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #ffffff1f;color:var(--cinza)}
+dl .hoje{color:var(--ouro2);font-weight:600}
+.mapa{overflow:hidden}.mapa img{height:100%;aspect-ratio:1;object-position:50% 45%}dd{white-space:nowrap;text-align:right}
+
+footer{padding:clamp(60px,8vw,110px) var(--m) 130px;text-align:center;border-top:1px solid #ffffff1c}
+footer img{width:min(300px,64vw);height:auto;margin:0 auto 34px}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 30px}footer nav a{padding:10px 0}footer nav a:hover{color:var(--ouro2)}
+footer small{display:block;max-width:60ch;margin:26px auto 0;font-size:.85rem;color:#969d97}
+#barra{position:fixed;z-index:19;inset:auto 0 0;display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--preto);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility 0s .3s}
+#barra.on{transform:none;visibility:visible;transition:transform .3s}
+
+@media(max-width:899px){#topo .botao{transition:opacity .25s,visibility .25s}#topo.cheio:has(~#barra.on) .botao{opacity:0;visibility:hidden}}
+@media(min-width:900px){
+body{font-size:18px}#topo nav{display:flex}#barra{display:none}footer{padding-bottom:70px}
+.palco{--dw:min(56vw,96svh);--cy:46%}.palco>img{object-position:50% 25%}
+.fala{padding:20px var(--m) clamp(26px,5vh,54px)}.logo{width:clamp(130px,21svh,230px)}
+h1{font-size:clamp(6rem,min(13.1vw,27svh),17rem);white-space:nowrap}h1 span{display:inline-block}.fala>div{display:grid;grid-template-columns:1fr auto;align-items:end;gap:0 40px}h1{grid-column:1/3}.fala p{margin:20px 0 0;max-width:none;font-size:1.3rem}
+.anda .tela::after{background:linear-gradient(90deg,#0c0c0ce6,#0c0c0c99 38%,#0c0c0c00 62%),linear-gradient(#0c0c0c99,#0c0c0c00 16% 84%,#0c0c0c99)}
+.anda .ditos{inset:0;padding:0}.anda .ditos>div{inset:auto auto auto var(--m);top:50%;translate:0 -46%;width:min(60vw,1100px)}.ditos h2{font-size:clamp(4.4rem,min(8.6vw,17vh),11rem);margin-bottom:22px;line-height:.9;max-width:6.5em}.ditos p{font-size:1.35rem}
+#servicos{grid-template-columns:1.1fr 1fr;align-items:center;gap:clamp(50px,6vw,110px)}.oficio h2{font-size:clamp(3rem,4.9vw,6rem)}.s-nome{font-size:clamp(2.2rem,3.9vw,5rem)}#servicos figure{width:112%;max-width:none}
+#opinioes{align-items:center}.fundo{left:42%;width:58%;object-position:50% 45%}#opinioes::before{background:linear-gradient(90deg,#0c0c0c 42%,#0c0c0c00 74%),linear-gradient(#0c0c0c,#0c0c0c00 14% 86%,#0c0c0c)}
+#opinioes .txt{padding-block:var(--ar);max-width:62%}.nota b{font-size:clamp(12rem,23vw,26rem);margin-left:-.03em}
+.fila{flex-wrap:wrap;margin-inline:0;padding-inline:0;overflow:visible}
+#visita{grid-template-columns:1fr 1fr}.mapa img{aspect-ratio:auto;height:100%;min-height:100%}
+}
+@media(min-width:900px){.cartao{display:grid;grid-template-columns:.62fr 1fr;gap:0 clamp(50px,7vw,120px)}.cartao h2{grid-column:1}.cartao .sub{grid-column:1;align-self:start}#pedido{grid-column:2;grid-row:1/3}.cartao{grid-template-rows:auto 1fr}}
+@media(max-width:379px){dl{font-size:.92rem}}
+@media(max-height:640px) and (max-width:899px){.logo{width:92px}.fala p{margin:10px 0 12px}h1{font-size:21vw}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+#detalhes img,#detalhes video,.nada{animation:chega linear both;animation-timeline:view();animation-range:entry 0% cover 60%}
+@keyframes chega{from{transform:scale(1.16)}}
+#servicos h2,#marcar h2,.info h2{animation:entra linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+@keyframes entra{from{transform:translateY(60px)}}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+#topo::before{display:none}
+#marcar .liga{color:#17110d;text-decoration-color:currentColor}.info h2{font-size:clamp(2.6rem,5vw,5rem)!important}
+
+
+.ditos h2,.oficio h2,.cartao h2{line-height:1}
+.s-nome{font-size:clamp(1.5rem,7.2vw,4.4rem)}#servicos li a{gap:16px}
+.info h2{font-size:clamp(1.9rem,9vw,4rem)!important;white-space:nowrap;line-height:1}
+#servicos video{filter:brightness(.82) contrast(1.08)}
+@media(min-width:900px){h1{font-size:clamp(5rem,min(12.1vw,27svh),17rem)}.palco>img{object-position:50% 37%}.s-nome{font-size:clamp(2.2rem,3.7vw,4.8rem)}.info h2{font-size:clamp(2.4rem,4.3vw,5rem)!important}}
+</style>
+</head>
+<body>
+<header id="topo">
+  <a href="#inicio" class="marca" aria-label="Be The Boss Barber Shop, início"><img src="m/logo.svg" alt="" width="66" height="56"></a>
+  <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#parede">Cortes</a><a href="#opinioes">Opiniões</a><a href="#visita">Visita</a></nav>
+  <a class="botao" href="#marcar">Marcar</a>
+</header>
+<main>
+<section id="inicio"><div class="palco">
+  <img class="pb" src="m/abertura-pb.webp" alt="">
+  <img class="janela" src="m/abertura.webp" alt="Cliente de cabelo penteado para trás, junto à parede de quadros da Be The Boss" fetchpriority="high">
+  <svg class="losango" viewBox="-118 -100 236 200" aria-hidden="true"><path d="M0-99 117 0 0 99-117 0z"/><path class="t" d="M0-90 106 0 0 90-106 0z"/><path d="M0-86 101.500 0 0 86-101.500 0z"/></svg>
+  <div class="fala"><img class="logo" src="m/logo.svg" alt="Be The Boss Barber Shop" width="957" height="811">
+    <div><h1><span>Be the</span> <span>Boss</span></h1>
+    <p>Barbearia moderna na Rua Formosa, Porto. Desde 2015.</p>
+    <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="#parede">Ver cortes</a></div></div>
+  </div>
+</div></section>
+<section id="parede" aria-label="Cortes da casa"><div class="tela">
+  <div class="muro"><figure class="q" data-x="-1" data-y="0.18" aria-hidden="true"><div><img src="m/corte-curto-pb.webp" alt=""></div></figure><figure class="q cena-q" data-x="0" data-y="0"><div><img src="m/classico-grisalho-pb.webp" alt="" style="object-position:50% 50%"><img class="cor" src="m/classico-grisalho.webp" alt="Cabelo grisalho penteado para trás e barba cheia aparada" style="object-position:50% 50%"></div></figure><figure class="q" data-x="1" data-y="0.18" aria-hidden="true"><div><img src="m/degrade-loiro-pb.webp" alt=""></div></figure><figure class="q cena-q" data-x="2" data-y="0"><div><img src="m/risca-pb.webp" alt="" style="object-position:40% 50%"><img class="cor" src="m/risca.webp" alt="Cabelo curto com risca marcada e barba desenhada" style="object-position:40% 50%"></div></figure><figure class="q lg" data-x="3" data-y=".18" aria-hidden="true"><div><img src="m/logo.svg" alt=""></div></figure><figure class="q" data-x="-1" data-y="1.4" aria-hidden="true"><div><img src="m/nuca-barba-pb.webp" alt=""></div></figure><figure class="q cena-q" data-x="2" data-y="1.22"><div><img src="m/caracois-riscas-pb.webp" alt="" style="object-position:50% 50%"><img class="cor" src="m/caracois-riscas.webp" alt="Cabelo encaracolado com degradê na nuca" style="object-position:50% 50%"></div></figure><figure class="q" data-x="1" data-y="1.4" aria-hidden="true"><div><img src="m/barba-grisalha-pb.webp" alt=""></div></figure><figure class="q cena-q" data-x="0" data-y="1.22"><div><img src="m/penteado-atras-pb.webp" alt="" style="object-position:42% 50%"><img class="cor" src="m/penteado-atras.webp" alt="Cabelo penteado para trás, com o espelho redondo da sala ao fundo" style="object-position:42% 50%"></div></figure><figure class="q" data-x="3" data-y="1.4" aria-hidden="true"><div><img src="m/corte-curto-pb.webp" alt=""></div></figure></div>
+  <div class="ditos">
+    <div><h2>Clássico com barba</h2><p>Penteado para trás, barba cheia e aparada.</p></div>
+    <div><h2>Risca marcada</h2><p>Uma linha limpa, da testa à nuca.</p></div>
+    <div><h2>Caracóis soltos</h2><p>Volume em cima, degradê na nuca.</p></div>
+    <div><h2>Todo para trás</h2><p>Comprimento em cima, pescoço limpo.</p></div>
+  </div>
+</div></section>
+<section id="servicos">
+  <div class="oficio"><h2>Senta-te.<br>O que vai ser?</h2><ul class="lista"><li><a href="#marcar" data-servico="Corte"><span class="s-nome">Corte</span></a></li><li><a href="#marcar" data-servico="Barba"><span class="s-nome">Barba</span></a></li><li><a href="#marcar" data-servico="Corte e barba"><span class="s-nome">Corte e barba</span></a></li></ul></div>
+  <figure><svg class="losango" viewBox="-118 -100 236 200" aria-hidden="true"><path d="M0-99 117 0 0 99-117 0z"/><path class="t" d="M0-90 106 0 0 90-106 0z"/><path d="M0-86 101.500 0 0 86-101.500 0z"/></svg><div><video muted loop playsinline preload="none" poster="m/sala.webp" data-src="m/sala.mp4" aria-label="A placa de madeira da Be The Boss pendurada na sala"></video></div></figure>
+</section>
+<section id="opinioes">
+  <img class="fundo" src="m/degrade-loiro.webp" alt="Cliente com degradê acabado, na cadeira" loading="lazy">
+  <div class="txt"><div class="nota"><b>4,8</b><p>318 avaliações no Google</p></div>
+  <blockquote><p>Melhor barbeiro do Porto fácil! Ambiente espetacular! 5 estrelas!</p><cite>M T, no Google</cite></blockquote>
+  <a class="liga" href="https://www.google.com/maps/search/?api=1&amp;query=Be+The+Boss+Barber+Shop+Rua+Formosa+89+Porto" target="_blank" rel="noopener">Ler no Google <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</section>
+<section id="marcar">
+  <div class="cartao">
+  <h2>Marca a tua hora</h2><p class="sub">Escolhe aqui e envia o pedido por WhatsApp. A hora fica marcada quando a barbearia responder.</p>
+  <form id="pedido">
+    <label>Serviço<select id="q-servico"><option value="Corte">Corte</option><option value="Barba">Barba</option><option value="Corte e barba">Corte e barba</option></select></label>
+    <fieldset><legend>Dia</legend><div class="fila" id="q-dia"></div></fieldset>
+    <fieldset><legend>Hora preferida</legend><div class="fila" id="q-hora"></div></fieldset>
+    <div class="fecho"><p id="resumo" aria-live="polite">Diz-nos o serviço, o dia e a hora que preferes.</p>
+    <a class="botao grande" id="enviar" href="https://wa.me/351918904560" target="_blank" rel="noopener">Enviar por WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </form></div>
+</section>
+<section id="visita">
+  <div class="mapa"><img src="m/abertura.webp" alt="Cliente na cadeira, junto à parede de quadros da Be The Boss" loading="lazy"></div>
+  <div class="info"><p class="agora"><b id="estado">De terça a sábado</b> <span id="estado-txt"></span></p>
+    <h2>R. Formosa, 89</h2><p class="local">4000-250 Porto</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=Be+The+Boss+Barber+Shop,+Rua+Formosa+89,+4000-250+Porto" target="_blank" rel="noopener">Como chegar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="tel:+351918904560">+351 918 904 560</a></div>
+  <dl><div data-dia="2"><dt>Terça</dt><dd>10:00 às 19:00</dd></div><div data-dia="3"><dt>Quarta</dt><dd>10:00 às 19:00</dd></div><div data-dia="4"><dt>Quinta</dt><dd>10:00 às 19:00</dd></div><div data-dia="5"><dt>Sexta</dt><dd>10:00 às 19:00</dd></div><div data-dia="6"><dt>Sábado</dt><dd>10:00 às 19:00</dd></div></dl></div>
+</section>
+</main>
+<footer>
+  <img src="m/logo.svg" alt="Be The Boss Barber Shop" width="957" height="811" loading="lazy">
+  <nav aria-label="Contactos"><a href="https://www.instagram.com/bethebossbarbershop/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/351918904560" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+351918904560">Telefone</a></nav>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da Be The Boss Barber Shop.</small>
+</footer>
+<div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:+351918904560">Ligar</a></div>
+<script>window.D={"whatsapp": "351918904560", "horario": {"2": [10, 19], "3": [10, 19], "4": [10, 19], "5": [10, 19], "6": [10, 19]}, "nome": "Be The Boss Barber Shop"};
+/* abertura: o losango do logótipo abre a foto. parede: a câmara anda de quadro em quadro */
+{const I=document.querySelector('#inicio'),P=I.querySelector('.palco'),L=document.querySelector('#parede'),T=L.querySelector('.tela'),Q=[...L.querySelectorAll('.q')],C=[...L.querySelectorAll('.cena-q')],F=[...L.querySelectorAll('.ditos>div')],n=C.length;
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElement.classList.add('anda');
+const X=e=>+e.dataset.x*1.0,Y=e=>+e.dataset.y,W=.82,ease=t=>t*t*(3-2*t);let k='',U=0;
+/* a ordem das cenas segue a ordem no HTML: 0, 1, 2, 3 */
+window.cenaExtra=()=>{const h=innerHeight,w=innerWidth,ri=I.getBoundingClientRect();
+if(ri.bottom>0){const p=Math.min(1,Math.max(0,-ri.top/(ri.height-h)));P.style.setProperty('--s',(1+p*p*2.6).toFixed(3))}
+const r=L.getBoundingClientRect();if(r.top>h||r.bottom<-h)return;const H=T.offsetHeight,g=w>=900;
+if(k!==w+'x'+H){k=w+'x'+H;U=g?H*1.02:Math.max(H*.86,w*1.24);T.style.setProperty('--u',U+'px');Q.forEach(q=>{q.style.width=U*W+'px';q.style.height=U+'px'})}
+const pr=Math.min(1,Math.max(0,-r.top/(r.height-h))),en=Math.min(1,Math.max(0,1-r.top/h)),q=pr*(n-.45),i=Math.min(n-1,Math.floor(q)),t=i<n-1?ease(Math.min(1,Math.max(0,(q-i-.45)/.55))):0,a=C[i],b=C[Math.min(n-1,i+1)];
+const d=Math.sin(Math.PI*t),s=(1-(g?.5:.56)*d)*(r.top>0?.6+.4*ease(en):1),cx=X(a)+(X(b)-X(a))*t+W/2,cy=(Y(a)+(Y(b)-Y(a))*t+.5)*(1-d)+1.1*d;
+const ox=w*(g?.7-.2*d:.5),oy=H*(g?.5:.45+.05*d);
+Q.forEach(e=>{const x=ox+(X(e)-cx)*1.0*U*s,y=oy+(Y(e)-cy)*U*s,v=x<w&&x+U*W*s>0&&y<H&&y+U*s>0;e.style.visibility=v?'visible':'hidden';if(v)e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${s.toFixed(4)})`});
+const at=r.top>h*.5?-1:t<.22?i:t>.78?i+1:-1;C.forEach((c,j)=>c.classList.toggle('on',j===at));F.forEach((f,j)=>f.classList.toggle('on',j===at))}}}
+(()=>{'use strict';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,largo=matchMedia('(min-width:900px)');
+/* sem zoom no telemóvel, sem prejudicar o scroll */
+['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
+/* vídeos: só carregam perto do ecrã e só tocam à vista */
+const tocar=v=>{if(calmo)return;if(!v.src&&v.dataset.src)v.src=v.dataset.src;const p=v.play();p&&p.catch(()=>{})};
+if(calmo)$$('video[autoplay]').forEach(v=>v.pause());
+const vis=new Set(),io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:i})=>{if(i&&!(v.dataset.so&&(v.dataset.so==='largo')!==largo.matches)){vis.add(v);tocar(v)}else{vis.delete(v);v.pause()}}),{rootMargin:'15% 0px'});
+$$('video:not([data-cena])').forEach(v=>{v.muted=true;io.observe(v)});
+/* poupança de energia no iPhone recusa o autoplay: tenta ao primeiro toque */
+addEventListener('touchend',()=>vis.forEach(v=>v.paused&&tocar(v)),{once:true,passive:true});
+/* scroll */
+const topo=$('#topo'),barra=$('#barra'),rit=$('#ritual'),cena=$('.cena'),ps=$$('.passo'),lados=$$('.lado'),mar=$('#marcar');let at=0,pede=0;
+const quadro=()=>{pede=0;const y=scrollY,h=innerHeight;topo.classList.toggle('cheio',y>h*.8);
+ const m=mar.getBoundingClientRect();barra.classList.toggle('on',y>h*.8&&(m.top>h*.7||m.bottom<h*.2));
+ if(largo.matches&&!calmo&&y<h*1.1)lados.forEach(l=>l.firstElementChild.style.transform=`translateY(${y*l.dataset.ritmo}px)`);
+ window.cenaExtra&&cenaExtra(calmo);if(!rit)return;const r=rit.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-h)));cena.style.setProperty('--p',p.toFixed(3));
+ const i=Math.min(ps.length-1,Math.floor(p*ps.length));if(i!==at){ps[at].classList.remove('on');ps[i].classList.add('on');at=i}};
+const mov=()=>{if(!pede)pede=requestAnimationFrame(quadro)};addEventListener('scroll',mov,{passive:true});addEventListener('resize',mov);quadro();
+/* aberto agora, na hora de Lisboa (dia sem informação: undefined; fechado: null) */
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const agora=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Lisbon'})),H=D.horario,pares=h=>h?h.reduce((r,v,i)=>i%2?r:[...r,[v,h[i+1]]],[]):[],hm=v=>`${Math.floor(v)}:${v%1?'30':'00'}`;
+{const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
+ const P=pares(h),ab=P.find(x=>t>=x[0]&&t<x[1]),px=P.find(x=>t<x[0]);
+ if(ab){a='Aberto agora';b=`até às ${hm(ab[1])}`}
+ else if(px){a=px===P[0]?'Abre hoje':'Reabre hoje';b=`às ${hm(px[0])}`}
+ else if(h===undefined){a=cap(nm[d]);b='confirma o horário por telefone'}
+ else{let k=1;while(!H[(d+k)%7])k++;const x=(d+k)%7;a='Fechado agora';b=`abre ${k===1?'amanhã':nm[x]} às ${hm(H[x][0])}`}
+ $('#estado').textContent=a;$('#estado-txt').textContent=b;const l=$(`dl [data-dia="${d}"]`);l&&l.classList.add('hoje')}
+/* marcação */
+const S=$('#q-servico'),B=$('#q-barbeiro'),qd=$('#q-dia'),qh=$('#q-hora'),R=$('#resumo'),E=$('#enviar'),prem=new Set((D.premium||[]).map(p=>p[0]));let dia=null,hora=null;
+const n0=agora(),dias=[];for(let k=0;dias.length<10;k++){const x=new Date(n0);x.setDate(x.getDate()+k);dias.push(x)}
+const sem=x=>x.toLocaleDateString('pt-PT',{weekday:'short'}).replace('.',''),dm=x=>x.toLocaleDateString('pt-PT',{day:'numeric',month:'long'});
+const horas=x=>{const h=H[x.getDay()];if(!h)return[];const r=[],hj=x.toDateString()===n0.toDateString(),t=n0.getHours()+n0.getMinutes()/60;for(const[i,f]of pares(h))for(let q=i;q<f;q+=.5)if(!hj||q>t+.5)r.push(hm(q));return r};
+const botoes=(el,l,sel,f)=>{el.replaceChildren(...l.map(([v,html,off])=>{const b=document.createElement('button');b.type='button';b.innerHTML=html;b.disabled=!!off;b.setAttribute('aria-pressed',v===sel);b.onclick=()=>{$$('button',el).forEach(o=>o.setAttribute('aria-pressed',o===b));f(v)};return b}))};
+const verHoras=()=>{const l=horas(dia);if(!l.includes(hora))hora=null;botoes(qh,l.map(h=>[h,h]),hora,h=>{hora=h;resumo()})};
+const resumo=()=>{const s=S.value,b=B?B.value:'',q=dia&&hora?`${cap(sem(dia))}, ${dm(dia)}, às ${hora}`:null;
+ R.textContent=q?`${s}${b?' com '+b:''}. ${q}.`.replace(/com o Alejandro com .*?\./,'com o Alejandro.'):`${s}. Falta escolher a hora.`;
+ const sv=prem.has(s)||!b?s:`${s} com ${b}`;
+ E.href='https://wa.me/'+D.whatsapp+'?text='+encodeURIComponent(q?`Olá! Queria marcar: ${sv}. ${q}. Têm vaga?`:`Olá! Queria marcar: ${sv}. Que horas têm livres?`)};
+const serv=()=>{const p=prem.has(S.value);if(B){if(p)B.value=B.options[1].value;B.disabled=p}resumo()};
+S.onchange=serv;if(B)B.onchange=resumo;
+dia=dias.find(x=>horas(x).length);
+botoes(qd,dias.map(x=>[x,`${cap(sem(x))}<small>${x.getDate()}/${x.getMonth()+1}${H[x.getDay()]===null?' fechado':''}</small>`,!horas(x).length]),dia,x=>{dia=x;verHoras();resumo()});verHoras();
+$$('[data-servico]').forEach(a=>a.addEventListener('click',()=>{S.value=a.dataset.servico;serv()}));serv();
+})();
+</script>
+</body>
+</html>
