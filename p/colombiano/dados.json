@@ -1,0 +1,18 @@
+{
+ "titulo":"Barbearia do Colombiano | Telheiras, Lisboa",
+ "descricao":"Corte, barba e toalha quente em Telheiras. Marcação online ou por WhatsApp.",
+ "nome":"Barbearia do Colombiano",
+ "whatsapp":"351924013128","telefone":"+351 924 013 128",
+ "instagram":"barbeariadocolombiano_",
+ "agenda":"https://agenda.strivaapp.com/barbearia-do-colombiano",
+ "morada":"Rua Professor Francisco Gentil 24B","local":"Telheiras, 1600-625 Lisboa",
+ "horario":{"1":[10,20],"2":[10,20],"3":[10,20],"4":[10,20],"5":[10,20],"6":null,"0":[10,18]},
+ "barbeiros":["Alejandro Rendón","Matheus Moreira","Johny Melo","Samuel Leandro","Diego Oliveira"],
+ "servicos":[
+  ["Cabelo",[["Corte","18",30,"O barbeiro ouve primeiro, corta depois."],["Corte rapado","15",30,"À máquina, com um só pente."],["Coloração","25",30,""],["Hidratação capilar","12",15,""],["Botox capilar","30",60,"Nutrição intensiva, menos volume e menos frizz."],["Lavagem","5",5,""]]],
+  ["Barba",[["Barba","15",30,"Esfoliação, massagem e toalhas quentes."],["Contornos","5",10,""],["Bigode","7",5,""]]],
+  ["Conjuntos",[["Corte e barba","30",60,""],["Corte, barba e sobrancelhas","35",60,""]]],
+  ["Rosto",[["Limpeza de pele","25",30,""],["Sobrancelhas","5",5,""],["Depilação de nariz","10",10,""],["Depilação de nariz e orelhas","15",15,""]]]
+ ],
+ "premium":[["Corte com o Alejandro","20",45],["Barba com o Alejandro","17",45],["Corte e barba com o Alejandro","35",90]]
+}

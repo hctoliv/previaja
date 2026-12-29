@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>{{TITULO}}</title>
+<meta name="description" content="{{DESCRICAO}}">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f1211">
+<meta property="og:title" content="{{TITULO}}">
+<meta property="og:description" content="{{DESCRICAO}}">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/colombiano/m/og.jpg">
+<link rel="icon" href="m/simbolo.svg" type="image/svg+xml">
+<link rel="preload" href="m/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header id="topo">
+  <a href="#inicio" class="marca" aria-label="{{NOME}}, início"><img src="m/simbolo.svg" alt="" width="46" height="46"></a>
+  <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#trabalho">Trabalho</a><a href="#alejandro">Alejandro</a><a href="#visita">Visita</a></nav>
+  <a class="botao" href="#marcar">Marcar</a>
+</header>
+<main>
+<section id="inicio">
+  <div class="palco">
+    <div class="painel lado" data-ritmo="-.10"><video muted loop playsinline preload="none" poster="m/tesoura.webp" data-src="m/tesoura.mp4" data-so="largo" aria-hidden="true"></video></div>
+    <div class="painel meio"><video id="v-abertura" muted loop playsinline autoplay preload="auto" poster="m/abertura.webp" src="m/abertura.mp4" aria-hidden="true"></video></div>
+    <div class="painel lado" data-ritmo=".10"><video muted loop playsinline preload="none" poster="m/maquina.webp" data-src="m/maquina.mp4" data-so="largo" aria-hidden="true"></video></div>
+  </div>
+  <div class="fala">
+    <h1><span>Senta-te.</span> <span>O resto é connosco.</span></h1>
+    <div class="fala-pe">
+      <p>Corte, barba e toalha quente em Telheiras, Lisboa.</p>
+      <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="liga" href="#servicos">Ver preços</a></div>
+    </div>
+  </div>
+</section>
+
+<div id="factos">
+  <a href="#opinioes"><b>5,0</b><span>no Google, com 553 avaliações</span></a>
+  <a href="#visita"><b id="estado">10h às 20h</b><span id="estado-txt">de segunda a sexta</span></a>
+  <a href="#visita"><b>Telheiras</b><span>{{MORADA}}</span></a>
+</div>
+
+<section id="ritual" aria-label="Como é uma visita">
+  <div class="cena">
+    <article class="passo on"><img src="m/conversa-1600.webp" srcset="m/conversa-800.webp 800w,m/conversa-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Barbeiro a ouvir o cliente em frente ao espelho" style="object-position:60% 30%"><div><h2>Primeiro, ouvimos</h2><p>Como usas o cabelo, o que te incomoda e o que queres mudar. Só depois pegamos na tesoura.</p></div></article>
+    <article class="passo"><img src="m/pente-1600.webp" srcset="m/pente-800.webp 800w,m/pente-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Barbeiro concentrado a cortar cabelo encaracolado"><div><h2>Depois, o corte</h2><p>À tesoura ou à máquina, adaptado ao teu tipo de cabelo e à forma como o penteias.</p></div></article>
+    <article class="passo"><img src="m/espuma-1600.webp" srcset="m/espuma-800.webp 800w,m/espuma-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Alejandro a massajar a barba de um cliente com espuma" style="object-position:50% 70%"><div><h2>Toalha quente e espuma</h2><p>Esfoliação, massagem e calor. A pele descansa antes da lâmina.</p></div></article>
+    <article class="passo"><img src="m/navalha-1600.webp" srcset="m/navalha-800.webp 800w,m/navalha-1600.webp 1600w" sizes="(min-width:900px) 60vw,180vw" alt="Barba feita à navalha" style="object-position:30% 50%"><div><h2>A navalha, com calma</h2><p>Contornos limpos e barba alinhada ao desenho do teu rosto.</p></div></article>
+    <article class="passo"><img src="m/espelho-1600.webp" srcset="m/espelho-800.webp 800w,m/espelho-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Alejandro a mostrar o resultado ao cliente num espelho"><div><h2>E o espelho</h2><p>Vês de todos os lados e levas para casa a forma de o repetir.</p></div></article>
+    <div class="fio" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="cab"><h2>Serviços e preços</h2><p>Toca num serviço para o levar para a marcação.</p></div>
+  <div class="grupos">{{GRUPOS}}</div>
+  <div class="premium">
+    <img src="m/pinca-1600.webp" srcset="m/pinca-800.webp 800w,m/pinca-1600.webp 1600w" sizes="(min-width:900px) 50vw,100vw" alt="Alejandro Rendón a aparar uma barba à tesoura" loading="lazy">
+    <div><h3>Na cadeira do Alejandro</h3><p>Mais tempo, com o fundador da casa. No fim, mostra-te como pentear e cuidar em casa.</p><ul>{{PREMIUM}}</ul></div>
+  </div>
+  <a class="plano" href="{{AGENDA}}" target="_blank" rel="noopener"><span><b>Plano de cortes, 29,90&nbsp;€ por mês</b>Segunda, terça e quarta, no máximo uma vez por semana.</span><span class="liga">Ver o plano {{SETA}}</span></a>
+</section>
+
+<section id="trabalho">
+  <div class="cab"><h2>Saído destas cadeiras</h2><a class="liga" href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener">@{{INSTAGRAM}}</a></div>
+  <div class="mural">
+    <figure class="alto"><video muted loop playsinline preload="none" poster="m/resultado.webp" data-src="m/resultado.mp4" aria-label="Resultado de um corte clássico, com o letreiro da casa ao fundo"></video></figure>
+    <figure><img src="m/caracois-800.webp" alt="Cabelo encaracolado com risco desenhado na lateral" loading="lazy"></figure>
+    <figure class="largo"><img src="m/cadeiras-1600.webp" srcset="m/cadeiras-800.webp 800w,m/cadeiras-1600.webp 1152w" sizes="(min-width:900px) 50vw,100vw" alt="Cadeiras verdes em capitoné e azulejo verde" loading="lazy" style="object-position:50% 62%"></figure>
+    <figure class="alto"><video muted loop playsinline preload="none" poster="m/acabamento.webp" data-src="m/acabamento.mp4" aria-label="Corte e acabamento à tesoura"></video></figure>
+    <figure><img src="m/veado-800.webp" alt="O veado de cachecol, na parede da barbearia" loading="lazy"></figure>
+    <figure class="largo"><img src="m/salapb-800.webp" srcset="m/salapb-800.webp 800w,m/salapb-1600.webp 1200w" sizes="(min-width:900px) 50vw,100vw" alt="Três barbeiros a trabalhar lado a lado" loading="lazy" style="object-position:50% 45%"></figure>
+  </div>
+</section>
+
+<section id="alejandro">
+  <div class="retrato"><img src="m/alejandro-1600.webp" srcset="m/alejandro-800.webp 800w,m/alejandro-1600.webp 1066w" sizes="(min-width:900px) 50vw,100vw" alt="Alejandro Rendón sentado numa das cadeiras verdes da barbearia" loading="lazy"></div>
+  <div class="hist">
+    <h2>De Salgar a Telheiras</h2>
+    <p class="abre">Alejandro Rendón aprendeu o ofício na Colômbia, ensinou-o no Brasil e trouxe-o para Lisboa.</p>
+    <ol>
+      <li><b>1999</b><p>Em Medellín, aos 13 anos, descobre a barbearia pela mão do primo, Carlos Mejia.</p></li>
+      <li><b>2004</b><p>Abre a primeira casa, a Barbearia La Corte. Tem 18 anos.</p></li>
+      <li><b>2014</b><p>Vai ao Brasil ver o Mundial, fica e funda a Colômbia Barbershop.</p></li>
+      <li><b>2015</b><p>Começa a dar formação. Passam por ele mais de 1500 alunos, no Brasil e na Colômbia.</p></li>
+      <li><b>2021</b><p>Abre a Barbearia do Colombiano, em Telheiras.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="equipa">
+  <img src="m/equipa-1600.webp" srcset="m/equipa-800.webp 800w,m/equipa-1600.webp 1600w" sizes="100vw" alt="Equipa da Barbearia do Colombiano, de preto, sentada à porta da casa" loading="lazy">
+  <div><h2>Escolhe o teu barbeiro</h2><ul>{{EQUIPA}}</ul></div>
+</section>
+
+<section id="opinioes">
+  <div class="nota"><b>5,0</b><p>553 avaliações no Google</p><a class="liga" href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+do+Colombiano+Lisboa" target="_blank" rel="noopener">Ler no Google {{SETA}}</a></div>
+  <div class="frases">
+    <blockquote><p>Fomos bem recebidos desde o primeiro dia e saímos sempre muito satisfeitos.</p><cite>André CF</cite></blockquote>
+    <blockquote><p>Muito bom espaço, muito confortável e excelentes funcionários!</p><cite>Canal dos 4</cite></blockquote>
+    <blockquote><p>Cortam muito bem, recomendo a todos.</p><cite>Martxi</cite></blockquote>
+  </div>
+</section>
+
+<section id="marcar">
+  <div class="cab"><h2>Marca a tua hora</h2><p>Escolhe aqui e envia o pedido por WhatsApp. A hora fica marcada quando a barbearia responder.</p></div>
+  <form id="pedido">
+    <div class="campos">
+      <label>Serviço<select id="q-servico">{{OPCOES}}</select></label>
+      <label>Barbeiro<select id="q-barbeiro"><option value="">Sem preferência</option>{{BARBEIROS}}</select></label>
+    </div>
+    <fieldset><legend>Dia</legend><div class="fila" id="q-dia"></div></fieldset>
+    <fieldset><legend>Hora preferida</legend><div class="fila horas" id="q-hora"></div></fieldset>
+    <div class="fecho"><p id="resumo" aria-live="polite">Diz-nos o serviço, o dia e a hora que preferes.</p>
+      <a class="botao grande" id="enviar" href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">Enviar por WhatsApp {{SETA}}</a>
+      <a class="liga" href="{{AGENDA}}" target="_blank" rel="noopener">Ou ver as vagas na agenda online</a></div>
+  </form>
+</section>
+
+<section id="visita">
+  <div class="info">
+    <h2>{{MORADA}}</h2>
+    <p class="local">{{LOCAL}}</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=Barbearia+do+Colombiano,+Rua+Professor+Francisco+Gentil+24B,+Lisboa" target="_blank" rel="noopener">Como chegar {{SETA}}</a><a class="liga" href="tel:{{TEL}}">{{TELEFONE}}</a></div>
+    <dl>{{HORARIO}}</dl>
+  </div>
+  <div class="mapa"><img src="m/sala-1600.webp" srcset="m/sala-800.webp 800w,m/sala-1600.webp 1600w" sizes="(min-width:900px) 50vw,100vw" alt="Interior da Barbearia do Colombiano" loading="lazy"></div>
+</section>
+</main>
+<footer>
+  <img src="m/logo.svg" alt="Colombiano Barbearia" width="2214" height="1650" loading="lazy">
+  <nav aria-label="Contactos"><a href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">WhatsApp</a><a href="{{AGENDA}}" target="_blank" rel="noopener">Agenda online</a></nav>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da Barbearia do Colombiano.</small>
+</footer>
+<div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:{{TEL}}">Ligar</a></div>
+<script>window.D={{DADOS}};
+{{JS}}</script>
+</body>
+</html>
