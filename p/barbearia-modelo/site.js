@@ -38,18 +38,18 @@ $('lista').onclick = e => { const a = e.target.closest('a'); if (a) { document.q
 // horário, sempre pela hora de Portugal
 const agora = () => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x => [x.type,x.value]));
   const d = new Date(Date.UTC(p.year,p.month-1,p.day)); return { d, dia: d.getUTCDay(), m: p.hour*60 + +p.minute }; };
-const pares = h => { const l = []; for (let i = 0; h && i < h.length; i += 2) l.push([h[i],h[i+1]]); return l; };
+const pares = h => { const l = []; for (let i = 0; Array.isArray(h) && i < h.length; i += 2) l.push([h[i],h[i+1]]); return l; };
 const A = agora(), hj = pares(M.horario[A.dia]), aberto = hj.find(p => A.m >= min(p[0]) && A.m < min(p[1])), depois = hj.find(p => A.m < min(p[0]));
-$('horario').innerHTML = [1,2,3,4,5,6,0].map(d => `<div class="${d===A.dia?'hoje':''}"><dt>${dias[d]}</dt><dd>${M.horario[d] ? pares(M.horario[d]).map(p => p.join(' às ')).join('<br>') : 'Fechado'}</dd></div>`).join('');
+$('horario').innerHTML = [1,2,3,4,5,6,0].map(d => `<div class="${d===A.dia?'hoje':''}"><dt>${dias[d]}</dt><dd>${typeof M.horario[d] === 'string' ? esc(M.horario[d]) : M.horario[d] ? pares(M.horario[d]).map(p => p.join(' às ')).join('<br>') : 'Fechado'}</dd></div>`).join('');
 $('estado').textContent = aberto ? `Aberto até às ${aberto[1]}` : depois ? `Abre hoje às ${depois[0]}` : 'Fechado agora';
-$('contactos').innerHTML = [`<a href="tel:${esc(M.telefone.replace(/ /g,''))}">${esc(M.telefone)}</a>`, M.instagram && `<a href="https://www.instagram.com/${esc(M.instagram)}/">@${esc(M.instagram)}</a>`, M.mapa && `<a href="${esc(M.mapa)}">Ver no mapa</a>`].filter(Boolean).join('<br>');
+$('contactos').innerHTML = [`<a href="tel:${esc(M.telefone.replace(/ /g,''))}">${esc(M.telefone)}</a>`, M.instagram && `<a href="https://www.instagram.com/${esc(M.instagram)}/">@${esc(M.instagram)}</a>`, M.agenda && `<a href="${esc(M.agenda)}">Agenda online</a>`, M.mapa && `<a href="${esc(M.mapa)}">Ver no mapa</a>`].filter(Boolean).join('<br>');
 
 // marcação
 const opcoes = (id, nome, l) => $(id).innerHTML = l.map(([v,t],i) => `<label><input type="radio" id="${nome}-${i}" name="${nome}" value="${esc(v)}" ${i?'':'checked'}><span>${esc(t)}</span></label>`).join('');
 opcoes('q-servico','servico', M.servicos.map((s,i) => [i,s.nome]));
 opcoes('q-barbeiro','barbeiro', [['','Sem preferência'], ...M.equipa.map(n => [n,n])]);
 const datas = [];
-for (let i = 0; datas.length < 5 && i < 21; i++) { const d = new Date(A.d.getTime() + i*864e5), h = M.horario[d.getUTCDay()]; if (h && (i || A.m < min(h.at(-1)) - 90)) datas.push({ d, h, i }); }
+for (let i = 0; datas.length < 5 && i < 21; i++) { const d = new Date(A.d.getTime() + i*864e5), h = M.horario[d.getUTCDay()]; if (Array.isArray(h) && (i || A.m < min(h.at(-1)) - 90)) datas.push({ d, h, i }); }
 const dt = (d,o) => new Intl.DateTimeFormat('pt-PT',{timeZone:'UTC',...o}).format(d);
 opcoes('q-dia','dia', datas.map((x,i) => [i, x.i===0 ? 'Hoje' : x.i===1 ? 'Amanhã' : dt(x.d,{weekday:'short',day:'numeric',month:'short'})]));
 const val = n => document.querySelector(`[name=${n}]:checked`)?.value;

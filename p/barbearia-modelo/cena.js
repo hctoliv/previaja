@@ -35,8 +35,8 @@ const brilho = (x,y,z,w,h,o,c=luzBranca) => { const s = new THREE.Sprite(new THR
 
 // sala: 9 de largo, 4.6 de alto, de z=9 a z=-17
 const L = 4.5, A = 4.6, Z0 = 9, Z1 = -17, comp = Z0-Z1, zc = (Z0+Z1)/2;
-const ripas = pinta(256,8,(x)=>{ x.fillStyle='#fff'; x.fillRect(0,0,256,8); for(let i=0;i<256;i+=16){ x.fillStyle='#8a8a8a'; x.fillRect(i,0,5,8); x.fillStyle='#c4c4c4'; x.fillRect(i+5,0,2,8);} });
-ripas.wrapS = THREE.RepeatWrapping; ripas.repeat.set(8,1); m.parede.map = ripas; m.parede.bumpMap = ripas; m.parede.bumpScale = 2;
+const ripas = K.parede === 'azulejo' ? pinta(256,512,x => { x.fillStyle='#4a4a4a'; x.fillRect(0,0,256,512); for (let i=0;i<4;i++) for (let j=0;j<4;j++) { const v = 175+((i*7+j*5)%6)*14, g = x.createLinearGradient(i*64,0,i*64+64,0); g.addColorStop(0,`rgb(${v},${v},${v})`); g.addColorStop(.5,'#fff'); g.addColorStop(1,`rgb(${v-35},${v-35},${v-35})`); x.fillStyle = g; x.fillRect(i*64+2,j*128+2,60,124); } }) : pinta(256,8,(x)=>{ x.fillStyle='#fff'; x.fillRect(0,0,256,8); for(let i=0;i<256;i+=16){ x.fillStyle='#8a8a8a'; x.fillRect(i,0,5,8); x.fillStyle='#c4c4c4'; x.fillRect(i+5,0,2,8);} });
+ripas.wrapS = THREE.RepeatWrapping; ripas.wrapT = THREE.RepeatWrapping; if (K.parede === 'azulejo') { ripas.repeat.set(22,2.2); m.parede.roughness = .22; } else ripas.repeat.set(8,1); m.parede.map = ripas; m.parede.bumpMap = ripas; m.parede.bumpScale = 2;
 for (const l of [-1,1]) { const p = mesh(new THREE.PlaneGeometry(comp,A), m.parede, l*L, A/2, zc); p.rotation.y = -l*Math.PI/2; }
 mesh(new THREE.PlaneGeometry(2*L,A), m.parede, 0, A/2, Z1);
 const t = mesh(new THREE.PlaneGeometry(2*L,comp), m.tecto, 0, A, zc); t.rotation.x = Math.PI/2;

@@ -22,9 +22,10 @@ window.MARCA = {
   telefone: "+351 900 000 000",
   instagram: "",               // só o nome da conta, sem @
   morada: "Rua do Exemplo 12, Lisboa",
+  agenda: "",                  // link de marcações que a barbearia já use
   mapa: "",                    // link do Google Maps
 
-  // 0 = domingo. null = fechado. [abre, fecha] ou, com pausa, [abre, fecha, abre, fecha]
+  // 0 = domingo. null = fechado. [abre, fecha] ou, com pausa, [abre, fecha, abre, fecha]. Texto, como "A confirmar", aparece tal e qual
   horario: { 1: null, 2: ["10:00","20:00"], 3: ["10:00","20:00"], 4: ["10:00","20:00"],
              5: ["10:00","20:00"], 6: ["09:00","19:00"], 0: null },
 
@@ -42,6 +43,6 @@ window.MARCA = {
 
   // fotografias autorizadas: [{ ficheiro: "fotos/1.jpg", texto: "Descrição" }]. Vazio: usa imagens da cena 3D
   notaFotos: "",
-  cena: { espelhos: "redondos", chao: "liso", tecto: "linhas" },   // ou "rectangulares", "xadrez", "molduras"
+  cena: { espelhos: "redondos", parede: "ripas", chao: "liso", tecto: "linhas" },   // ou "rectangulares", "azulejo", "xadrez", "molduras"
   fotos: []
 };
