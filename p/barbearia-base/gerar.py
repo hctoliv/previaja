@@ -17,7 +17,7 @@ def linha(s):
             + (f'<span class="s-min">{dur(m)}</span>' if m else '') + (f'<span class="s-preco">{pr}&nbsp;€</span>' if pr else '') + '</a></li>')
 grupos = ''.join(f'<section class="grupo"><h3>{e(g)}</h3><ul>{"".join(map(linha, l))}</ul></section>' if g else "".join(map(linha, l)) for g, l in D['servicos'])
 dias = [('Segunda','1'),('Terça','2'),('Quarta','3'),('Quinta','4'),('Sexta','5'),('Sábado','6'),('Domingo','0')]
-hor = ''.join(f'<div data-dia="{k}"><dt>{d}</dt><dd>{horas(D["horario"][k]) if D["horario"][k] else "Fechado"}</dd></div>' for d, k in dias)
+hor = ''.join(f'<div data-dia="{k}"><dt>{d}</dt><dd>{horas(D["horario"][k]) if D["horario"][k] else "Fechado"}</dd></div>' for d, k in dias if k in D['horario'])
 todos = [(g, s) for g, l in D['servicos'] for s in l] + [('Com o Alejandro', s) for s in D.get('premium', [])]
 op = ''; ant = None
 for g, s in todos:
