@@ -6,8 +6,10 @@
 2. python3 p/barbearia-modelo/nova-marca.py <slug>
    Gera p/<slug>/index.html. O motor 3D e o estilo são partilhados com o modelo.
 Opcional: p/<slug>/og.jpg (1200x630) para a imagem do link."""
-import sys, re, pathlib
+import sys, re, pathlib, hashlib
 from html import escape as e
+# a versão no endereço evita que o navegador misture ficheiros antigos com novos
+versao = lambda f: hashlib.md5(f.read_bytes()).hexdigest()[:8]
 aqui = pathlib.Path(__file__).resolve().parent
 for slug in sys.argv[1:]:
     d = aqui.parent/slug; t = (d/'marca.js').read_text()
@@ -17,5 +19,6 @@ for slug in sys.argv[1:]:
     meta = f'<title>{e(nome)}</title>\n<meta property="og:title" content="{e(nome)}">\n<meta property="og:description" content="{e(frase)} Proposta de site.">'
     if (d/'og.jpg').exists(): meta += f'\n<meta property="og:image" content="https://hctoliv.github.io/previaja/p/{slug}/og.jpg">'
     h = re.sub(r'<title>.*?</title>\n<meta name="claude:search"[^>]*>', lambda _: meta, (aqui/'index.html').read_text(), flags=re.S)
-    for f in ['estilo.css','site.js','cena.js','three.min.js']: h = h.replace(f'"{f}"', f'"../barbearia-modelo/{f}"')
+    for f in ['estilo.css','site.js','cena.js','three.min.js']: h = h.replace(f'"{f}"', f'"../barbearia-modelo/{f}?v={versao(aqui/f)}"')
+    h = h.replace('"marca.js"', f'"marca.js?v={versao(d/"marca.js")}"')
     (d/'index.html').write_text(h); print('ok', slug)
