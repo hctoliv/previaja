@@ -1,4 +1,6 @@
-{
+/* Página guardada de uma versão anterior: pede a atual, uma única vez. */
+if (!document.getElementById('factos') && !/[?&]atual=/.test(location.search)) location.replace(location.pathname + '?atual=' + Date.now() + location.hash);
+else {
 const M = window.MARCA, $ = i => document.getElementById(i), todos = (s, f) => document.querySelectorAll(s).forEach(f);
 const esc = t => String(t).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const lum = h => { const v = [1,3,5].map(i => parseInt(h.slice(i,i+2),16)/255).map(c => c <= .04 ? c/12.92 : ((c+.055)/1.055)**2.4); return .2126*v[0]+.7152*v[1]+.0722*v[2]; };
