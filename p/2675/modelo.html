@@ -23,24 +23,26 @@
 <main>
 <section id="inicio">
   <picture class="fundo"><source media="(min-width:900px)" srcset="m/entrada.webp"><img src="m/entrada-alta.webp" alt="Cadeiras pretas e douradas e espelhos de luz na 2675 Barber Shop" fetchpriority="high"></picture>
+  <video class="sala" muted loop playsinline preload="none" poster="m/sala-v.webp" data-src="m/sala-v.mp4" data-so="estreito" aria-hidden="true"></video>
+  <div class="espelhos" aria-hidden="true"><div><video muted loop playsinline preload="none" poster="m/sala-v.webp" data-src="m/sala-v.mp4" data-so="largo"></video></div><div><video muted loop playsinline preload="none" poster="m/cadeira-v.webp" data-src="m/cadeira-v.mp4" data-so="largo"></video></div></div>
   <div class="fala">
     <img class="logo" src="m/logo.svg" alt="2675 Barber Shop" width="2302" height="2452">
-    <div><h1>Casa nova. O mesmo legado.</h1>
-    <p>Corte, barba, cor e tatuagem em Odivelas. Aberta todos os dias.</p>
+    <div><h1><span>Casa nova.</span> <span>O mesmo legado.</span></h1>
+    <p>2675 Barber Shop, desde 2017. Corte, barba, cor e tatuagem em Odivelas, todos os dias da semana.</p>
     <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="liga" href="#servicos">Ver serviços</a></div></div>
   </div>
 </section>
 <section id="molduras" aria-label="O trabalho da casa">
   <div class="tunel">
-    <figure class="moldura"><div><img src="m/montra.webp" alt="Montra da 2675 com o logótipo dourado no vidro"></div><figcaption>Entra</figcaption></figure>
-    <figure class="moldura"><div><img src="m/cadeira.webp" alt="Barbeiro a cortar o cabelo de um cliente na cadeira dourada"></div><figcaption>Senta-te</figcaption></figure>
-    <figure class="moldura"><div><img src="m/nuca.webp" alt="Nuca esbatida depois do corte"></div><figcaption>Corte</figcaption></figure>
-    <figure class="moldura"><div><img src="m/barba.webp" alt="Contorno da barba junto à montra com o número 2675"></div><figcaption>Barba</figcaption></figure>
-    <figure class="moldura"><div><img src="m/degrade.webp" alt="Degradê com barba, de perfil"></div><figcaption>Sai assim</figcaption></figure>
+    <figure class="moldura"><div><img src="m/montra-alta.webp" alt="Montra da 2675 com o logótipo dourado no vidro"></div><figcaption>Entra</figcaption></figure>
+    <figure class="moldura"><div><video data-cena muted loop playsinline preload="none" poster="m/cadeira-v.webp" data-src="m/cadeira-v.mp4" aria-label="Barbeiro a trabalhar na cadeira preta e dourada"></video></div><figcaption>Senta-te</figcaption></figure>
+    <figure class="moldura"><div><video data-cena muted loop playsinline preload="none" poster="m/perfil-v.webp" data-src="m/perfil-v.mp4" aria-label="Corte penteado para trás, de perfil"></video></div><figcaption>Corte</figcaption></figure>
+    <figure class="moldura"><div><video data-cena muted loop playsinline preload="none" poster="m/barba-v.webp" data-src="m/barba-v.mp4" aria-label="Contorno da barba junto à montra com o número 2675"></video></div><figcaption>Barba</figcaption></figure>
+    <figure class="moldura"><div><video data-cena muted loop playsinline preload="none" poster="m/degrade-v.webp" data-src="m/degrade-v.mp4" aria-label="Degradê com barba, de perfil"></video></div><figcaption>Sai assim</figcaption></figure>
   </div>
 </section>
 <section id="servicos">
-  <div class="cab"><h2>O que fazemos</h2><p>Escolhe um serviço para o levar para a marcação. O preço confirma-se por WhatsApp.</p></div>
+  <div class="cab"><h2>O que fazemos</h2><p>Escolhe um serviço para o levar para a marcação.</p></div>
   <ul class="lista">{{GRUPOS}}</ul>
 </section>
 <section id="casa">
@@ -68,8 +70,9 @@
 <section id="visita">
   <div class="info">
     <p class="agora"><b id="estado">Aberta todos os dias</b> <span id="estado-txt"></span></p>
-    <h2>{{MORADA}}, {{LOCAL}}</h2>
-    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=2675+Barber+Shop,+Avenida+Miguel+Torga+14,+Odivelas" target="_blank" rel="noopener">Como chegar {{SETA}}</a><a class="liga" href="tel:{{TEL}}">{{TELEFONE}}</a></div>
+    <h2>{{MORADA}}</h2>
+    <p class="local">{{LOCAL}}</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=2675+Barber+Shop,+Odivelas" target="_blank" rel="noopener">Como chegar {{SETA}}</a><a class="liga" href="tel:{{TEL}}">{{TELEFONE}}</a></div>
     <dl>{{HORARIO}}</dl>
   </div>
   <div class="foto"><div><img src="m/costas.webp" alt="Barbeiro a trabalhar em frente ao espelho iluminado" loading="lazy"></div></div>
@@ -78,7 +81,7 @@
 <footer>
   <img src="m/logo.svg" alt="2675 Barber Shop" width="2302" height="2452" loading="lazy">
   <nav aria-label="Contactos"><a href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">WhatsApp</a><a href="tel:{{TEL}}">Telefone</a></nav>
-  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias e logótipo da 2675 Barber Shop.</small>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da 2675 Barber Shop.</small>
 </footer>
 <div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:{{TEL}}">Ligar</a></div>
 <script>window.D={{DADOS}};

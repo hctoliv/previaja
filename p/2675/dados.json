@@ -1,7 +1,83 @@
 {
- "titulo":"2675 Barber Shop | Odivelas","descricao":"Corte, barba, coloração e tatuagem em Odivelas. Aberta todos os dias.",
- "nome":"2675 Barber Shop","whatsapp":"351964779557","telefone":"+351 964 779 557","instagram":"2675barbershop",
- "morada":"Av. Miguel Torga 14","local":"Odivelas",
- "horario":{"1":[9,20],"2":[9,20],"3":[9,20],"4":[9,20],"5":[9,20],"6":[9,19],"0":[9,13]},
- "servicos":[["",[["Corte","",0,"Do clássico ao degradê."],["Barba","",0,"Contorno e acabamento na cadeira."],["Corte e barba","",0,"Os dois na mesma visita."],["Coloração","",0,""],["Tatuagem","",0,"Com @bacc.ink."],["Laser de díodo","",0,""]]]]
+ "titulo": "2675 Barber Shop | Odivelas",
+ "descricao": "Corte, barba, coloração e tatuagem em Odivelas. Aberta todos os dias.",
+ "nome": "2675 Barber Shop",
+ "whatsapp": "351964779557",
+ "telefone": "+351 964 779 557",
+ "instagram": "2675barbershop",
+ "morada": "Av. Miguel Torga",
+ "local": "Colinas do Cruzeiro, Odivelas",
+ "horario": {
+  "1": [
+   9,
+   20
+  ],
+  "2": [
+   9,
+   20
+  ],
+  "3": [
+   9,
+   20
+  ],
+  "4": [
+   9,
+   20
+  ],
+  "5": [
+   9,
+   20
+  ],
+  "6": [
+   9,
+   19
+  ],
+  "0": [
+   9,
+   13
+  ]
+ },
+ "servicos": [
+  [
+   "",
+   [
+    [
+     "Corte",
+     "",
+     0,
+     "Do clássico ao degradê."
+    ],
+    [
+     "Barba",
+     "",
+     0,
+     "Contorno e acabamento na cadeira."
+    ],
+    [
+     "Corte e barba",
+     "",
+     0,
+     "Os dois na mesma visita."
+    ],
+    [
+     "Coloração",
+     "",
+     0,
+     ""
+    ],
+    [
+     "Tatuagem",
+     "",
+     0,
+     "Com @bacc.ink."
+    ],
+    [
+     "Laser de díodo",
+     "",
+     0,
+     ""
+    ]
+   ]
+  ]
+ ]
 }

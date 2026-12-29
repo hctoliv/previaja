@@ -18,7 +18,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%;touch-action:pan-x pan-y;background:var(--preto)}
 body{background:var(--preto);color:var(--claro);font:400 17px/1.55 Texto,system-ui,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased;touch-action:pan-x pan-y}
-img{display:block;width:100%;max-width:100%;object-fit:cover}a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}ul{list-style:none}
+img,video{display:block;width:100%;max-width:100%;object-fit:cover}a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}ul{list-style:none}
 h1,h2,.nota b,figcaption{font-family:Titulo,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}
 h2{font-size:clamp(2.3rem,5.2vw,5rem)}
 :focus-visible{outline:2px solid var(--ouro2);outline-offset:3px}
@@ -35,14 +35,15 @@ svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;flex
 #inicio{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;display:flex;align-items:flex-end}
 .fundo{position:absolute;inset:0}.fundo img{height:100%;object-position:50% 40%;animation:acende 2.2s linear both}
 @keyframes acende{0%{filter:brightness(.05)}8%{filter:brightness(.8)}11%{filter:brightness(.1)}20%{filter:brightness(.12)}24%{filter:brightness(1)}28%{filter:brightness(.35)}100%{filter:brightness(1)}}
+.sala{position:absolute;inset:0;height:100%;animation:acende 2.2s linear both}.espelhos{display:none}
 #inicio::after{content:"";position:absolute;inset:0;background:linear-gradient(#08080866,#08080800 25%,#08080899 58%,#080808 92%)}
 .fala{position:relative;z-index:2;width:100%;padding:0 var(--m) calc(28px + env(safe-area-inset-bottom))}
 .logo{width:min(50vw,27svh);height:auto;margin-bottom:22px}
-h1{font-size:clamp(2rem,9vw,3.6rem)}.fala p{margin:12px 0 20px;max-width:34ch;font-size:1.08rem}
+h1{font-size:clamp(1.9rem,8.6vw,3.6rem)}h1 span{display:block;white-space:nowrap}.fala p{margin:12px 0 20px;max-width:34ch;font-size:1.08rem}
 
 #molduras{position:relative;padding:var(--ar) var(--m)}
 .tunel{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:44px}
-.moldura div{box-shadow:var(--luz);aspect-ratio:3/4;overflow:hidden;background:#000}.moldura img{height:100%}
+.moldura div{box-shadow:var(--luz);aspect-ratio:3/4;overflow:hidden;background:#000}.moldura img,.moldura video{height:100%}.luz{display:block}
 figcaption{font-size:clamp(2.5rem,12vw,4.6rem);margin-top:22px;color:var(--claro)}
 #molduras.viva{height:620vh;padding:0}
 .viva .tunel{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:block;perspective:900px;perspective-origin:50% 42%;background:radial-gradient(ellipse at 50% 42%,#1a1a1c,#080808 65%)}
@@ -75,7 +76,7 @@ fieldset{border:0;margin-top:28px;min-width:0}
 .fecho{margin-top:32px;display:grid;gap:18px;justify-items:start}#resumo{font-size:1.2rem;font-weight:600;max-width:56ch}.fecho .botao{background:#0c0a05;color:var(--ouro2)}.fecho .botao:hover{background:#2a2210}
 
 #visita{display:grid;gap:10px;padding:var(--ar) var(--m)}
-.agora{margin-bottom:18px;color:var(--cinza)}.agora b{color:var(--ouro2)}.info h2{margin-bottom:26px}
+.agora{margin-bottom:18px;color:var(--cinza)}.agora b{color:var(--ouro2)}.local{margin:12px 0 26px;font-size:1.15rem;color:var(--cinza)}
 dl{margin:36px 0;max-width:460px}dl div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #ffffff24;color:var(--cinza)}dl .hoje{color:var(--ouro2);font-weight:700}
 .foto{padding:20px 14px}.foto div{box-shadow:var(--luz);overflow:hidden}.foto img{aspect-ratio:4/5}
 footer{padding:20px var(--m) 130px;text-align:center}footer>img{width:min(230px,52vw);height:auto;margin:0 auto 26px}
@@ -84,9 +85,9 @@ footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 30px}foote
 @media(max-width:899px){#topo .botao{transition:opacity .25s,visibility .25s}#topo.cheio:has(~#barra.on) .botao{opacity:0;visibility:hidden}.viva .moldura{top:46%}}
 @media(min-width:900px){
 body{font-size:18px}#topo nav{display:flex}#barra{display:none}footer{padding-bottom:70px}
-.fundo img{object-position:50% 62%}
-#inicio::after{background:linear-gradient(#08080880,#08080800 22%,#08080800 45%,#080808e0 88%,#080808)}
-.fala{display:flex;align-items:flex-end;gap:clamp(30px,4vw,70px);padding-bottom:48px}.logo{width:clamp(200px,19vw,340px);margin:0;flex:none}h1{font-size:clamp(2.6rem,4.4vw,4.8rem)}
+.sala{display:none}.fundo img{object-position:20% 62%}.espelhos{position:absolute;z-index:1;right:var(--m);top:104px;bottom:56px;display:flex;gap:34px}.espelhos div{height:100%;aspect-ratio:9/16;box-shadow:var(--luz);overflow:hidden;background:#000;animation:acende 2.2s linear both}.espelhos div:nth-child(2){animation-delay:.35s}.espelhos video{height:100%}@media(max-aspect-ratio:1.58){.espelhos div:nth-child(2){display:none}}
+#inicio::after{background:linear-gradient(90deg,#080808d0,#08080899 50%,#080808cc),linear-gradient(#08080800 60%,#080808)}
+.fala{padding-bottom:56px;width:46%}.logo{width:min(20vw,34vh);margin:0 0 30px}h1{font-size:max(2rem,2.85vw)}
 .viva .moldura{width:min(33vw,58svh);top:53%}.viva figcaption{position:absolute;top:50%;margin:0;transform:translateY(-50%);font-size:clamp(4rem,7.4vw,8.6rem);text-align:left}
 .viva .moldura:nth-child(odd) figcaption{left:calc(100% + 4vw)}.viva .moldura:nth-child(even) figcaption{right:calc(100% + 5vw)}
 .lista a{grid-template-columns:1.1fr 1fr;padding:26px 0}.lista a:hover{padding-left:24px}.s-nome{display:contents}.s-nome small{margin:0;align-self:center;font-size:1.15rem}
@@ -106,24 +107,26 @@ body{font-size:18px}#topo nav{display:flex}#barra{display:none}footer{padding-bo
 <main>
 <section id="inicio">
   <picture class="fundo"><source media="(min-width:900px)" srcset="m/entrada.webp"><img src="m/entrada-alta.webp" alt="Cadeiras pretas e douradas e espelhos de luz na 2675 Barber Shop" fetchpriority="high"></picture>
+  <video class="sala" muted loop playsinline preload="none" poster="m/sala-v.webp" data-src="m/sala-v.mp4" data-so="estreito" aria-hidden="true"></video>
+  <div class="espelhos" aria-hidden="true"><div><video muted loop playsinline preload="none" poster="m/sala-v.webp" data-src="m/sala-v.mp4" data-so="largo"></video></div><div><video muted loop playsinline preload="none" poster="m/cadeira-v.webp" data-src="m/cadeira-v.mp4" data-so="largo"></video></div></div>
   <div class="fala">
     <img class="logo" src="m/logo.svg" alt="2675 Barber Shop" width="2302" height="2452">
-    <div><h1>Casa nova. O mesmo legado.</h1>
-    <p>Corte, barba, cor e tatuagem em Odivelas. Aberta todos os dias.</p>
+    <div><h1><span>Casa nova.</span> <span>O mesmo legado.</span></h1>
+    <p>2675 Barber Shop, desde 2017. Corte, barba, cor e tatuagem em Odivelas, todos os dias da semana.</p>
     <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="#servicos">Ver serviços</a></div></div>
   </div>
 </section>
 <section id="molduras" aria-label="O trabalho da casa">
   <div class="tunel">
-    <figure class="moldura"><div><img src="m/montra.webp" alt="Montra da 2675 com o logótipo dourado no vidro"></div><figcaption>Entra</figcaption></figure>
-    <figure class="moldura"><div><img src="m/cadeira.webp" alt="Barbeiro a cortar o cabelo de um cliente na cadeira dourada"></div><figcaption>Senta-te</figcaption></figure>
-    <figure class="moldura"><div><img src="m/nuca.webp" alt="Nuca esbatida depois do corte"></div><figcaption>Corte</figcaption></figure>
-    <figure class="moldura"><div><img src="m/barba.webp" alt="Contorno da barba junto à montra com o número 2675"></div><figcaption>Barba</figcaption></figure>
-    <figure class="moldura"><div><img src="m/degrade.webp" alt="Degradê com barba, de perfil"></div><figcaption>Sai assim</figcaption></figure>
+    <figure class="moldura"><div><img src="m/montra-alta.webp" alt="Montra da 2675 com o logótipo dourado no vidro"></div><figcaption>Entra</figcaption></figure>
+    <figure class="moldura"><div><video data-cena muted loop playsinline preload="none" poster="m/cadeira-v.webp" data-src="m/cadeira-v.mp4" aria-label="Barbeiro a trabalhar na cadeira preta e dourada"></video></div><figcaption>Senta-te</figcaption></figure>
+    <figure class="moldura"><div><video data-cena muted loop playsinline preload="none" poster="m/perfil-v.webp" data-src="m/perfil-v.mp4" aria-label="Corte penteado para trás, de perfil"></video></div><figcaption>Corte</figcaption></figure>
+    <figure class="moldura"><div><video data-cena muted loop playsinline preload="none" poster="m/barba-v.webp" data-src="m/barba-v.mp4" aria-label="Contorno da barba junto à montra com o número 2675"></video></div><figcaption>Barba</figcaption></figure>
+    <figure class="moldura"><div><video data-cena muted loop playsinline preload="none" poster="m/degrade-v.webp" data-src="m/degrade-v.mp4" aria-label="Degradê com barba, de perfil"></video></div><figcaption>Sai assim</figcaption></figure>
   </div>
 </section>
 <section id="servicos">
-  <div class="cab"><h2>O que fazemos</h2><p>Escolhe um serviço para o levar para a marcação. O preço confirma-se por WhatsApp.</p></div>
+  <div class="cab"><h2>O que fazemos</h2><p>Escolhe um serviço para o levar para a marcação.</p></div>
   <ul class="lista"><li><a href="#marcar" data-servico="Corte"><span class="s-nome">Corte<small>Do clássico ao degradê.</small></span></a></li><li><a href="#marcar" data-servico="Barba"><span class="s-nome">Barba<small>Contorno e acabamento na cadeira.</small></span></a></li><li><a href="#marcar" data-servico="Corte e barba"><span class="s-nome">Corte e barba<small>Os dois na mesma visita.</small></span></a></li><li><a href="#marcar" data-servico="Coloração"><span class="s-nome">Coloração</span></a></li><li><a href="#marcar" data-servico="Tatuagem"><span class="s-nome">Tatuagem<small>Com @bacc.ink.</small></span></a></li><li><a href="#marcar" data-servico="Laser de díodo"><span class="s-nome">Laser de díodo</span></a></li></ul>
 </section>
 <section id="casa">
@@ -151,8 +154,9 @@ body{font-size:18px}#topo nav{display:flex}#barra{display:none}footer{padding-bo
 <section id="visita">
   <div class="info">
     <p class="agora"><b id="estado">Aberta todos os dias</b> <span id="estado-txt"></span></p>
-    <h2>Av. Miguel Torga 14, Odivelas</h2>
-    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=2675+Barber+Shop,+Avenida+Miguel+Torga+14,+Odivelas" target="_blank" rel="noopener">Como chegar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="tel:+351964779557">+351 964 779 557</a></div>
+    <h2>Av. Miguel Torga</h2>
+    <p class="local">Colinas do Cruzeiro, Odivelas</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=2675+Barber+Shop,+Odivelas" target="_blank" rel="noopener">Como chegar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="tel:+351964779557">+351 964 779 557</a></div>
     <dl><div data-dia="1"><dt>Segunda</dt><dd>9:00 às 20:00</dd></div><div data-dia="2"><dt>Terça</dt><dd>9:00 às 20:00</dd></div><div data-dia="3"><dt>Quarta</dt><dd>9:00 às 20:00</dd></div><div data-dia="4"><dt>Quinta</dt><dd>9:00 às 20:00</dd></div><div data-dia="5"><dt>Sexta</dt><dd>9:00 às 20:00</dd></div><div data-dia="6"><dt>Sábado</dt><dd>9:00 às 19:00</dd></div><div data-dia="0"><dt>Domingo</dt><dd>9:00 às 13:00</dd></div></dl>
   </div>
   <div class="foto"><div><img src="m/costas.webp" alt="Barbeiro a trabalhar em frente ao espelho iluminado" loading="lazy"></div></div>
@@ -161,7 +165,7 @@ body{font-size:18px}#topo nav{display:flex}#barra{display:none}footer{padding-bo
 <footer>
   <img src="m/logo.svg" alt="2675 Barber Shop" width="2302" height="2452" loading="lazy">
   <nav aria-label="Contactos"><a href="https://www.instagram.com/2675barbershop/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/351964779557" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+351964779557">Telefone</a></nav>
-  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias e logótipo da 2675 Barber Shop.</small>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da 2675 Barber Shop.</small>
 </footer>
 <div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:+351964779557">Ligar</a></div>
 <script>window.D={"whatsapp": "351964779557", "horario": {"1": [9, 20], "2": [9, 20], "3": [9, 20], "4": [9, 20], "5": [9, 20], "6": [9, 19], "0": [9, 13]}, "nome": "2675 Barber Shop"};
@@ -169,11 +173,11 @@ body{font-size:18px}#topo nav{display:flex}#barra{display:none}footer{padding-bo
 {const T=document.querySelector('#molduras'),Q=[...document.querySelectorAll('.moldura')],reduz=matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(!reduz){T.classList.add('viva');const passo=1500;
 const luzes=[...Array(9)].map((_,k)=>{const d=document.createElement('i');d.className='luz';d.setAttribute('aria-hidden','true');document.querySelector('.tunel').append(d);return d});
-window.cenaExtra=()=>{const r=T.getBoundingClientRect(),h=innerHeight;if(r.top>h||r.bottom<0)return;const l=innerWidth>=900,p=Math.min(1,Math.max(0,-r.top/(r.height-h)));
+window.cenaExtra=()=>{const r=T.getBoundingClientRect(),h=innerHeight;if(r.top>h||r.bottom<0){Q.forEach(q=>{const f=q.querySelector('video');if(f&&f.ativo){f.ativo=false;f.pause()}});return}const l=innerWidth>=900,p=Math.min(1,Math.max(0,-r.top/(r.height-h)));
  /* pára um pouco em cada moldura */
  const n=Q.length-1,x=p*n,i=Math.floor(x),f=x-i,s=f*f*f*(f*(f*6-15)+10),c=(i+s)*passo;
  luzes.forEach((d,k)=>{const z=c-k*750-420,v=z<560&&z>-3800;d.style.visibility=v?'visible':'hidden';if(v){d.style.transform=`translate(-50%,-50%) translateZ(${z.toFixed(1)}px)`;d.style.opacity=(z>0?1-z/560:Math.min(1,(z+3800)/2600))*(.22+.6*Math.min(1,4*s*(1-s)))}});
- Q.forEach((q,k)=>{const z=c-k*passo,v=z<620&&z>-passo*3.2;q.style.visibility=v?'visible':'hidden';if(!v)return;
+ Q.forEach((q,k)=>{const z=c-k*passo,v=z<620&&z>-passo*3.2;q.style.visibility=v?'visible':'hidden';const f=q.querySelector('video');if(f){const a=v&&Math.abs(z)<1300&&r.top<h*.9&&r.bottom>h*.1;if(a!==f.ativo){f.ativo=a;if(a){f.muted=true;if(!f.src)f.src=f.dataset.src;f.play().catch(()=>{})}else f.pause()}}if(!v)return;
   const lado=(k%2?1:-1)*(l?.17:0)*innerWidth,longe=Math.min(1,Math.max(0,-z/passo)),e=longe*(l?-.6:0);
   q.style.transform=`translate(-50%,-50%) translate3d(${(lado*(1-longe*1.5)).toFixed(1)}px,${(-longe*h*.06).toFixed(1)}px,${z.toFixed(1)}px)`;
   q.style.opacity=z>60?Math.max(0,1-(z-60)/480):1-Math.min(1,Math.max(0,(-z/passo-.62)/.33));q.style.zIndex=Math.round(1000+z/10);
@@ -185,8 +189,8 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 /* vídeos: só carregam perto do ecrã e só tocam à vista */
 const tocar=v=>{if(calmo)return;if(!v.src&&v.dataset.src)v.src=v.dataset.src;const p=v.play();p&&p.catch(()=>{})};
 if(calmo)$$('video[autoplay]').forEach(v=>v.pause());
-const vis=new Set(),io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:i})=>{if(i&&!(v.dataset.so==='largo'&&!largo.matches)){vis.add(v);tocar(v)}else{vis.delete(v);v.pause()}}),{rootMargin:'15% 0px'});
-$$('video').forEach(v=>{v.muted=true;io.observe(v)});
+const vis=new Set(),io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:i})=>{if(i&&!(v.dataset.so&&(v.dataset.so==='largo')!==largo.matches)){vis.add(v);tocar(v)}else{vis.delete(v);v.pause()}}),{rootMargin:'15% 0px'});
+$$('video:not([data-cena])').forEach(v=>{v.muted=true;io.observe(v)});
 /* poupança de energia no iPhone recusa o autoplay: tenta ao primeiro toque */
 addEventListener('touchend',()=>vis.forEach(v=>v.paused&&tocar(v)),{once:true,passive:true});
 /* scroll */
