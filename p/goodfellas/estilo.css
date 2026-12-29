@@ -21,7 +21,7 @@ svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;flex
 .candeeiro{position:absolute;inset:0;background:radial-gradient(ellipse 60vmin 46vmin at 50% 38%,#ffcf7a66,#ffb84d1f 55%,#0000 75%);mix-blend-mode:screen;animation:luz 2.4s linear both}
 @keyframes luz{0%,18%{opacity:0}20%{opacity:.9}24%{opacity:.1}30%{opacity:.15}33%,100%{opacity:1}}
 #inicio::after{content:"";position:absolute;inset:0;background:linear-gradient(#14110d99,#14110d00 24%,#14110d22 48%,#14110dd9 80%,#14110d)}
-.fala{position:relative;z-index:2;padding:0 var(--m) calc(30px + env(safe-area-inset-bottom));width:100%;display:grid;justify-items:center}
+.fala{position:relative;z-index:2;background:linear-gradient(#14110d00,#14110dd6 26%,#14110de6 60%,#14110d);padding:clamp(70px,13svh,130px) var(--m) calc(30px + env(safe-area-inset-bottom));width:100%;display:grid;justify-items:center}
 .logo{width:min(88vw,560px);height:auto}h1{font-size:clamp(1.75rem,3vw,3rem);margin:22px 0 22px}.fala .acoes{justify-content:center}
 
 #parede{position:relative;background:var(--verde)}
@@ -64,14 +64,14 @@ fieldset{border:0;margin-top:28px;min-width:0}
 
 #visita{padding:var(--ar) var(--m);display:grid;gap:50px}#visita h2{font-size:clamp(2.5rem,5vw,4.8rem)}
 .agora{margin-bottom:16px;color:#b5ac9a}.agora b{color:var(--ouro2)}.local{margin:12px 0 26px;font-size:1.15rem;color:#b5ac9a}
-dl div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid #f4eee129;color:#b5ac9a}dd{text-align:right}dl .hoje{color:var(--ouro2);font-weight:600}
+dl div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid #f4eee129;color:#b5ac9a}dd{text-align:right;white-space:nowrap}@media(max-width:379px){dl{font-size:.92rem}dl div{gap:8px}}dl .hoje{color:var(--ouro2);font-weight:600}
 footer{padding:20px var(--m) 130px;text-align:center}footer>img{width:min(420px,80vw);height:auto;margin:0 auto 28px}
 footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 30px}footer nav a{padding:10px 0}footer nav a:hover{color:var(--ouro2)}footer small{display:block;max-width:60ch;margin:22px auto 0;font-size:.85rem;color:#9b9283}
 #barra{position:fixed;z-index:49;inset:auto 0 0;display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--preto);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility 0s .3s}#barra.on{transform:none;visibility:visible;transition:transform .3s}
 @media(max-width:899px){#topo .botao{transition:opacity .25s,visibility .25s}#topo.cheio:has(~#barra.on) .botao{opacity:0;visibility:hidden}.viva .fita{padding-bottom:calc(22svh + 20px)}}
 @media(min-width:900px){
 body{font-size:18px}#topo nav{display:flex}#barra{display:none}footer{padding-bottom:70px}
-.fundo{object-position:50% 62%}
+.fundo{object-position:50% 70%}
 #servicos{display:grid;grid-template-columns:1.2fr 1fr;align-items:end;padding-top:var(--ar)}.oficio{padding:0 var(--m) var(--ar) 30px}
 #perfis figure{aspect-ratio:auto;height:min(100vh,56vw)}
 .frases{grid-template-columns:repeat(3,1fr)}.fila{flex-wrap:wrap;margin-inline:0;padding-inline:0;overflow:visible}
