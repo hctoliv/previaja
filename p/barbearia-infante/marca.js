@@ -1,3 +1,4 @@
+if (!document.getElementById('riscas') && !/anterior-/.test(location.pathname) && !/[?&]atual=/.test(location.search)) location.replace(location.pathname + '?atual=' + Date.now());
 /* Dados públicos vistos em 29/12/2026 no Instagram e na planilha de prospecção. */
 window.MARCA = {
   titulo_pagina: "Barbearia Infante, Lisboa",
