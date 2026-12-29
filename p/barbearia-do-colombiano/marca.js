@@ -11,7 +11,7 @@ window.MARCA = {
   agenda: "https://agenda.strivaapp.com/barbearia-do-colombiano",
   morada: "Rua Professor Francisco Gentil 24B, Telheiras, 1600-625 Lisboa",
   mapa: "https://www.google.com/maps/search/?api=1&query=Barbearia+do+Colombiano+Lisboa",
-  horario: { 1:["10:00","20:00"],2:["10:00","20:00"],3:["10:00","20:00"],4:["10:00","20:00"],5:["10:00","20:00"],6:"A confirmar",0:["10:00","19:00"] },
+  horario: { 1:["10:00","20:00"],2:["10:00","20:00"],3:["10:00","20:00"],4:["10:00","20:00"],5:["10:00","20:00"],6:0,0:["10:00","19:00"] },
   servicos: [
     { nome: "Corte", texto: "Adaptado ao seu tipo de cabelo e à forma como o penteia.", minutos: 30, preco: "18 €" },
     { nome: "Barba", texto: "Com esfoliação, massagem e toalhas quentes.", minutos: 30, preco: "15 €" },
@@ -39,6 +39,7 @@ window.MARCA = {
     ["fotos/tesoura.webp", "Corte à tesoura com pente", ""],
     ["fotos/sala.webp", "Barbeiros a trabalhar na sala da Barbearia do Colombiano", "l"],
     ["fotos/veado.webp", "Veado de cachecol na parede, uma das imagens da casa", "f"] ] },
+  faixa: ["fotos/equipa.webp", "A equipa da Barbearia do Colombiano, de preto, sentada à porta da casa"],
   casa: { titulo: "A casa do Alejandro", foto: "fotos/fundador.webp", proporcao: "3/4", alt: "Alejandro Rendón sentado numa das cadeiras verdes da barbearia",
     texto: ["Alejandro Rendón nasceu em Salgar, na Colômbia, e abriu a primeira barbearia aos 18 anos. Passou pelo Brasil, onde também formou barbeiros, e em 2021 abriu a casa de Telheiras.",
             "Madeira, azulejo verde e cadeiras à antiga. O corte é ao seu jeito."],

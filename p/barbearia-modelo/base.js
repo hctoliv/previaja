@@ -35,7 +35,7 @@ $('equipa').innerHTML = (M.casa.equipa || []).map(([n,p]) => `<li><b>${esc(n)}</
 $('foto-servicos').innerHTML = foto(M.fotoServicos[0], M.fotoServicos[1]);
 $('fotos').innerHTML = M.galeria.fotos.map(([f,t,c]) => `<figure class="${c||''}">${foto(f,t)}</figure>`).join('');
 const O = M.opinioes; $('opinioes').hidden = !O;
-if (O) { por('[data-nota]', O.nota); por('[data-total]', `${O.total} avaliações no Google`); $('resumo-nota').innerHTML = `<b>${esc(O.nota)}</b> no Google, ${esc(O.total)} avaliações`;
+if (O) { por('[data-nota]', O.nota); por('[data-total]', `${O.total} avaliações no Google`);
   todos('[data-avaliacoes]', e => { e.href = M.mapa; e.target = '_blank'; e.rel = 'noopener'; });
   $('frases').innerHTML = O.frases.map(([t,n]) => `<blockquote>“${esc(t)}”<cite>${esc(n)}</cite></blockquote>`).join(''); }
 $('mapa').innerHTML = M.mapaEmbutido ? `<iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${encodeURIComponent(M.mapaEmbutido)}&z=16&hl=pt-PT&output=embed"></iframe>` : foto(M.casa.foto, M.casa.alt); $('mapa').hidden = !M.mapaEmbutido;
@@ -56,7 +56,13 @@ const agora = () => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-G
 const pares = h => { const l = []; for (let i = 0; Array.isArray(h) && i < h.length; i += 2) l.push([h[i],h[i+1]]); return l; };
 const A = agora(), hj = pares(M.horario[A.dia]), aberto = hj.find(p => A.m >= min(p[0]) && A.m < min(p[1])), depois = hj.find(p => A.m < min(p[0]));
 $('horario').innerHTML = [1,2,3,4,5,6,0].map(d => `<div class="${d===A.dia?'hoje':''}"><dt>${dias[d]}</dt><dd>${typeof M.horario[d] === 'string' ? esc(M.horario[d]) : M.horario[d] ? pares(M.horario[d]).map(p => p.join(' às ')).join('<br>') : 'Fechado'}</dd></div>`).join('');
-$('estado').textContent = aberto ? `Aberto até às ${aberto[1]}` : depois ? `Abre hoje às ${depois[0]}` : 'Fechado agora';
+const prox = () => { for (let i = 1; i < 8; i++) { const d = (A.dia+i)%7, h = M.horario[d]; if (Array.isArray(h)) return `Abre ${i===1 ? 'amanhã' : (d%6 ? 'na ' : 'no ') + dias[d].split('-')[0].toLowerCase()} às ${h[0]}`; } return ''; };
+const facto = (a, b) => `<b>${esc(a)}</b><span>${esc(b)}</span>`, [rua, ...resto] = M.morada.split(", ");
+$('f-hoje').innerHTML = facto(aberto ? 'Aberto agora' : 'Fechado agora', aberto ? `Hoje até às ${aberto[1]}` : depois ? `Abre hoje às ${depois[0]}` : prox());
+$('f-morada').innerHTML = facto(rua, resto.join(', ')); if (M.mapa) $('f-morada').href = M.mapa;
+$('f-nota').hidden = !O; if (O) $('f-nota').innerHTML = facto(`${O.nota} no Google`, `${O.total} avaliações`);
+if (M.faixa) { $('faixa').hidden = false; $('faixa').innerHTML = foto(M.faixa[0], M.faixa[1]); }
+$('agenda').hidden = !M.agenda; if (M.agenda) $('agenda').href = M.agenda;
 $('contactos').innerHTML = [`<a class="liga" href="tel:${esc(M.telefone.replace(/ /g,''))}">${esc(M.telefone)}</a>`, M.instagram && `<a class="liga" href="https://www.instagram.com/${esc(M.instagram)}/">Instagram</a>`, M.agenda && `<a class="liga" href="${esc(M.agenda)}">Agenda online</a>`, M.mapa && `<a class="liga" href="${esc(M.mapa)}">Abrir no mapa</a>`].filter(Boolean).join(' ');
 
 // marcação
@@ -64,7 +70,7 @@ const opcoes = (id, nome, l) => $(id).innerHTML = l.map(([v,t],i) => `<label><in
 opcoes('q-servico','servico', M.servicos.map((s,i) => [i,s.nome]));
 opcoes('q-barbeiro','barbeiro', [['','Sem preferência'], ...M.equipa.map(n => [n,n])]);
 const datas = [];
-for (let i = 0; datas.length < 5 && i < 21; i++) { const d = new Date(A.d.getTime() + i*864e5), h = M.horario[d.getUTCDay()]; if (Array.isArray(h) && (i || A.m < min(h.at(-1)) - 90)) datas.push({ d, h, i }); }
+for (let i = 0; datas.length < 5 && i < 21; i++) { const d = new Date(A.d.getTime() + i*864e5), h = M.horario[d.getUTCDay()], feriado = /^(01-01|12-25)$/.test(d.toISOString().slice(5,10)); if (!feriado && Array.isArray(h) && (i || A.m < min(h.at(-1)) - 90)) datas.push({ d, h, i }); }
 const dt = (d,o) => new Intl.DateTimeFormat('pt-PT',{timeZone:'UTC',...o}).format(d);
 opcoes('q-dia','dia', datas.map((x,i) => [i, x.i===0 ? 'Hoje' : x.i===1 ? 'Amanhã' : dt(x.d,{weekday:'short',day:'numeric',month:'short'})]));
 const val = n => document.querySelector(`[name=${n}]:checked`)?.value;
