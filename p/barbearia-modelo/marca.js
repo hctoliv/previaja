@@ -13,8 +13,7 @@ window.MARCA = {
     fundo:    "#35101a",       // cor dominante, escura
     claro:    "#f4e4df",       // secções claras e texto sobre o fundo
     destaque: "#ff5f42",       // botões e riscas do poste
-    metal:    "#d8b7a4",       // cadeiras e detalhes da cena 3D
-    parede:   ""              // opcional: cor das paredes da cena
+    campo:    "#5a1c2a"        // faixa da secção "A casa"
   },
   letras: { titulo: "Big Shoulders Display", peso: 800, texto: "Figtree" },   // qualquer Google Font
 
@@ -29,7 +28,6 @@ window.MARCA = {
   horario: { 1: null, 2: ["10:00","20:00"], 3: ["10:00","20:00"], 4: ["10:00","20:00"],
              5: ["10:00","20:00"], 6: ["09:00","19:00"], 0: null },
 
-  avaliacao: "",               // só se for pública e verdadeira, por exemplo "4,8 no Google, 100 críticas"
 
   // preço a "" e minutos a 0 ficam escondidos
   servicos: [
@@ -41,8 +39,16 @@ window.MARCA = {
   notaServicos: "",
   equipa: ["Duarte", "Ivo", "Salvador"],
 
-  // fotografias autorizadas: [{ ficheiro: "fotos/1.jpg", texto: "Descrição" }]. Vazio: usa imagens da cena 3D
-  notaFotos: "",
-  cena: { espelhos: "redondos", parede: "ripas", chao: "liso", tecto: "linhas" },   // ou "rectangulares", "azulejo", "xadrez", "molduras"
-  fotos: []
+  // LOGÓTIPO, FOTOGRAFIAS E TEXTOS: sempre os reais da barbearia (Instagram, site, Google). Sem fonte pública, não entra.
+  logoPequeno: "",             // versão curta para o cabeçalho; vazio: usa o logo
+  larguraLogo: "380px",
+  titulo: "O corte certo, sem pressa.",
+  entrada: { foto: "marcador.svg", alta: "", foco: "50% 50%", texto: "Fotografia da sala" },   // alta: versão vertical para telemóvel; larga: true põe a foto a toda a largura
+  fotoServicos: ["marcador.svg", "Barbeiro a trabalhar"],
+  // cada foto: [ficheiro, descrição, formato]. "" vertical, "l" larga, "m" meia largura, "q" quadrada, "f" ocupa a linha no telemóvel
+  galeria: { titulo: "O trabalho da casa", fotos: [["marcador.svg","Corte",""],["marcador.svg","Barba","l"]] },
+  casa: { titulo: "A casa", foto: "marcador.svg", alt: "Interior da barbearia", proporcao: "4/5", texto: ["Duas ou três frases sobre o espaço, só com o que se vê nas fotografias."], equipa: [["Duarte","Barbeiro"],["Ivo","Barbeiro"],["Salvador","Barbeiro"]] },
+  opinioes: null,              // { nota: "4,8", total: 491, frases: [["Frase curta do Google","Nome"]] }
+  mapaEmbutido: "",            // nome e morada para o mapa do Google
+  creditos: "Marca fictícia, com imagens de marcação."
 };

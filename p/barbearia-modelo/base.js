@@ -5,34 +5,49 @@ const lum = h => { const v = [1,3,5].map(i => parseInt(h.slice(i,i+2),16)/255).m
 const dias = ['Domingo','Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado'];
 const min = h => { const [a,b] = h.split(':'); return a*60 + +b; };
 
+const letra = c => lum(c) > .2 ? '#130d06' : '#ffffff';
+const foto = (f, t, e='') => `<img src="${esc(f)}" alt="${esc(t)}" loading="lazy" ${e}>`;
+const tel = M.telefone.replace(/ /g,'');
+
 function vestir() {
   const r = document.documentElement.style, c = M.cores;
-  r.setProperty('--fundo', c.fundo); r.setProperty('--claro', c.claro); r.setProperty('--destaque', c.destaque);
-  r.setProperty('--sobre', lum(c.destaque) > .2 ? '#140607' : '#ffffff');
+  r.setProperty('--fundo', c.fundo); r.setProperty('--claro', c.claro); r.setProperty('--destaque', c.destaque); r.setProperty('--campo', c.campo || `color-mix(in srgb, ${c.fundo} 88%, ${c.claro})`);
+  r.setProperty('--sobre', letra(c.destaque));
   r.setProperty('--titulo', `"${M.letras.titulo}"`); r.setProperty('--peso', M.letras.peso); r.setProperty('--texto', `"${M.letras.texto}"`);
-  todos('[data-nome]', e => e.textContent = M.nome);
-  todos('[data-frase]', e => e.textContent = M.frase);
-  todos('[data-morada]', e => e.textContent = M.morada);
-  todos('[data-marca]', e => { if (M.logo) { const i = new Image(); i.src = M.logo; i.alt = M.nome; e.replaceChildren(i); } else e.textContent = M.nome; });
-  // o nome cabe sempre: mede e reduz se for comprido
-  todos('.f1 h1,.gigante', e => { e.style.fontSize = ''; e.style.whiteSpace = 'nowrap';
-    const cabe = e.parentElement.clientWidth - (e.matches('.gigante') ? 2*Math.max(innerWidth*.04,16) : 0);
-    const q = document.createElement('canvas').getContext('2d'), cs = getComputedStyle(e); q.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
-    const w = Math.max(...(e.matches('h1') ? M.nome.split(' ') : [M.nome]).map(p => q.measureText(p).width));
-    if (w > cabe) e.style.fontSize = Math.max(38, parseFloat(getComputedStyle(e).fontSize) * cabe / w * .98) + 'px';
-    if (e.matches('h1')) e.style.whiteSpace = ''; });
-  $('aviso').textContent = M.aviso; $('avaliacao').textContent = M.avaliacao; $('selo').hidden = M.demonstracao;
-  todos('[data-nota-servicos]', e => e.textContent = M.notaServicos); todos('[data-nota-fotos]', e => e.textContent = M.notaFotos);
+  if (M.larguraLogo) r.setProperty('--logo', M.larguraLogo);
+  const logo = `<img src="${esc(M.logo)}" alt="${esc(M.nome)}"`, escrito = `<span>${esc(M.nome)}</span>`;
+  todos('[data-marca]', e => e.innerHTML = M.logo ? `<img src="${esc(M.logoPequeno || M.logo)}" alt="${esc(M.nome)}">` : escrito);
+  todos('[data-logo]', e => e.innerHTML = M.logo ? logo + ' class="grande-logo">' : `<h3 style="font-size:clamp(54px,8vw,120px)">${esc(M.nome)}</h3>`);
+  todos('[data-logo-pe]', e => e.innerHTML = M.logo ? logo + ' loading="lazy">' : `<h3>${esc(M.nome)}</h3>`);
 }
+document.body.classList.toggle('larga', M.entrada.larga === true);
+const por = (s, t) => todos(s, e => e.textContent = t || '');
+por('[data-titulo]', M.titulo); por('[data-frase]', M.frase); por('[data-morada]', M.morada); por('[data-nota-servicos]', M.notaServicos);
+por('[data-galeria]', M.galeria.titulo); por('[data-casa]', M.casa.titulo);
+$('aviso').textContent = M.aviso; $('creditos').textContent = M.creditos || '';
+$('foto-entrada').innerHTML = (M.entrada.alta ? `<source media="(max-width:760px)" srcset="${esc(M.entrada.alta)}">` : '') + `<img src="${esc(M.entrada.foto)}" alt="${esc(M.entrada.texto)}" fetchpriority="high">`;
+if (M.entrada.foco) document.documentElement.style.setProperty('--foco', M.entrada.foco);
+todos('[data-ligar]', e => { e.href = 'tel:' + tel; e.textContent = 'Ligar ' + M.telefone; });
+todos('[data-insta]', e => { e.hidden = !M.instagram; e.href = `https://www.instagram.com/${M.instagram}/`; e.textContent = 'Ver mais no Instagram'; });
+todos('[data-casa-texto]', e => e.innerHTML = M.casa.texto.map(t => `<p>${esc(t)}</p>`).join(''));
+$('foto-casa').src = M.casa.foto; $('foto-casa').alt = M.casa.alt; if (M.casa.proporcao) document.documentElement.style.setProperty('--prop', M.casa.proporcao);
+$('equipa').innerHTML = (M.casa.equipa || []).map(([n,p]) => `<li><b>${esc(n)}</b><span>${esc(p)}</span></li>`).join(''); $('equipa').hidden = !M.casa.equipa?.length;
+$('foto-servicos').innerHTML = foto(M.fotoServicos[0], M.fotoServicos[1]);
+$('fotos').innerHTML = M.galeria.fotos.map(([f,t,c]) => `<figure class="${c||''}">${foto(f,t)}</figure>`).join('');
+const O = M.opinioes; $('opinioes').hidden = !O;
+if (O) { por('[data-nota]', O.nota); por('[data-total]', `${O.total} avaliações no Google`); $('resumo-nota').innerHTML = `<b>${esc(O.nota)}</b> no Google, ${esc(O.total)} avaliações`;
+  todos('[data-avaliacoes]', e => { e.href = M.mapa; e.target = '_blank'; e.rel = 'noopener'; });
+  $('frases').innerHTML = O.frases.map(([t,n]) => `<blockquote>“${esc(t)}”<cite>${esc(n)}</cite></blockquote>`).join(''); }
+$('mapa').innerHTML = M.mapaEmbutido ? `<iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${encodeURIComponent(M.mapaEmbutido)}&z=16&hl=pt-PT&output=embed"></iframe>` : foto(M.casa.foto, M.casa.alt); $('mapa').hidden = !M.mapaEmbutido;
 
 const f = document.createElement('link'); f.rel = 'stylesheet';
 f.href = `https://fonts.googleapis.com/css2?family=${M.letras.titulo.replace(/ /g,'+')}:wght@${M.letras.peso}&family=${M.letras.texto.replace(/ /g,'+')}:wght@400;700;800&display=swap`;
 window.LETRAS = new Promise(ok => { f.onload = () => document.fonts.load(`${M.letras.peso} 60px "${M.letras.titulo}"`).then(ok, ok); f.onerror = ok; setTimeout(ok, 3000); });
 document.head.append(f);
-vestir(); window.LETRAS.then(vestir); addEventListener('resize', vestir);
+vestir();
 
 // serviços
-$('lista').innerHTML = M.servicos.map((s,i) => `<li><a href="#marcar" data-i="${i}"><b>${esc(s.nome)}</b><span>${esc(s.texto)}</span><span>${s.minutos ? s.minutos + ' min' : ''}</span><strong>${esc(s.preco)}</strong></a></li>`).join('');
+$('lista').innerHTML = M.servicos.map((s,i) => `<li><a href="#marcar" data-i="${i}"><h3>${esc(s.nome)}</h3>${s.preco ? `<strong>${esc(s.preco)}</strong>` : '<i></i>'}${s.texto ? `<span>${esc(s.texto)}</span>` : ''}${s.minutos ? `<small>${s.minutos} min</small>` : ''}</a></li>`).join('');
 $('lista').onclick = e => { const a = e.target.closest('a'); if (a) { document.querySelector(`#q-servico input[value="${a.dataset.i}"]`).checked = true; resumo(); } };
 
 // horário, sempre pela hora de Portugal
@@ -42,7 +57,7 @@ const pares = h => { const l = []; for (let i = 0; Array.isArray(h) && i < h.len
 const A = agora(), hj = pares(M.horario[A.dia]), aberto = hj.find(p => A.m >= min(p[0]) && A.m < min(p[1])), depois = hj.find(p => A.m < min(p[0]));
 $('horario').innerHTML = [1,2,3,4,5,6,0].map(d => `<div class="${d===A.dia?'hoje':''}"><dt>${dias[d]}</dt><dd>${typeof M.horario[d] === 'string' ? esc(M.horario[d]) : M.horario[d] ? pares(M.horario[d]).map(p => p.join(' às ')).join('<br>') : 'Fechado'}</dd></div>`).join('');
 $('estado').textContent = aberto ? `Aberto até às ${aberto[1]}` : depois ? `Abre hoje às ${depois[0]}` : 'Fechado agora';
-$('contactos').innerHTML = [`<a href="tel:${esc(M.telefone.replace(/ /g,''))}">${esc(M.telefone)}</a>`, M.instagram && `<a href="https://www.instagram.com/${esc(M.instagram)}/">@${esc(M.instagram)}</a>`, M.agenda && `<a href="${esc(M.agenda)}">Agenda online</a>`, M.mapa && `<a href="${esc(M.mapa)}">Ver no mapa</a>`].filter(Boolean).join('<br>');
+$('contactos').innerHTML = [`<a class="liga" href="tel:${esc(M.telefone.replace(/ /g,''))}">${esc(M.telefone)}</a>`, M.instagram && `<a class="liga" href="https://www.instagram.com/${esc(M.instagram)}/">Instagram</a>`, M.agenda && `<a class="liga" href="${esc(M.agenda)}">Agenda online</a>`, M.mapa && `<a class="liga" href="${esc(M.mapa)}">Abrir no mapa</a>`].filter(Boolean).join(' ');
 
 // marcação
 const opcoes = (id, nome, l) => $(id).innerHTML = l.map(([v,t],i) => `<label><input type="radio" id="${nome}-${i}" name="${nome}" value="${esc(v)}" ${i?'':'checked'}><span>${esc(t)}</span></label>`).join('');
@@ -69,15 +84,13 @@ $('c-barbeiro').hidden = !M.equipa.length;
 $('como').textContent = `Escolha o serviço${M.equipa.length ? ', o barbeiro' : ''}, o dia e a hora. ` + (M.whatsapp ? 'O pedido segue por WhatsApp e a barbearia confirma.' : 'Depois ligue e a barbearia confirma.');
 if (!M.whatsapp) $('enviar').textContent = 'Ligar para marcar';
 
-if (M.fotos.length) $('fotos').innerHTML = M.fotos.map(p => `<figure><img src="${esc(p.ficheiro)}" alt="${esc(p.texto)}" loading="lazy"></figure>`).join('');
-
 // painel de demonstração
 if (M.demonstracao) {
   const P = [['Vinho',{...M.cores}],['Preto e dourado',{fundo:'#15130f',claro:'#f3ecdc',destaque:'#d9a93a',metal:'#d9a93a'}],['Azul',{fundo:'#0d2a52',claro:'#e6eef5',destaque:'#ff4b4b',metal:'#c7d3de'}],['Verde',{fundo:'#12352b',claro:'#ecefdf',destaque:'#f0b429',metal:'#cfae74'}]];
   $('painel').hidden = false; $('p-nome').value = M.nome;
   $('p-cores').innerHTML = P.map(([n,c],i) => `<button type="button" id="cor-${i}" aria-label="${n}" title="${n}" aria-pressed="${!i}" style="background:linear-gradient(135deg,${c.fundo} 50%,${c.destaque} 50%)"></button>`).join('');
-  let t; const original = M.nome;
-  const muda = () => { vestir(); clearTimeout(t); t = setTimeout(() => window.CENA?.vestir(), 200); };
+  const original = M.nome;
+  const muda = () => { vestir(); };
   $('p-nome').oninput = e => { M.nome = e.target.value.trim() || original; muda(); };
   $('p-cores').onclick = e => { const b = e.target.closest('button'); if (!b) return; [...$('p-cores').children].forEach((x,i) => { x.setAttribute('aria-pressed', x === b); if (x === b) Object.assign(M.cores, P[i][1]); }); muda(); };
 }
