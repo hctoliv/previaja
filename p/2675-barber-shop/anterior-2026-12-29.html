@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>2675 Barber Shop</title>
+<meta property="og:title" content="2675 Barber Shop">
+<meta property="og:description" content="A 2675 Barber Shop junta corte, barba, cor e tatuagem no mesmo espaço, em Odivelas. Aberta todos os dias. Proposta de site.">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/2675-barber-shop/og.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="../barbearia-modelo/base.css?v=8804c8c6">
+</head>
+<body>
+<header>
+  <a class="marca" href="#inicio" data-marca></a>
+  <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#trabalho">Cortes</a><a href="#casa">A casa</a><a href="#visita">Morada e horário</a></nav>
+  <a class="botao" href="#marcar">Marcar</a>
+</header>
+<main>
+<section id="inicio">
+  <div class="fala"><div data-logo></div><h1 data-titulo></h1><p data-frase></p>
+    <div class="linha"><a class="botao" href="#marcar">Marcar hora</a><a class="liga" data-ligar></a></div></div>
+  <picture class="foto-entrada" id="foto-entrada"></picture>
+</section>
+<div id="factos">
+  <a id="f-nota" href="#opinioes"></a>
+  <a id="f-hoje" href="#visita"></a>
+  <a id="f-morada" target="_blank" rel="noopener"></a>
+</div>
+<section id="servicos" class="claro servicos">
+  <div><h2>Serviços</h2><ul id="lista"></ul><p class="nota" data-nota-servicos></p></div>
+  <figure id="foto-servicos"></figure>
+</section>
+<section id="trabalho">
+  <div class="topo"><h2 data-galeria></h2><a class="liga" data-insta></a></div>
+  <div id="fotos"></div>
+</section>
+<figure id="faixa" hidden></figure>
+<section id="casa" class="campo casa">
+  <img id="foto-casa" alt="" loading="lazy">
+  <div><h2 data-casa></h2><div data-casa-texto></div><ul id="equipa"></ul></div>
+</section>
+<section id="opinioes" class="opinioes">
+  <div class="nota-google"><b data-nota></b><p data-total></p><a class="liga" data-avaliacoes>Ler no Google</a></div>
+  <div id="frases"></div>
+</section>
+<section id="marcar">
+  <div><div><h2>Marcar hora</h2><p id="como"></p></div>
+    <div class="recado"><p id="recado" aria-live="polite"></p><a class="botao" id="enviar" href="#marcar">Enviar por WhatsApp</a><small id="nota" role="status"></small></div><a class="liga" id="agenda" hidden>Ver vagas na agenda online</a></div>
+  <form id="pedido">
+    <fieldset><legend>Serviço</legend><div id="q-servico" class="opcoes"></div></fieldset>
+    <fieldset id="c-barbeiro"><legend>Barbeiro</legend><div id="q-barbeiro" class="opcoes"></div></fieldset>
+    <fieldset><legend>Dia</legend><div id="q-dia" class="opcoes"></div></fieldset>
+    <fieldset><legend>Hora preferida</legend><div id="q-hora" class="opcoes"></div></fieldset>
+  </form>
+</section>
+<section id="visita" class="claro">
+  <div><h2>Onde estamos</h2><p class="morada" data-morada></p><p id="contactos"></p><dl id="horario"></dl></div>
+  <div id="mapa"></div>
+</section>
+</main>
+<footer><div data-logo-pe></div><p id="creditos"></p><p id="aviso"></p></footer>
+<details id="painel" hidden><summary>Experimentar outra marca</summary>
+  <label for="p-nome">Nome da barbearia</label><input id="p-nome" maxlength="22" autocomplete="off">
+  <p id="p-rot">Cores</p><div id="p-cores" role="group" aria-labelledby="p-rot"></div>
+</details>
+<script src="marca.js?v=36998e37"></script>
+<script src="../barbearia-modelo/base.js?v=6b3aa3bb"></script>
+</body>
+</html>

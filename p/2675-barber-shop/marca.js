@@ -1,3 +1,5 @@
+/* Página antiga guardada em cache: passa sozinha para o site novo. */
+if (!document.getElementById('molduras') && !/anterior-/.test(location.pathname) && !/[?&]atual=/.test(location.search)) location.replace(location.pathname + '?atual=' + Date.now());
 /* Dados públicos vistos em 29/12/2026 no Instagram e no Google. */
 window.MARCA = {
   titulo_pagina: "2675 Barber Shop",
