@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>{{TITULO}}</title>
+<meta name="description" content="{{DESCRICAO}}">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14110d">
+<meta property="og:title" content="{{TITULO}}">
+<meta property="og:description" content="{{DESCRICAO}}">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/goodfellas/m/og.jpg">
+<link rel="icon" href="m/logo.svg" type="image/svg+xml">
+<link rel="preload" href="m/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header id="topo">
+  <a href="#inicio" class="marca" aria-label="{{NOME}}, início"><img src="m/logo.svg" alt="" width="118" height="54"></a>
+  <nav aria-label="Principal"><a href="#parede">A casa</a><a href="#servicos">Cortes</a><a href="#opinioes">Opiniões</a><a href="#visita">Visita</a></nav>
+  <a class="botao" href="#marcar">Marcar</a>
+</header>
+<main>
+<section id="inicio">
+  <img class="fundo" src="m/snooker.webp" alt="A sala da Goodfellas a preto e branco, com a mesa de snooker à frente e os barbeiros a trabalhar ao fundo" fetchpriority="high">
+  <i class="candeeiro" aria-hidden="true"></i>
+  <div class="fala">
+    <img class="logo" src="m/logo.svg" alt="Good Fellas Barber Shop, desde 2017" width="900" height="410">
+    <h1>Barbearia à antiga, em Viseu</h1>
+    <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="liga" href="#servicos">Ver os cortes</a></div>
+  </div>
+</section>
+<section id="parede" aria-label="Dentro da casa">
+  <div class="sala"><div class="chao" aria-hidden="true"><i></i></div>
+  <div class="fita">
+    <h2>Quadros na parede, xadrez no chão</h2>
+    <figure class="q grande-q"><img src="m/entrada.webp" alt="Sala da Goodfellas com chão em xadrez, cadeiras antigas e arco verde"></figure>
+    <div class="par"><figure class="q ouro"><img src="m/oficio.webp" alt="Barbeiro da Goodfellas a trabalhar na barba de um cliente"></figure>
+    <p>Espelhos trabalhados, cadeiras de outros tempos e um gramofone.</p></div>
+    <figure class="q oval"><img src="m/cao.webp" alt="Cachorro castanho sentado na cadeira de barbeiro"></figure>
+    <figure class="q alto"><video muted loop playsinline preload="none" poster="m/quadros-v.webp" data-src="m/quadros-v.mp4" aria-label="Quadros com penteados clássicos na parede"></video></figure>
+    <h2 class="curto">Snooker para quem espera</h2>
+    <figure class="q alto ouro"><video muted loop playsinline preload="none" poster="m/snooker-v.webp" data-src="m/snooker-v.mp4" aria-label="Uma partida na mesa de snooker da barbearia"></video></figure>
+    <figure class="q grande-q"><img src="m/equipa.webp" alt="Três barbeiros da Goodfellas de bata branca, com um cachorro na cadeira"></figure>
+  </div></div>
+</section>
+<section id="servicos">
+  <div class="mural" aria-hidden="true"><img src="m/retrato1.webp" alt=""><img src="m/retrato2b.webp" alt=""></div>
+  <div class="oficio"><h2>Cortes que não passam de moda</h2><ul class="lista">{{GRUPOS}}</ul></div>
+</section>
+<section id="perfis">
+  <figure><img src="m/perfil.webp" alt="Corte clássico penteado para trás, de perfil" loading="lazy"></figure>
+  <figure><img src="m/nuca.webp" alt="Corte clássico visto de trás" loading="lazy"></figure>
+</section>
+<section id="opinioes">
+  <h2>4,8 no Google, com 115 avaliações</h2>
+  <div class="frases">
+    <blockquote><p>Simpatia e profissionalismo num ambiente muito agradável em estilo retro.</p><cite>Eduardo Vaz Paulo</cite></blockquote>
+    <blockquote><p>Ambiente super agradável, atendimento muito profissional.</p><cite>Nedashkivska Tetiana</cite></blockquote>
+    <blockquote><p>O staff e corte 5 estrelas.</p><cite>Joel Pinto</cite></blockquote>
+  </div>
+  <a class="liga" href="https://www.google.com/maps/search/?api=1&amp;query=Goodfellas+BarberShop+Viseu" target="_blank" rel="noopener">Ler no Google {{SETA}}</a>
+</section>
+<section id="marcar">
+  <div class="cartao">
+  <h2>Marca a tua hora</h2><p class="sub">Escolhe aqui e envia o pedido por WhatsApp. A hora fica marcada quando a barbearia responder.</p>
+  <form id="pedido">
+    <label>Serviço<select id="q-servico">{{OPCOES}}</select></label>
+    <fieldset><legend>Dia</legend><div class="fila" id="q-dia"></div></fieldset>
+    <fieldset><legend>Hora preferida</legend><div class="fila" id="q-hora"></div></fieldset>
+    <div class="fecho"><p id="resumo" aria-live="polite">Diz-nos o serviço, o dia e a hora que preferes.</p>
+    <a class="botao grande" id="enviar" href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">Enviar por WhatsApp {{SETA}}</a></div>
+  </form></div>
+</section>
+<section id="visita">
+  <div><p class="agora"><b id="estado">De terça a sábado</b> <span id="estado-txt"></span></p>
+    <h2>{{MORADA}}</h2><p class="local">{{LOCAL}}</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=Goodfellas+BarberShop,+Praça+de+Goa+lote+14,+3510-069+Viseu" target="_blank" rel="noopener">Como chegar {{SETA}}</a><a class="liga" href="tel:{{TEL}}">{{TELEFONE}}</a></div></div>
+  <dl>{{HORARIO}}</dl>
+</section>
+</main>
+<footer>
+  <img src="m/logo.svg" alt="Good Fellas Barber Shop" width="900" height="410" loading="lazy">
+  <nav aria-label="Contactos"><a href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">WhatsApp</a><a href="tel:{{TEL}}">Telefone</a></nav>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da Goodfellas.</small>
+</footer>
+<div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:{{TEL}}">Ligar</a></div>
+<script>window.D={{DADOS}};
+{{JS}}</script>
+</body>
+</html>

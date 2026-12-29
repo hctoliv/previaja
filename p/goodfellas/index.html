@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Goodfellas Barber Shop | Viseu</title>
+<meta name="description" content="Cortes clássicos e barbear à navalha em Viseu, desde 2017.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14110d">
+<meta property="og:title" content="Goodfellas Barber Shop | Viseu">
+<meta property="og:description" content="Cortes clássicos e barbear à navalha em Viseu, desde 2017.">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/goodfellas/m/og.jpg">
+<link rel="icon" href="m/logo.svg" type="image/svg+xml">
+<link rel="preload" href="m/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Titulo;src:url(m/titulo.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Texto;src:url(m/texto.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--preto:#14110d;--creme:#f4eee1;--ouro:#d3ae65;--ouro2:#e9cb8d;--verde:#1f4a2c;--verde2:#173a22;--azul:#93a7c2;--m:clamp(20px,4.5vw,72px);--ar:clamp(80px,10vw,150px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px;-webkit-text-size-adjust:100%;touch-action:pan-x pan-y;background:var(--preto)}
+body{background:var(--preto);color:var(--creme);font:400 17px/1.55 Texto,system-ui,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased;touch-action:pan-x pan-y}
+img,video{display:block;width:100%;max-width:100%;object-fit:cover}a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}ul{list-style:none}
+h1,h2{font-family:Titulo,Georgia,serif;font-weight:400;line-height:1.02;text-wrap:balance}h2{font-size:clamp(2.7rem,6.2vw,6rem)}
+:focus-visible{outline:2px solid var(--ouro2);outline-offset:3px}
+svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;flex:none;transition:transform .25s}a:hover>svg{transform:translateX(4px)}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:44px;padding:0 20px;background:var(--ouro);color:#1a140a;font-weight:600;white-space:nowrap;border-radius:99px;transition:background .2s}.botao:hover{background:var(--ouro2)}
+.grande{min-height:56px;padding:0 30px}.vaz{background:none;color:var(--creme);box-shadow:inset 0 0 0 1px #f4eee166}.vaz:hover{background:#ffffff14}
+.liga{display:inline-flex;align-items:center;gap:.5em;min-height:44px;font-weight:600;color:var(--ouro2);text-decoration:underline;text-decoration-color:#e9cb8d66;text-underline-offset:5px}.liga:hover{text-decoration-color:currentColor}
+.acoes{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+#topo{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:max(8px,env(safe-area-inset-top)) var(--m) 8px;transition:background .3s}
+#topo.cheio{background:var(--preto)}#topo nav{display:none;gap:34px;font-weight:500}#topo nav a{padding:10px 0}#topo nav a:hover{color:var(--ouro2)}
+.marca{opacity:0;transition:opacity .3s}.cheio .marca{opacity:1}.marca img{width:118px;height:54px;object-fit:contain}
+
+#inicio{position:relative;height:100vh;height:100svh;min-height:580px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;text-align:center}
+.fundo{position:absolute;inset:0;height:100%;object-position:52% 50%;animation:entra 2.4s cubic-bezier(.2,.7,.2,1) both}@keyframes entra{from{transform:scale(1.12)}}
+.candeeiro{position:absolute;inset:0;background:radial-gradient(ellipse 60vmin 46vmin at 50% 38%,#ffcf7a66,#ffb84d1f 55%,#0000 75%);mix-blend-mode:screen;animation:luz 2.4s linear both}
+@keyframes luz{0%,18%{opacity:0}20%{opacity:.9}24%{opacity:.1}30%{opacity:.15}33%,100%{opacity:1}}
+#inicio::after{content:"";position:absolute;inset:0;background:linear-gradient(#14110d99,#14110d00 24%,#14110d22 48%,#14110dd9 80%,#14110d)}
+.fala{position:relative;z-index:2;padding:0 var(--m) calc(30px + env(safe-area-inset-bottom));width:100%;display:grid;justify-items:center}
+.logo{width:min(88vw,560px);height:auto}h1{font-size:clamp(1.75rem,3vw,3rem);margin:22px 0 22px}.fala .acoes{justify-content:center}
+
+#parede{position:relative;background:var(--verde)}
+.sala{overflow:hidden;position:relative}
+.fita{display:flex;align-items:center;gap:clamp(34px,6vw,110px);padding:90px var(--m) 60px;overflow-x:auto}
+.viva .sala{position:sticky;top:0;height:100vh;height:100svh;background:linear-gradient(#0d2416,var(--verde) 22%,var(--verde) 72%,var(--verde2) 74%)}
+.viva .fita{position:absolute;inset:0 auto 0 0;width:max-content;overflow:visible;padding:64px var(--m) 25svh;padding-right:calc(var(--m) + 4vw);will-change:transform}
+.chao{display:none}.viva .chao{display:block;position:absolute;left:0;right:0;bottom:0;height:22svh;overflow:hidden;perspective:340px;perspective-origin:50% -40%;border-top:10px solid #e7dfce;box-shadow:0 -2px 0 #0004}
+.chao i{position:absolute;left:-120vw;width:340vw;top:0;height:90svh;transform-origin:50% 0;transform:rotateX(52deg);background:conic-gradient(#efe8d8 25%,#1a1713 0 50%,#efe8d8 0 75%,#1a1713 0) 0 0/240px 240px;will-change:transform}
+.viva .chao{transform-style:flat}.viva .chao::after{content:"";position:absolute;inset:0;background:linear-gradient(#0006,#0000 40%,#0005)}
+.fita h2{flex:none;width:min(80vw,8.4em);font-size:clamp(3.2rem,min(8.2vw,15svh),8.4rem);color:var(--creme)}.fita .curto{width:min(74vw,6.6em)}
+.q{flex:none;background:#efe7d6;padding:clamp(10px,1.4vw,20px);border:clamp(9px,1vw,15px) solid #17120c;box-shadow:0 18px 30px #0007,inset 0 0 0 1px #0003}
+.q.ouro{border-color:#b08a43;border-style:ridge}.q img,.q video{height:100%}
+.q{height:44svh;aspect-ratio:1}.grande-q{height:56svh;max-width:84vw;max-height:84vw}.alto{height:54svh;aspect-ratio:3/4.4}
+.oval{border-radius:50%;aspect-ratio:.82;height:46svh;border-color:#b08a43;overflow:hidden;padding:0}
+.par{flex:none;display:grid;gap:18px;width:min(76vw,40svh)}.par .q{height:auto;width:100%}.par p{font-size:1.05rem;max-width:30ch}
+@media(max-width:699px){.q{height:auto;width:72vw}.grande-q{width:84vw}.alto{width:62vw}.oval{width:66vw;height:auto}}
+
+#servicos{background:var(--azul);color:#14181f;padding:var(--ar) 0 0;display:flex;flex-direction:column-reverse;overflow:hidden}
+.oficio{padding:0 var(--m) 40px}.lista{margin-top:30px}
+.lista a{display:block;padding:20px 0;border-top:1.5px solid #14181f}.lista li:last-child a{border-bottom:1.5px solid #14181f}
+.s-nome{display:block;font:400 clamp(2rem,3.8vw,3.5rem)/1.08 Titulo,serif}.s-nome small{display:block;font:500 1.02rem/1.4 Texto,sans-serif;margin-top:6px}
+.lista a:hover .s-nome{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.mural{display:flex;align-items:flex-end;justify-content:center}.mural img{width:50%;flex:none;object-fit:contain;object-position:bottom}
+
+#perfis{display:grid;grid-template-columns:1fr 1fr;background:var(--preto)}#perfis figure{overflow:hidden;aspect-ratio:3/4}#perfis img{height:100%}
+#opinioes{padding:var(--ar) var(--m)}#opinioes h2{max-width:11em;color:var(--ouro)}
+.frases{display:grid;gap:0 60px;margin:40px 0 24px}blockquote{padding:26px 0;border-top:1px solid #f4eee133}blockquote p{font-size:clamp(1.3rem,1.8vw,1.7rem);line-height:1.35;font-weight:500;text-wrap:pretty}cite{display:block;margin-top:10px;font-style:normal;color:#b5ac9a}
+
+#marcar{background:var(--verde);padding:var(--ar) clamp(12px,4.5vw,72px)}
+.cartao{--m:clamp(30px,5vw,76px);background:var(--creme);color:#1b1710;padding:clamp(44px,6vw,86px) var(--m);max-width:1180px;margin:auto;outline:2px solid #b08a43;outline-offset:-14px;box-shadow:0 24px 50px #0006}
+.cartao h2{color:var(--verde)}.sub{margin:16px 0 32px;max-width:50ch;color:#51493b}
+label,legend{font-weight:600}
+select{display:block;width:100%;max-width:540px;height:58px;margin-top:8px;padding:0 46px 0 18px;font:500 17px Texto,sans-serif;color:#1b1710;border:1.5px solid #1f4a2c;border-radius:0;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f4a2c' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/22px;appearance:none;-webkit-appearance:none}
+fieldset{border:0;margin-top:28px;min-width:0}
+.fila{display:flex;gap:8px;overflow-x:auto;margin:10px calc(16px - var(--m)) 0;padding:3px calc(var(--m) - 16px) 8px;scrollbar-width:none}.fila::-webkit-scrollbar{display:none}
+.fila button{flex:none;min-width:68px;min-height:52px;padding:8px 14px;border:1.5px solid #1f4a2c;background:#fff;color:#1b1710;font:500 16px/1.2 Texto,sans-serif;cursor:pointer;touch-action:manipulation}
+.fila small{display:block;font-size:.85rem;color:#51493b}.fila button[aria-pressed=true]{background:var(--verde);color:#fff}.fila button[aria-pressed=true] small{color:#dfe9e1}.fila button:disabled{background:none;border-style:dashed;color:#746b5b;cursor:default}
+.fecho{margin-top:30px;display:grid;gap:18px;justify-items:start}#resumo{font-size:1.2rem;font-weight:500;max-width:56ch}.fecho .botao{background:var(--verde);color:#fff}.fecho .botao:hover{background:#2a6340}
+
+#visita{padding:var(--ar) var(--m);display:grid;gap:50px}#visita h2{font-size:clamp(2.5rem,5vw,4.8rem)}
+.agora{margin-bottom:16px;color:#b5ac9a}.agora b{color:var(--ouro2)}.local{margin:12px 0 26px;font-size:1.15rem;color:#b5ac9a}
+dl div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid #f4eee129;color:#b5ac9a}dd{text-align:right}dl .hoje{color:var(--ouro2);font-weight:600}
+footer{padding:20px var(--m) 130px;text-align:center}footer>img{width:min(420px,80vw);height:auto;margin:0 auto 28px}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 30px}footer nav a{padding:10px 0}footer nav a:hover{color:var(--ouro2)}footer small{display:block;max-width:60ch;margin:22px auto 0;font-size:.85rem;color:#9b9283}
+#barra{position:fixed;z-index:49;inset:auto 0 0;display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--preto);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility 0s .3s}#barra.on{transform:none;visibility:visible;transition:transform .3s}
+@media(max-width:899px){#topo .botao{transition:opacity .25s,visibility .25s}#topo.cheio:has(~#barra.on) .botao{opacity:0;visibility:hidden}.viva .fita{padding-bottom:calc(22svh + 20px)}}
+@media(min-width:900px){
+body{font-size:18px}#topo nav{display:flex}#barra{display:none}footer{padding-bottom:70px}
+.fundo{object-position:50% 62%}
+#servicos{display:grid;grid-template-columns:1.2fr 1fr;align-items:end;padding-top:var(--ar)}.oficio{padding:0 var(--m) var(--ar) 30px}
+#perfis figure{aspect-ratio:auto;height:min(100vh,56vw)}
+.frases{grid-template-columns:repeat(3,1fr)}.fila{flex-wrap:wrap;margin-inline:0;padding-inline:0;overflow:visible}
+#visita{grid-template-columns:1.2fr 1fr;gap:90px;align-items:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header id="topo">
+  <a href="#inicio" class="marca" aria-label="Goodfellas Barber Shop, início"><img src="m/logo.svg" alt="" width="118" height="54"></a>
+  <nav aria-label="Principal"><a href="#parede">A casa</a><a href="#servicos">Cortes</a><a href="#opinioes">Opiniões</a><a href="#visita">Visita</a></nav>
+  <a class="botao" href="#marcar">Marcar</a>
+</header>
+<main>
+<section id="inicio">
+  <img class="fundo" src="m/snooker.webp" alt="A sala da Goodfellas a preto e branco, com a mesa de snooker à frente e os barbeiros a trabalhar ao fundo" fetchpriority="high">
+  <i class="candeeiro" aria-hidden="true"></i>
+  <div class="fala">
+    <img class="logo" src="m/logo.svg" alt="Good Fellas Barber Shop, desde 2017" width="900" height="410">
+    <h1>Barbearia à antiga, em Viseu</h1>
+    <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="#servicos">Ver os cortes</a></div>
+  </div>
+</section>
+<section id="parede" aria-label="Dentro da casa">
+  <div class="sala"><div class="chao" aria-hidden="true"><i></i></div>
+  <div class="fita">
+    <h2>Quadros na parede, xadrez no chão</h2>
+    <figure class="q grande-q"><img src="m/entrada.webp" alt="Sala da Goodfellas com chão em xadrez, cadeiras antigas e arco verde"></figure>
+    <div class="par"><figure class="q ouro"><img src="m/oficio.webp" alt="Barbeiro da Goodfellas a trabalhar na barba de um cliente"></figure>
+    <p>Espelhos trabalhados, cadeiras de outros tempos e um gramofone.</p></div>
+    <figure class="q oval"><img src="m/cao.webp" alt="Cachorro castanho sentado na cadeira de barbeiro"></figure>
+    <figure class="q alto"><video muted loop playsinline preload="none" poster="m/quadros-v.webp" data-src="m/quadros-v.mp4" aria-label="Quadros com penteados clássicos na parede"></video></figure>
+    <h2 class="curto">Snooker para quem espera</h2>
+    <figure class="q alto ouro"><video muted loop playsinline preload="none" poster="m/snooker-v.webp" data-src="m/snooker-v.mp4" aria-label="Uma partida na mesa de snooker da barbearia"></video></figure>
+    <figure class="q grande-q"><img src="m/equipa.webp" alt="Três barbeiros da Goodfellas de bata branca, com um cachorro na cadeira"></figure>
+  </div></div>
+</section>
+<section id="servicos">
+  <div class="mural" aria-hidden="true"><img src="m/retrato1.webp" alt=""><img src="m/retrato2b.webp" alt=""></div>
+  <div class="oficio"><h2>Cortes que não passam de moda</h2><ul class="lista"><li><a href="#marcar" data-servico="Corte clássico"><span class="s-nome">Corte clássico<small>À tesoura ou à máquina.</small></span></a></li><li><a href="#marcar" data-servico="Barbear à navalha"><span class="s-nome">Barbear à navalha<small>O barbear tradicional.</small></span></a></li><li><a href="#marcar" data-servico="Barba e cabelo"><span class="s-nome">Barba e cabelo<small>Os dois na mesma visita.</small></span></a></li></ul></div>
+</section>
+<section id="perfis">
+  <figure><img src="m/perfil.webp" alt="Corte clássico penteado para trás, de perfil" loading="lazy"></figure>
+  <figure><img src="m/nuca.webp" alt="Corte clássico visto de trás" loading="lazy"></figure>
+</section>
+<section id="opinioes">
+  <h2>4,8 no Google, com 115 avaliações</h2>
+  <div class="frases">
+    <blockquote><p>Simpatia e profissionalismo num ambiente muito agradável em estilo retro.</p><cite>Eduardo Vaz Paulo</cite></blockquote>
+    <blockquote><p>Ambiente super agradável, atendimento muito profissional.</p><cite>Nedashkivska Tetiana</cite></blockquote>
+    <blockquote><p>O staff e corte 5 estrelas.</p><cite>Joel Pinto</cite></blockquote>
+  </div>
+  <a class="liga" href="https://www.google.com/maps/search/?api=1&amp;query=Goodfellas+BarberShop+Viseu" target="_blank" rel="noopener">Ler no Google <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</section>
+<section id="marcar">
+  <div class="cartao">
+  <h2>Marca a tua hora</h2><p class="sub">Escolhe aqui e envia o pedido por WhatsApp. A hora fica marcada quando a barbearia responder.</p>
+  <form id="pedido">
+    <label>Serviço<select id="q-servico"><option value="Corte clássico">Corte clássico</option><option value="Barbear à navalha">Barbear à navalha</option><option value="Barba e cabelo">Barba e cabelo</option></select></label>
+    <fieldset><legend>Dia</legend><div class="fila" id="q-dia"></div></fieldset>
+    <fieldset><legend>Hora preferida</legend><div class="fila" id="q-hora"></div></fieldset>
+    <div class="fecho"><p id="resumo" aria-live="polite">Diz-nos o serviço, o dia e a hora que preferes.</p>
+    <a class="botao grande" id="enviar" href="https://wa.me/351934879718" target="_blank" rel="noopener">Enviar por WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </form></div>
+</section>
+<section id="visita">
+  <div><p class="agora"><b id="estado">De terça a sábado</b> <span id="estado-txt"></span></p>
+    <h2>Praça de Goa, lote 14, r/c</h2><p class="local">3510-069 Viseu</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=Goodfellas+BarberShop,+Praça+de+Goa+lote+14,+3510-069+Viseu" target="_blank" rel="noopener">Como chegar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="tel:+351934879718">+351 934 879 718</a></div></div>
+  <dl><div data-dia="1"><dt>Segunda</dt><dd>Fechado</dd></div><div data-dia="2"><dt>Terça</dt><dd>9:00 às 13:00 e 14:30 às 20:00</dd></div><div data-dia="3"><dt>Quarta</dt><dd>9:00 às 13:00 e 14:30 às 20:00</dd></div><div data-dia="4"><dt>Quinta</dt><dd>9:00 às 13:00 e 14:30 às 20:00</dd></div><div data-dia="5"><dt>Sexta</dt><dd>9:00 às 13:00 e 14:30 às 20:00</dd></div><div data-dia="6"><dt>Sábado</dt><dd>9:00 às 13:00 e 14:30 às 18:00</dd></div><div data-dia="0"><dt>Domingo</dt><dd>Fechado</dd></div></dl>
+</section>
+</main>
+<footer>
+  <img src="m/logo.svg" alt="Good Fellas Barber Shop" width="900" height="410" loading="lazy">
+  <nav aria-label="Contactos"><a href="https://www.instagram.com/goodfellasviseu/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/351934879718" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+351934879718">Telefone</a></nav>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da Goodfellas.</small>
+</footer>
+<div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:+351934879718">Ligar</a></div>
+<script>window.D={"whatsapp": "351934879718", "horario": {"1": null, "2": [9, 13, 14.5, 20], "3": [9, 13, 14.5, 20], "4": [9, 13, 14.5, 20], "5": [9, 13, 14.5, 20], "6": [9, 13, 14.5, 18], "0": null}, "nome": "Goodfellas Barber Shop"};
+/* a parede: descer a página é caminhar ao longo dos quadros */
+{const W=document.querySelector('#parede'),F=W.querySelector('.fita'),C=W.querySelector('.chao i');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){W.classList.add('viva');let d=0;
+const medir=()=>{d=Math.max(0,F.scrollWidth-innerWidth);W.style.height=`calc(100svh + ${d}px)`};medir();addEventListener('resize',medir);addEventListener('load',medir);document.fonts&&document.fonts.ready.then(medir);
+window.cenaExtra=()=>{const r=W.getBoundingClientRect();if(r.top>innerHeight||r.bottom<0)return;const x=Math.min(d,Math.max(0,-r.top));F.style.transform=`translate3d(${-x}px,0,0)`;C.style.transform=`rotateX(52deg) translate3d(${-(x*.9%240)}px,0,0)`}}}
+(()=>{'use strict';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,largo=matchMedia('(min-width:900px)');
+/* sem zoom no telemóvel, sem prejudicar o scroll */
+['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
+/* vídeos: só carregam perto do ecrã e só tocam à vista */
+const tocar=v=>{if(calmo)return;if(!v.src&&v.dataset.src)v.src=v.dataset.src;const p=v.play();p&&p.catch(()=>{})};
+if(calmo)$$('video[autoplay]').forEach(v=>v.pause());
+const vis=new Set(),io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:i})=>{if(i&&!(v.dataset.so&&(v.dataset.so==='largo')!==largo.matches)){vis.add(v);tocar(v)}else{vis.delete(v);v.pause()}}),{rootMargin:'15% 0px'});
+$$('video:not([data-cena])').forEach(v=>{v.muted=true;io.observe(v)});
+/* poupança de energia no iPhone recusa o autoplay: tenta ao primeiro toque */
+addEventListener('touchend',()=>vis.forEach(v=>v.paused&&tocar(v)),{once:true,passive:true});
+/* scroll */
+const topo=$('#topo'),barra=$('#barra'),rit=$('#ritual'),cena=$('.cena'),ps=$$('.passo'),lados=$$('.lado'),mar=$('#marcar');let at=0,pede=0;
+const quadro=()=>{pede=0;const y=scrollY,h=innerHeight;topo.classList.toggle('cheio',y>h*.8);
+ const m=mar.getBoundingClientRect();barra.classList.toggle('on',y>h*.8&&(m.top>h*.7||m.bottom<h*.2));
+ if(largo.matches&&!calmo&&y<h*1.1)lados.forEach(l=>l.firstElementChild.style.transform=`translateY(${y*l.dataset.ritmo}px)`);
+ window.cenaExtra&&cenaExtra(calmo);if(!rit)return;const r=rit.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-h)));cena.style.setProperty('--p',p.toFixed(3));
+ const i=Math.min(ps.length-1,Math.floor(p*ps.length));if(i!==at){ps[at].classList.remove('on');ps[i].classList.add('on');at=i}};
+const mov=()=>{if(!pede)pede=requestAnimationFrame(quadro)};addEventListener('scroll',mov,{passive:true});addEventListener('resize',mov);quadro();
+/* aberto agora, na hora de Lisboa */
+const agora=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Lisbon'})),H=D.horario,pares=h=>h?h.reduce((r,v,i)=>i%2?r:[...r,[v,h[i+1]]],[]):[],hm=v=>`${Math.floor(v)}:${v%1?'30':'00'}`;
+{const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
+ const P=pares(h),ab=P.find(x=>t>=x[0]&&t<x[1]),px=P.find(x=>t<x[0]);
+ if(ab){a='Aberto agora';b=`até às ${hm(ab[1])}`}
+ else if(px){a=px===P[0]?'Abre hoje':'Reabre hoje';b=`às ${hm(px[0])}`}
+ else{let k=1;while(!H[(d+k)%7])k++;const x=(d+k)%7;a='Fechado agora';b=`abre ${k===1?'amanhã':nm[x]} às ${hm(H[x][0])}`}
+ $('#estado').textContent=a;$('#estado-txt').textContent=b;const l=$(`dl [data-dia="${d}"]`);l&&l.classList.add('hoje')}
+/* marcação */
+const S=$('#q-servico'),B=$('#q-barbeiro'),qd=$('#q-dia'),qh=$('#q-hora'),R=$('#resumo'),E=$('#enviar'),prem=new Set((D.premium||[]).map(p=>p[0]));let dia=null,hora=null;
+const n0=agora(),dias=[];for(let k=0;dias.length<10;k++){const x=new Date(n0);x.setDate(x.getDate()+k);dias.push(x)}
+const cap=s=>s[0].toUpperCase()+s.slice(1),sem=x=>x.toLocaleDateString('pt-PT',{weekday:'short'}).replace('.',''),dm=x=>x.toLocaleDateString('pt-PT',{day:'numeric',month:'long'});
+const horas=x=>{const h=H[x.getDay()];if(!h)return[];const r=[],hj=x.toDateString()===n0.toDateString(),t=n0.getHours()+n0.getMinutes()/60;for(const[i,f]of pares(h))for(let q=i;q<f;q+=.5)if(!hj||q>t+.5)r.push(hm(q));return r};
+const botoes=(el,l,sel,f)=>{el.replaceChildren(...l.map(([v,html,off])=>{const b=document.createElement('button');b.type='button';b.innerHTML=html;b.disabled=!!off;b.setAttribute('aria-pressed',v===sel);b.onclick=()=>{$$('button',el).forEach(o=>o.setAttribute('aria-pressed',o===b));f(v)};return b}))};
+const verHoras=()=>{const l=horas(dia);if(!l.includes(hora))hora=null;botoes(qh,l.map(h=>[h,h]),hora,h=>{hora=h;resumo()})};
+const resumo=()=>{const s=S.value,b=B?B.value:'',q=dia&&hora?`${cap(sem(dia))}, ${dm(dia)}, às ${hora}`:null;
+ R.textContent=q?`${s}${b?' com '+b:''}. ${q}.`.replace(/com o Alejandro com .*?\./,'com o Alejandro.'):`${s}. Falta escolher a hora.`;
+ const sv=prem.has(s)||!b?s:`${s} com ${b}`;
+ E.href='https://wa.me/'+D.whatsapp+'?text='+encodeURIComponent(q?`Olá! Queria marcar: ${sv}. ${q}. Têm vaga?`:`Olá! Queria marcar: ${sv}. Que horas têm livres?`)};
+const serv=()=>{const p=prem.has(S.value);if(B){if(p)B.value=B.options[1].value;B.disabled=p}resumo()};
+S.onchange=serv;if(B)B.onchange=resumo;
+dia=dias.find(x=>horas(x).length);
+botoes(qd,dias.map(x=>[x,`${cap(sem(x))}<small>${x.getDate()}/${x.getMonth()+1}${H[x.getDay()]?'':' fechado'}</small>`,!horas(x).length]),dia,x=>{dia=x;verHoras();resumo()});verHoras();
+$$('[data-servico]').forEach(a=>a.addEventListener('click',()=>{S.value=a.dataset.servico;serv()}));serv();
+})();
+</script>
+</body>
+</html>
