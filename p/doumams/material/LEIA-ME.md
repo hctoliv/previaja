@@ -9,10 +9,10 @@ As quatro imagens de `layout/` (1280x800) são a proposta que o cliente elogiou.
 - `layout/3-historia.jpg`: "Fraîchement sorti du salon", duas fotos desencontradas e texto.
 - `layout/4-telemovel.jpg`: versão de telemóvel.
 
-Cores do layout, medidas a olho: fundo creme muito claro, azul-marinho nos títulos, vermelho-tijolo nos botões. Títulos em letra condensada e pesada (parecida com Anton), texto numa sem serifa redonda (parecida com Poppins).
+Cores do layout: fundo creme perto de `#fffff7`, azul-marinho perto de `#1d264d` nos títulos, vermelho-tijolo nos botões. Títulos em letra condensada e pesada (parecida com Anton), texto numa sem serifa redonda (parecida com Poppins).
 
 ## Marca
-- Logótipo: escudo azul com barbeiro de barba e postes. Original em https://doumamsbarber.com/assets/logo.png (500x500).
+- Logótipo: escudo azul com barbeiro de barba e postes. Original em `logo.png` (500x500, fundo creme, não transparente). Falta vetorizar.
 - O site atual usa Anton nos títulos e Inter no texto, vermelho `#d81f2a`, azul `#10327d` e azul-escuro `#0a2258`.
 
 ## Dados
@@ -48,13 +48,14 @@ Cores do layout, medidas a olho: fundo creme muito claro, azul-marinho nos títu
 DOUMA'S95MJ (nome comercial "Doumams Barber 95"), SAS, capital de 1 000 €, RCS Pontoise 988 243 994, TVA FR35 988 243 994.
 As menções dizem que textos, fotos e logótipo só podem ser reproduzidos com autorização escrita da empresa.
 
-## Fotografias originais
-Todas em https://doumamsbarber.com/assets/ (formato webp). As descrições são as do próprio site.
-- Cortes: `coupe1.webp` (dégradé, 802x810), `coupe2.webp` (curly fade)
-- Tranças: `nattes2.webp`, `natte1.webp`
-- Locks: `locks1.webp` (barrel twist), `locks2.webp` (vista de cima), `locks3.webp` (com desenho), `locks5.webp` (torcidas)
-- Salão: `salon-01.webp` a `salon-26.webp`. Destaques: 05 e 23 (nattes e dégradé), 07 e 14 (barba), 08 e 15 (waves), 16 e 22 (locks), 24 (twists louros), 25 (afro), 26 (dégradé e barba).
-- Não usar `salon-13.webp`: é uma criança.
+## Fotografias originais (webp, do site atual)
+Em `fotos/`, com os nomes do site.
+- `locks5.webp` 878x959: locks torcidas de perfil, a foto da abertura do layout.
+- `coupe1.webp` 802x810 (corte homem), `coupe2.webp` 1117x1160 (corte e barba), `locks3.webp` 654x792 (retwist com desenho), `natte1.webp` 1152x1039 (nattes): as quatro colunas de "Prestations" no layout.
+- `nattes2.webp` 878x814 e `locks2.webp` 823x866: as duas de "Fraîchement sorti du salon" no layout.
+- `locks1.webp` 1152x1139: barrel twist, vista de trás.
+- `salon-*.webp` 878x1560, clientes na cadeira, para a galeria. Melhores: 09 e 23 (tranças e barba), 16 (afro e barba), 22 (locks e barba), 24 e 26. Em várias há outras pessoas ao fundo: cortar mais fechado no cliente.
+- Ficaram de fora 12 fotos do site atual (salon-02, 03, 04, 05, 06, 07, 10, 12, 13, 14, 18 e 21), por mostrarem crianças ou clientes que parecem menores de idade. Não as ir buscar.
 
 ## Regras do Hector
 Site completo, moderno, imersivo e impecável, sem cara de prévia. Tudo real da marca. Referências de barbearias e sites modernos. Uma linha pequena no rodapé a dizer que não é o site oficial, e `noindex`.
