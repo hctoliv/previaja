@@ -117,6 +117,10 @@ h1{font-size:clamp(7rem,min(15.6vw,32svh),21rem)}h1 small{font-size:.36em}.passo
 .mapa video{height:100%;aspect-ratio:1}.info h2{font-size:clamp(2.4rem,4.4vw,4.6rem)!important;text-wrap:balance}footer img{width:min(520px,84vw)}
 .nota b{line-height:1;margin-top:-.1em}.nota p{margin-top:0}
 @media(min-width:900px){.s-nome{font-size:clamp(3.6rem,6.3vw,8rem);white-space:nowrap}}
+.vista picture img{height:100%}
+@media(max-width:899px){.nota p{margin-top:14px}
+.vista picture img{height:auto;aspect-ratio:2/3;-webkit-mask-image:linear-gradient(#000 60%,#0000);mask-image:linear-gradient(#000 60%,#0000)}
+#dias img.dois{position:absolute;top:62px;height:72%;object-position:72% 0!important;-webkit-mask-image:linear-gradient(#000 70%,#0000);mask-image:linear-gradient(#000 70%,#0000)}}
 </style>
 </head>
 <body>
@@ -127,7 +131,7 @@ h1{font-size:clamp(7rem,min(15.6vw,32svh),21rem)}h1 small{font-size:.36em}.passo
 </header>
 <main>
 <section id="inicio"><div class="palco">
-  <div class="vista"><img src="m/f/001.webp" alt="A montra da Barbearia do Cardoso, com o nome no vidro e as cadeiras lá dentro" width="640" height="960" fetchpriority="high"><canvas aria-hidden="true"></canvas></div>
+  <div class="vista"><picture><source media="(max-width:899px)" srcset="m/f/015.webp"><img src="m/f/001.webp" alt="A montra da Barbearia do Cardoso, com o nome no vidro e as cadeiras lá dentro" width="640" height="960" fetchpriority="high"></picture><canvas aria-hidden="true"></canvas></div>
   <div class="passos">
     <div class="on"><h1><small>Barbearia do</small> Cardoso</h1><p>Linda-a-Velha, desde 2017.</p><div class="acoes"><a class="botao grande" href="tel:+351214191538">Ligar para marcar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="desce">Desce e entra</span></div></div>
     <div><h2>Estamos abertos</h2><p>De segunda a sábado.</p></div>
@@ -138,7 +142,7 @@ h1{font-size:clamp(7rem,min(15.6vw,32svh),21rem)}h1 small{font-size:.36em}.passo
 <section id="dias" aria-label="Dias na barbearia">
   <article><img src="m/montra-cardoso-pb.webp" alt="Barba a ser feita, vista através da montra com o nome Cardoso" loading="lazy" style="object-position:50% 78%"><div><h2>Mão certa</h2><p>Visto da rua, através do nome no vidro.</p></div></article>
   <article><img src="m/corte-capa-verde.webp" alt="Cliente com capa às riscas verdes e brancas, em frente ao espelho de madeira" loading="lazy" style="object-position:62% 60%"><div><h2>Capa às riscas</h2><p>Verde e branca, em frente ao espelho de madeira.</p></div></article>
-  <article><img src="m/barbeiros-pb.webp" alt="Dois barbeiros a rir, um deles refletido no espelho" loading="lazy" style="object-position:50% 12%"><div><h2>Boa conversa</h2><p>Faz parte do serviço.</p></div></article>
+  <article><img class="dois" src="m/barbeiros-pb.webp" alt="Dois barbeiros a rir, um deles refletido no espelho" loading="lazy" style="object-position:50% 12%"><div><h2>Boa conversa</h2><p>Faz parte do serviço.</p></div></article>
   <article><img src="m/abraco.webp" alt="Um abraço no meio da barbearia" loading="lazy" style="object-position:46% 40%"><div><h2>E um abraço</h2><p>É assim a casa.</p></div></article>
 </section>
 <section id="servicos">
@@ -174,15 +178,18 @@ h1{font-size:clamp(7rem,min(15.6vw,32svh),21rem)}h1 small{font-size:.36em}.passo
 /* entrada: o vídeo da casa anda com o scroll, da montra até à cadeira */
 {const I=document.querySelector('#inicio'),P=I.querySelector('.palco'),V=I.querySelector('.vista'),K=V.querySelector('canvas'),g=K.getContext('2d'),S=[...I.querySelectorAll('.passos>div')],N=101,A=[...document.querySelectorAll('#dias article')];
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElement.classList.add('anda');
-const F=[],passo=innerWidth<900?2:1,fila=[];for(const s of[8,4,2,1])if(s>=passo)for(let i=0;i<N;i+=s)if(!fila.includes(i))fila.push(i);
-let atual=-1,alvo=0,ativos=0,pos=0,rodar=0;
+/* telemóvel: começa quando o nome cabe inteiro na montra, à largura do ecrã, e aproxima ao entrar */
+const C0=14,F=[],passo=innerWidth<900?2:1,fila=[];for(const s of[8,4,2,1])if(s>=passo)for(let i=0;i<N;i+=s)if(!fila.includes(i)&&(passo<2||i>=C0))fila.push(i);
+let atual=-1,alvo=innerWidth<900?C0:0,ativos=0,pos=alvo,rodar=0;
 const mais=()=>{while(ativos<6&&fila.length){const i=fila.shift(),m=new Image;ativos++;m.src=`m/f/${String(i+1).padStart(3,'0')}.webp`;m.decode().then(()=>{F[i]=m;if(Math.abs(i-alvo)<9){atual=-1;pinta()}}).catch(()=>{}).finally(()=>{ativos--;mais()})}};
 const pinta=()=>{const i=Math.round(pos);let m,j=0;for(;j<N&&!m;j++){m=F[i-j]||F[i+j]}if(!m)return;const w=V.clientWidth,h=V.clientHeight,r=Math.min(2,devicePixelRatio||1),W=Math.round(w*r),H=Math.round(h*r);
-if(K.width!==W||K.height!==H){K.width=W;K.height=H;atual=-1}if(atual===m.src)return;atual=m.src;const s=Math.max(W/m.width,H/m.height);g.drawImage(m,(W-m.width*s)/2,(H-m.height*s)/2,m.width*s,m.height*s)};
+if(K.width!==W||K.height!==H){K.width=W;K.height=H;atual=-1}const cobre=Math.max(W/m.width,H/m.height),z=w<900?Math.min(1,Math.max(0,(pos-C0)/12)):1,e=z*z*(3-2*z),s=W/m.width+(cobre-W/m.width)*e,ch=m.src+(z<1?pos.toFixed(2):'');if(atual===ch)return;atual=ch;
+const a=m.height*s,y=w<900?Math.min(0,(H-a)/2)*e:(H-a)/2;g.fillStyle='#100e0c';if(a<H)g.fillRect(0,0,W,H);g.drawImage(m,(W-m.width*s)/2,y,m.width*s,a);
+if(a+y<H-1){const d=g.createLinearGradient(0,y+a*.6,0,y+a);d.addColorStop(0,'#100e0c00');d.addColorStop(1,'#100e0c');g.fillStyle=d;g.fillRect(0,y+a*.6,W,a*.4+2)}};
 const anda=()=>{pos+=(alvo-pos)*.22;if(Math.abs(alvo-pos)<.3)pos=alvo;pinta();rodar=pos!==alvo?requestAnimationFrame(anda):0};
-mais();
+const w9=()=>innerWidth<900;mais();
 window.cenaExtra=()=>{const r=I.getBoundingClientRect(),h=innerHeight;
-if(r.bottom>-h){const p=Math.min(1,Math.max(0,-r.top/(r.height-h)));alvo=p*(N-1);if(!rodar)rodar=requestAnimationFrame(anda);
+if(r.bottom>-h){const p=Math.min(1,Math.max(0,-r.top/(r.height-h)));alvo=w9()?p<.2?C0+p*35:21+(p-.2)/.8*(N-22):p*(N-1);if(!rodar)rodar=requestAnimationFrame(anda);
 /* legendas presas ao que se vê: montra, letreiro "open", porta, cadeiras */
 const f=alvo/8,a=f<2.6?0:f>=3.6&&f<6.6?1:f>=7&&f<8.9?2:f>=9.6?3:-1;S.forEach((s,i)=>s.classList.toggle('on',i===a))}}}}
 (()=>{'use strict';

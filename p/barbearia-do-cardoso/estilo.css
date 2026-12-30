@@ -103,3 +103,7 @@ h1{font-size:clamp(7rem,min(15.6vw,32svh),21rem)}h1 small{font-size:.36em}.passo
 .mapa video{height:100%;aspect-ratio:1}.info h2{font-size:clamp(2.4rem,4.4vw,4.6rem)!important;text-wrap:balance}footer img{width:min(520px,84vw)}
 .nota b{line-height:1;margin-top:-.1em}.nota p{margin-top:0}
 @media(min-width:900px){.s-nome{font-size:clamp(3.6rem,6.3vw,8rem);white-space:nowrap}}
+.vista picture img{height:100%}
+@media(max-width:899px){.nota p{margin-top:14px}
+.vista picture img{height:auto;aspect-ratio:2/3;-webkit-mask-image:linear-gradient(#000 60%,#0000);mask-image:linear-gradient(#000 60%,#0000)}
+#dias img.dois{position:absolute;top:62px;height:72%;object-position:72% 0!important;-webkit-mask-image:linear-gradient(#000 70%,#0000);mask-image:linear-gradient(#000 70%,#0000)}}
