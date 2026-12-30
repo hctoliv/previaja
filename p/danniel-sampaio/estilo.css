@@ -108,3 +108,4 @@ h1{font-size:clamp(8rem,min(17.5vw,37svh),24rem)}.dito h2{font-size:clamp(7rem,m
 #marcar h2,.info h2{line-height:1.1}
 @media(min-width:900px){.dito h2{font-size:clamp(6rem,min(11.8vw,27svh),17rem)}#casa{height:auto}#casa img{position:static;height:auto}#casa blockquote{position:relative;inset:auto;margin:-15vw var(--m) 0}#casa blockquote p{font-size:clamp(5rem,9.4vw,13rem);white-space:nowrap}}
 @media(max-height:640px) and (max-width:899px){.dito h2{font-size:3.8rem}}
+@media(min-width:900px){#casa blockquote p{font-size:clamp(4rem,7.6vw,11rem)}#servicos .cab{margin-bottom:56px}}
