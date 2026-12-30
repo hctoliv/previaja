@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Doumams Barber 95</title>
+<meta name="description" content="Barber shop au 1 rue de Vauréal, à Cergy (95). Coupe homme 20 €, barbe 10 €, retwist locks 35 €, nattes collées 30 €. Ouvert de 10h à 21h, sauf le mardi.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fffef6">
+<meta property="og:title" content="Doumams Barber 95">
+<meta property="og:description" content="Coupes, barbe et locks au 1 rue de Vauréal, à Cergy.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hctoliv.github.io/previaja/p/doumams/">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/doumams/m/og.jpg">
+<link rel="icon" href="m/icone.png">
+<link rel="preload" href="m/titre.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Doumams Barber 95","telephone":"+33744102854","email":"doumamsbarber95@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1 rue de Vauréal","addressLocality":"Cergy","postalCode":"95000","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":49.041577,"longitude":2.0582287},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"21:00"},"sameAs":["https://www.tiktok.com/@toure.mamadou257"]}</script>
+</head>
+<body>
+<header id="haut">
+  <a class="logo" href="#accueil" aria-label="Doumams Barber 95, accueil"><img src="m/logo.webp" alt="" width="356" height="415"></a>
+  <nav aria-label="Navigation principale"><a href="#prestations">Prestations</a><a href="#galerie">Galerie</a><a href="#infos">Infos</a></nav>
+  <a class="btn" href="#reserver">Réserver</a>
+</header>
+<main>
+<section id="accueil">
+  <div class="photo"><img src="m/locks5.webp" alt="Locks torsadées et contour net, de profil" width="878" height="959" fetchpriority="high"></div>
+  <div class="mots">
+    <h1><span>Coupes,</span> <span>barbe</span> <span>et locks.</span></h1>
+    <p>Le barber shop du 1 rue de Vauréal, à Cergy.</p>
+    <div class="suite"><a class="btn grand" href="#reserver">Réserver mon créneau</a><small>10h à 21h, sauf mardi</small></div>
+  </div>
+</section>
+
+<section id="prestations">
+  <h2>Prestations</h2>
+  <div class="colonnes">
+    <a href="#reserver" data-p="Coupe homme"><img src="m/coupe1.webp" alt="Dégradé net, de profil" loading="lazy" style="object-position:42% 50%"><b>Coupe homme</b><span>20 €</span><i>Réserver</i></a>
+    <a href="#reserver" data-p="Coupe + barbe"><img src="m/coupe2.webp" alt="Cheveux bouclés, dégradé et barbe dessinée" loading="lazy" style="object-position:62% 50%"><b>Coupe et barbe</b><span>25 €</span><i>Réserver</i></a>
+    <a href="#reserver" data-p="Retwist locks"><img src="m/locks3.webp" alt="Retwist de locks avec dessin, vu de dessus" loading="lazy"><b>Retwist locks</b><span>35 €</span><i>Réserver</i></a>
+    <a href="#reserver" data-p="Nattes collées"><img src="m/natte1.webp" alt="Nattes collées régulières, vues de l’arrière" loading="lazy" style="object-position:58% 50%"><b>Nattes collées</b><span>30 €</span><i>Réserver</i></a>
+  </div>
+</section>
+
+<section id="tarifs">
+  <div class="intro"><h2>Tous les tarifs</h2><p>Les cheveux afro, crépus et frisés sont la spécialité du salon, pour les hommes, les femmes et les enfants.</p></div>
+  <div class="listes" id="listes"></div>
+</section>
+
+<section id="galerie">
+  <div class="duo">
+    <figure><button data-v="0"><img src="m/nattes2.webp" alt="Nattes collées avec dessin" loading="lazy" style="object-position:38% 50%"></button></figure>
+    <figure><button data-v="1"><img src="m/locks2.webp" alt="Locks attachées et nuque dégradée" loading="lazy"></button></figure>
+    <div><h2>Fraîchement sorti du salon</h2><p>Coupes nettes, dégradés, tresses et locks, réalisés à Cergy.</p>
+    <a class="lien" href="https://www.tiktok.com/@toure.mamadou257" target="_blank" rel="noopener">Voir les vidéos sur TikTok</a></div>
+  </div>
+  <div class="bande" id="bande" tabindex="0" role="region" aria-label="Photos des coupes"></div>
+  <div class="fleches"><button id="avant" aria-label="Photos précédentes">←</button><button id="apres" aria-label="Photos suivantes">→</button></div>
+</section>
+
+<div class="poteau" aria-hidden="true"></div>
+<section id="reserver">
+  <div class="cote"><h2>Votre créneau</h2><p>Choisissez une prestation, un jour et une heure. Le salon vous confirme le rendez-vous.</p><p>Paiement sur place. Merci d’arriver 5 minutes avant.</p></div>
+  <form id="form">
+    <label for="presta">Prestation</label>
+    <select id="presta"></select>
+    <fieldset><legend>Jour</legend><div class="choix" id="jours"></div></fieldset>
+    <fieldset><legend>Heure souhaitée</legend><div class="choix" id="heures"></div></fieldset>
+    <label for="nom">Votre nom</label>
+    <input id="nom" autocomplete="name" maxlength="60">
+    <p id="resume" aria-live="polite"></p>
+    <div class="envoi"><a class="btn grand" id="sms" href="sms:+33744102854">Demander par SMS</a><a class="btn grand clair" id="mail" href="mailto:doumamsbarber95@gmail.com">Par e-mail</a></div>
+    <p class="note" id="note">Vous préférez parler ? Appelez le <a href="tel:+33744102854">07 44 10 28 54</a>.</p>
+  </form>
+</section>
+
+<section id="infos">
+  <div class="bloc">
+    <h2>Nous trouver</h2>
+    <dl>
+      <div><dt>1 rue de Vauréal</dt><dd>95000 Cergy</dd><dd><a class="lien" href="https://maps.google.com/?q=1+rue+de+Vaur%C3%A9al+95000+Cergy" target="_blank" rel="noopener">Itinéraire</a></dd></div>
+      <div><dt>7j/7 sauf mardi</dt><dd>10h à 21h en continu</dd><dd id="etat"></dd></div>
+      <div><dt>Téléphone</dt><dd><a class="lien" href="tel:+33744102854">07 44 10 28 54</a></dd></div>
+    </dl>
+    <a class="btn grand blanc" href="#reserver">Réserver mon créneau</a>
+  </div>
+  <div class="vue"><img src="m/salon.webp" alt="Une coupe en cours au salon Doumams Barber 95" loading="lazy" width="1152" height="1600"></div>
+</section>
+
+<section id="questions">
+  <h2>Bon à savoir</h2>
+  <div>
+    <details><summary>Faut-il réserver à l’avance ?</summary><p>C’est recommandé. Le salon valide le créneau et vous confirme le rendez-vous. Vous pouvez aussi appeler.</p></details>
+    <details><summary>Le salon est-il ouvert le dimanche et le soir ?</summary><p>Oui, le samedi et le dimanche aussi, jusqu’à 21h. Le seul jour de fermeture est le mardi.</p></details>
+    <details><summary>Combien de temps faut-il pour des locks ou des nattes ?</summary><p>1h30 pour un retwist, des nattes collées ou des vanilles, 1h pour un barrel twist et 2h pour un retwist avec coupe.</p></details>
+    <details><summary>Coupez-vous les enfants ?</summary><p>Oui. La coupe enfant est à 15 € et dure environ 25 minutes.</p></details>
+    <details><summary>Comment venir ?</summary><p>Les trois gares du RER A de Cergy sont reliées au quartier par les bus STIVO. Le salon reçoit aussi les clients de Vauréal, Jouy-le-Moutier, Courdimanche, Menucourt, Neuville-sur-Oise, Osny, Éragny, Pontoise et Saint-Ouen-l’Aumône.</p></details>
+  </div>
+</section>
+</main>
+<footer>
+  <img src="m/logo.webp" alt="Logo Doumams Barber 95" width="356" height="415" loading="lazy">
+  <p><b>Doumams Barber 95</b><br>1 rue de Vauréal, 95000 Cergy<br><a href="mailto:doumamsbarber95@gmail.com">doumamsbarber95@gmail.com</a></p>
+  <p><a href="https://doumamsbarber.com/mentions-legales" target="_blank" rel="noopener">Mentions légales</a><br><a href="https://doumamsbarber.com/confidentialite" target="_blank" rel="noopener">Confidentialité</a></p>
+  <small>DOUMA’S95MJ, SAS au capital de 1 000 €, RCS Pontoise 988 243 994. Proposition de site, ce n’est pas le site officiel du salon.</small>
+</footer>
+<div id="barre"><a class="btn" href="#reserver">Réserver</a><a class="btn clair" href="tel:+33744102854">Appeler</a></div>
+<dialog id="loupe" aria-label="Photo agrandie"><img alt=""><button data-d="-1" aria-label="Photo précédente">←</button><button data-d="1" aria-label="Photo suivante">→</button><button data-d="0" aria-label="Fermer">✕</button></dialog>
+<script src="site.js?v=1"></script>
+</body>
+</html>
