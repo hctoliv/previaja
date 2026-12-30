@@ -1,0 +1,4 @@
+/* o escudo do logótipo abre-se e deixa entrar na sala */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const L=document.querySelector('#escudo'),Q=L.querySelector('.quadro'),G=L.querySelector('g'),P=L.querySelector('.porta'),B=L.querySelector('.bigode'),T=L.querySelector('.dito'),cl=v=>Math.min(1,Math.max(0,v));L.classList.add('viva');L.style.height='300vh';
+window.cenaExtra=()=>{const r=L.getBoundingClientRect(),h=innerHeight;if(r.top>h||r.bottom<0)return;const lg=innerWidth>=900;Q.style.bottom=lg?'':T.offsetHeight+88+'px';const W=Q.clientWidth,H=Q.clientHeight,t0=lg?76:64,q=cl((h*.25-r.top)/(r.height-h*.75)),a=cl((q-.14)/.2),z=cl((q-.3)/.5),s0=Math.min(W*.9/330,(H-t0-10)/345),s1=Math.max(W/190,H/170)*1.15,e=z*z*(3-2*z),s=s0*Math.pow(s1/s0,e),y=(t0+H)/2+(H/2-(t0+H)/2)*e;
+G.setAttribute('transform',`translate(${W/2} ${y}) scale(${s}) translate(-215.5 ${-(218-13*e)})`);P.style.opacity=B.style.opacity=1-a}}
