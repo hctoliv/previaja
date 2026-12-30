@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>MTH Barber | Vizela</title>
+<meta name="description" content="Corte, barba e tratamento de rosto em Vizela. Preços à vista e marcação online.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b0b0d">
+<meta property="og:title" content="MTH Barber | Vizela">
+<meta property="og:description" content="Corte, barba e tratamento de rosto em Vizela. Preços à vista e marcação online.">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/mth-barber/m/og.jpg">
+<link rel="icon" href="m/logo.svg" type="image/svg+xml">
+<link rel="preload" href="m/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Titulo;src:url(m/titulo.woff2) format("woff2");font-weight:500 800;font-display:swap}
+@font-face{font-family:Texto;src:url(m/texto.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--preto:#0b0b0d;--carvao:#17171b;--verde:#0b0b0d;--ouro:#a5a2ff;--ouro2:#c3c1ff;--creme:#f1f1f6;--cinza:#a9a9b6;--m:clamp(20px,4.5vw,72px);--ar:clamp(80px,11vw,168px);--h:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%;touch-action:pan-x pan-y;background:var(--preto)}
+body{background:var(--preto);color:var(--creme);font:400 17px/1.55 Texto,system-ui,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased;touch-action:pan-x pan-y}
+img,video{display:block;width:100%;max-width:100%;object-fit:cover}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+ul,ol{list-style:none}
+h1,h2,.nota b,#factos b,.hist li b{font-family:Titulo,Arial,sans-serif;font-weight:700;line-height:.98;letter-spacing:-.045em;text-wrap:balance}
+h2{font-size:clamp(2.7rem,6.2vw,6rem)}
+:focus-visible{outline:2px solid var(--ouro2);outline-offset:3px}
+svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;flex:none;transition:transform .25s}
+a:hover>svg{transform:translateX(4px)}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:44px;padding:0 20px;background:var(--ouro);color:#14110a;font-weight:600;border-radius:4px;transition:background .2s;white-space:nowrap}
+.botao:hover{background:var(--ouro2)}
+.grande{min-height:56px;padding:0 28px}
+.vaz{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 1px #ffffff55}
+.vaz:hover{background:#ffffff14}
+.liga{display:inline-flex;align-items:center;gap:.5em;min-height:44px;color:var(--ouro2);font-weight:500;text-decoration:underline;text-decoration-color:#e2c06a66;text-underline-offset:5px}
+.liga:hover{text-decoration-color:currentColor}
+.acoes{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:clamp(32px,5vw,64px)}
+.cab p{max-width:38ch;color:var(--cinza)}
+
+#topo{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:max(10px,env(safe-area-inset-top)) var(--m) 10px;transition:background .3s}
+#topo::before{content:"";position:absolute;inset:0 0 -40px;background:linear-gradient(#0b0b0dcc,#0b0b0d00);z-index:-1;pointer-events:none;transition:opacity .3s}
+#topo.cheio{background:var(--preto)}#topo.cheio::before{opacity:0}
+#topo nav{display:none;gap:34px;font-weight:500}
+#topo nav a{padding:10px 0}#topo nav a:hover{color:var(--ouro2)}
+.marca img{width:auto;height:54px;margin:0;object-fit:contain;opacity:0;transition:opacity .3s}#topo.cheio .marca img{opacity:1}
+
+
+
+.marca img{height:auto!important;width:50px!important;opacity:1!important}
+@keyframes sobe{from{transform:translateY(36px);opacity:0}}
+
+
+/* linha de luz: a mesma linha LED do teto passa pelo ecrã e deixa a cena seguinte */
+.linha{position:relative}.tela{position:relative;background:var(--preto)}
+.linha article{position:relative;height:100vh;height:100svh;min-height:540px;overflow:hidden;background:var(--preto)}
+.linha article{isolation:isolate}
+.foto{position:absolute;inset:0}.foto img,.foto video{height:100%}
+.foto::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0b0d99,#0b0b0d00 22% 46%,#0b0b0dd9 74%,#0b0b0d)}
+.dito{position:absolute;z-index:3;inset:auto var(--m) calc(108px + env(safe-area-inset-bottom))}#linha article:first-child .dito{bottom:calc(30px + env(safe-area-inset-bottom))}
+h1{font-size:clamp(4rem,20.5vw,9rem)}.dito h2{font-size:clamp(3rem,14.6vw,7rem)}
+.dito p{margin-top:16px;font-size:1.2rem;max-width:28ch}.dito p b{font-weight:600;color:var(--ouro)}.dito .acoes{margin-top:20px}
+.led,.zero{display:none}
+.viva .tela{position:sticky;top:0;height:100vh;height:100svh;min-height:540px;overflow:hidden}.viva article{position:absolute!important;inset:0;height:auto!important}
+.viva .led{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:9;fill:none;stroke:#fff;stroke-linejoin:round;pointer-events:none}
+.led path:nth-child(1){stroke:#8f8cf5;stroke-width:64;opacity:.14}.led path:nth-child(2){stroke:#b9b7ff;stroke-width:22;opacity:.32}.led path:nth-child(3){stroke-width:6}
+.viva .zero{display:block;position:absolute;z-index:8;left:var(--m);top:84px;font-weight:600;color:var(--creme);text-shadow:0 1px 10px #000}
+#obra .dito h2{text-shadow:0 2px 24px #0b0b0d80}
+
+#servicos{padding:var(--ar) var(--m)}#servicos h2,#cortes h2{font-size:clamp(3rem,14vw,9rem);margin-bottom:36px}
+table{width:100%;border-collapse:collapse;margin-bottom:34px}thead th{font-weight:500;font-size:.95rem;color:var(--cinza);text-align:right;padding:0 0 12px 14px;vertical-align:bottom;line-height:1.25}.so{position:absolute;clip-path:inset(50%)}
+tbody th{font:600 clamp(1.05rem,2vw,1.7rem)/1.25 Titulo,sans-serif;text-align:left;padding:18px 0}tbody th small{display:block;font:400 .92rem/1.4 Texto,sans-serif;color:var(--cinza);margin-top:4px}tbody tr{border-top:1px solid #ffffff2e}
+td{text-align:right;white-space:nowrap;padding:18px 0 18px 14px;font:600 clamp(1.1rem,2vw,1.7rem)/1.25 Titulo,sans-serif;vertical-align:top}td:nth-child(2){color:var(--ouro)}td:last-child{color:var(--cinza)}
+
+#cortes{padding:var(--ar) 0;overflow:hidden}#cortes h2{padding:0 var(--m)}#cortes ul{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:var(--m);padding:0 var(--m);scrollbar-width:none}#cortes ul::-webkit-scrollbar{display:none}
+#cortes li{flex:0 0 78vw;scroll-snap-align:start}#cortes img{aspect-ratio:3/4;height:auto}
+
+#opinioes{padding:0 var(--m) var(--ar);display:grid;gap:44px}.nota b{display:block;font:700 clamp(8rem,42vw,24rem)/1 Titulo,sans-serif;letter-spacing:-.06em;margin-left:-.05em}.nota p{color:var(--cinza)}
+blockquote{margin-bottom:30px}.vozes p{font-size:clamp(1.4rem,2.4vw,2.2rem);line-height:1.35;font-weight:500;text-wrap:pretty}cite{font-style:normal;color:var(--cinza)}
+
+#marcar{position:relative;padding:calc(var(--ar)*1.15) var(--m);background:var(--ouro);color:#0b0b0d}#marcar h2{font-size:clamp(2.6rem,12.4vw,10rem)}#marcar p{margin:20px 0 26px;font-size:1.2rem;max-width:34ch}
+#marcar .botao{background:#0b0b0d;color:#fff}#marcar .botao:hover{background:#26263a}#marcar .liga{color:#0b0b0d;text-decoration-color:currentColor}
+
+#visita{display:grid}
+.info{padding:var(--ar) var(--m)}.info h2{font-size:clamp(3rem,5.6vw,5.4rem)}.local{margin:16px 0 26px;font-size:1.15rem;color:var(--cinza)}
+dl{margin-top:36px;max-width:460px}dl div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #ffffff1f;color:var(--cinza)}
+dl .hoje{color:var(--ouro2);font-weight:600}
+.mapa{overflow:hidden}.mapa img{height:100%;aspect-ratio:1;object-position:50% 45%}dd{white-space:nowrap;text-align:right}
+
+footer{padding:clamp(60px,8vw,110px) var(--m) 130px;text-align:center;border-top:1px solid #ffffff1c}
+footer img{width:min(300px,64vw);height:auto;margin:0 auto 34px}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 30px}footer nav a{padding:10px 0}footer nav a:hover{color:var(--ouro2)}
+footer small{display:block;max-width:60ch;margin:26px auto 0;font-size:.85rem;color:#969d97}
+#barra{position:fixed;z-index:19;inset:auto 0 0;display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--preto);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility 0s .3s}
+#barra.on{transform:none;visibility:visible;transition:transform .3s}
+
+
+
+.nota-h{margin-top:18px;color:var(--cinza)}
+
+.nota-h{margin-top:18px;color:var(--cinza)}
+@media(max-width:899px){#topo .botao{transition:opacity .25s,visibility .25s}#topo.cheio:has(~#barra.on) .botao{opacity:0;visibility:hidden}}
+@media(min-width:900px){
+body{font-size:18px}#topo nav{display:flex}#barra{display:none}footer{padding-bottom:70px}
+.foto{left:42%}article:nth-child(even) .foto{left:0;right:42%;width:58%}.foto img,.foto video{object-position:50% 38%}
+.foto::after{background:linear-gradient(90deg,#0b0b0d,#0b0b0d00 34%),linear-gradient(#0b0b0d80,#0b0b0d00 18% 88%,#0b0b0d80)}article:nth-child(even) .foto::after{background:linear-gradient(270deg,#0b0b0d,#0b0b0d00 34%),linear-gradient(#0b0b0d80,#0b0b0d00 18% 88%,#0b0b0d80)}
+.dito,#linha article:first-child .dito{inset:auto auto auto var(--m);top:50%;translate:0 -46%;bottom:auto;width:50vw}article:nth-child(even) .dito{left:52%;width:auto;right:var(--m)}
+h1{font-size:clamp(6rem,min(12.2vw,27svh),17rem)}.dito h2{font-size:clamp(4rem,min(7.4vw,19svh),11rem)}.dito p{font-size:1.4rem;margin-top:26px}.dito .acoes{margin-top:30px}
+.viva .zero{top:112px;font-size:1.3rem}
+#servicos{display:grid;grid-template-columns:.8fr 1.2fr;gap:0 clamp(40px,6vw,110px)}#servicos h2{font-size:clamp(4rem,6.6vw,9rem);position:sticky;top:120px;align-self:start}#servicos table{grid-column:2}#servicos>.botao{grid-column:2;justify-self:start}td,thead th{padding-left:44px}
+#cortes h2{font-size:clamp(5rem,8.6vw,12rem)}#cortes ul{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}#cortes li:nth-child(2){margin-top:90px}
+#opinioes{grid-template-columns:1.1fr 1fr;gap:clamp(50px,7vw,120px);align-items:center;padding-top:40px}.nota b{font-size:clamp(14rem,25vw,30rem)}
+#marcar p{font-size:1.4rem}
+#visita{grid-template-columns:1fr 1fr}.mapa{position:relative;min-height:760px}.mapa img{position:absolute;inset:0;height:100%}
+}
+@media(max-width:379px){dl{font-size:.88rem}thead th,td{padding-left:8px}}
+@media(max-height:640px) and (max-width:899px){h1{font-size:4rem}.dito h2{font-size:2.8rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+#topo::before{display:none}
+.mapa img{object-position:50% 40%}.info h2{font-size:clamp(2.1rem,3.7vw,4.2rem)!important;line-height:1.08}.agora{margin-bottom:14px}footer img{width:min(190px,48vw)}
+/* legibilidade: texto maior, mais cheio e sempre sobre fundo escuro liso */
+:root{--cinza:#d2d2dc;--ouro:#b3b0ff;--ouro2:#cbc9ff}
+body{font-size:18px}.botao,.liga{font-size:1.06rem}.dito p{color:#fff;font-weight:500;font-size:1.25rem}.dito p b{display:block;font:700 2rem/1.25 Titulo,sans-serif;letter-spacing:-.02em}
+thead th{font-size:1rem;color:var(--creme)}tbody th small{font-size:1rem}td:last-child{color:var(--creme)}.nota p,cite,.nota-h,.local{font-size:1.1rem}dl div{color:var(--creme);font-size:1.04rem}footer small{font-size:.95rem;color:#b9b9c4}.viva .zero{font-size:1.15rem;font-weight:700}
+@media(max-width:899px){.foto{bottom:30%}.foto::after{background:linear-gradient(#0b0b0db3,#0b0b0d00 24% 42%,#0b0b0db8 74%,#0b0b0d 97%)}#marcar p{font-weight:500}}
+@media(max-width:379px){dl div{font-size:.92rem}}
+@media(min-width:900px){body{font-size:19px}#topo nav{font-size:1.05rem;font-weight:600}
+.foto{left:50%}article:nth-child(even) .foto{right:50%;width:50%}.dito,#linha article:first-child .dito{width:46vw}article:nth-child(even) .dito{left:54%}
+h1{font-size:clamp(5.4rem,min(10.9vw,27svh),16rem)}.dito h2{font-size:clamp(3.8rem,min(6.6vw,19svh),10rem)}.dito p{font-size:1.5rem}.dito p b{font-size:2.8rem}
+.foto::after{background:linear-gradient(90deg,#0b0b0d,#0b0b0d00 22%),linear-gradient(#0b0b0d80,#0b0b0d00 18% 88%,#0b0b0d80)}article:nth-child(even) .foto::after{background:linear-gradient(270deg,#0b0b0d,#0b0b0d00 22%),linear-gradient(#0b0b0d80,#0b0b0d00 18% 88%,#0b0b0d80)}}
+@media(max-width:899px) and (max-height:700px){#linha article:not(:first-child) .foto{top:66px}}
+</style>
+</head>
+<body>
+<header id="topo">
+  <a href="#inicio" class="marca" aria-label="MTH Barber, início"><img src="m/logo.svg" alt="" width="50" height="56"></a>
+  <nav aria-label="Principal"><a href="#servicos">Preços</a><a href="#obra">A casa</a><a href="#opinioes">Opiniões</a><a href="#visita">Visita</a></nav>
+  <a class="botao" href="https://buk.pt/mth-barber" target="_blank" rel="noopener">Marcar</a>
+</header>
+<main>
+<section id="linha" class="linha" aria-label="Na cadeira"><div class="tela">
+<article><div class="foto"><video muted loop playsinline autoplay preload=auto src="m/sala.mp4" poster="m/sala.webp" aria-label="A sala da MTH Barber, com linhas de luz no teto e à volta dos espelhos"></video></div><div class="dito"><h1>MTH<br>Barber</h1><p>Em Vizela.</p><div class="acoes"><a class="botao grande" href="https://buk.pt/mth-barber" target="_blank" rel="noopener">Marcar hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="#servicos">Ver preços</a></div></div></article>
+<article><div class="foto"><video muted loop playsinline preload=none data-src="m/corte.mp4" poster="m/corte.webp" aria-label="Corte à tesoura na cadeira"></video></div><div class="dito"><h2>Corte</h2><p><b>14 a 17 €</b> conforme o barbeiro.</p></div></article>
+<article><div class="foto"><video muted loop playsinline preload=none data-src="m/barba.mp4" poster="m/barba.webp" aria-label="Degradê e barba acabados, de perfil"></video></div><div class="dito"><h2>Corte<br>e barba</h2><p><b>16 a 20 €</b> conforme o barbeiro.</p></div></article>
+<article><div class="foto"><img src="m/degrade.webp" alt="Degradê de perfil, com os anéis de luz da sala ao fundo"></div><div class="dito"><h2>Detalhe<br>à luz</h2><p>Anéis de luz por cima da cadeira, para ver cada linha.</p></div></article>
+<svg class="led" aria-hidden="true"><path/><path/><path/></svg></div></section>
+<section id="servicos">
+  <h2>Preços</h2>
+  <table><thead><tr><th scope="col"><span class="so">Serviço</span></th><th scope="col">MTH Barber</th><th scope="col">Outros barbeiros</th></tr></thead><tbody><tr><th scope="row">Corte de cabelo</th><td>17 €</td><td>14 €</td></tr><tr><th scope="row">Corte e barba<small>Com outros barbeiros, barba à máquina</small></th><td>20 €</td><td>16 €</td></tr><tr><th scope="row">Corte, pera e bigode à máquina</th><td>18 €</td><td>15 €</td></tr><tr><th scope="row">Barba<small>Com outros barbeiros, à máquina</small></th><td>9 €</td><td>7 €</td></tr><tr><th scope="row">Corte até 10 anos</th><td>15 €</td><td><span aria-label="não indicado">—</span></td></tr><tr><th scope="row">Corte e tratamento de rosto</th><td>22 €</td><td>19 €</td></tr><tr><th scope="row">Barba e tratamento de rosto</th><td>15 €</td><td><span aria-label="não indicado">—</span></td></tr><tr><th scope="row">Tratamento de rosto</th><td>7,50 €</td><td><span aria-label="não indicado">—</span></td></tr></tbody></table>
+  <a class="botao grande" href="https://buk.pt/mth-barber" target="_blank" rel="noopener">Escolher hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</section>
+<section id="obra" class="linha" aria-label="Da obra à sala"><div class="tela">
+<article><div class="foto"><img src="m/obra-1.webp" alt="Sala vazia antes da obra" loading="lazy"></div><div class="dito"><h2>A sala vazia</h2></div></article><article><div class="foto"><img src="m/obra-2.webp" alt="Paredes abertas para a instalação" loading="lazy"></div><div class="dito"><h2>Paredes abertas</h2></div></article><article><div class="foto"><img src="m/obra-3.webp" alt="Chão de pedra preta a ser nivelado" loading="lazy"></div><div class="dito"><h2>Chão novo</h2></div></article><article><div class="foto"><img src="m/obra-4.webp" alt="Parede a ser pintada de preto" loading="lazy"></div><div class="dito"><h2>Tudo a preto</h2></div></article><article><div class="foto"><img src="m/obra-5.webp" alt="Ripado a ser montado na parede" loading="lazy"></div><div class="dito"><h2>O ripado</h2></div></article><article><div class="foto"><img src="m/pronta.webp" alt="A sala pronta, com as linhas de luz acesas" loading="lazy"></div><div class="dito"><h2>A casa pronta</h2></div></article>
+<svg class="led" aria-hidden="true"><path/><path/><path/></svg><p class="zero">Feita do zero</p></div></section>
+<section id="cortes"><h2>Saíram daqui</h2><ul>
+<li><img src="m/corte-1.webp" alt="Cabelo platinado com degradê baixo" loading="lazy" width="720" height="960"></li><li><img src="m/corte-2.webp" alt="Cabelo encaracolado curto com degradê" loading="lazy" width="720" height="960"></li><li><img src="m/corte-3.webp" alt="Cabelo liso texturizado com degradê na nuca" loading="lazy" width="720" height="900"></li></ul></section>
+<section id="opinioes">
+  <div class="nota"><b>5,0</b><p>188 avaliações no Google</p></div>
+  <div class="vozes"><blockquote><p>Já venho cá há algum tempo e gosto sempre do resultado. São todos muito profissionais e o ambiente é 5 estrelas.</p></blockquote><blockquote><p>Um dos melhores no Norte de Portugal!</p></blockquote><cite>Avaliações no Google</cite></div>
+</section>
+<section id="marcar"><h2>A tua hora<br>em Vizela</h2><p>Escolhe o serviço, o barbeiro e a hora na agenda online.</p><div class="acoes"><a class="botao grande" href="https://buk.pt/mth-barber" target="_blank" rel="noopener">Marcar no buk.pt <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="tel:+351926459374">+351 926 459 374</a></div></section>
+<section id="visita">
+  <div class="mapa"><img src="m/pronta.webp" alt="A sala da MTH Barber" loading="lazy" width="720" height="1280"></div>
+  <div class="info"><p class="agora"><b id="estado">De terça a sábado</b> <span id="estado-txt"></span></p><h2>Av. Abade de Tagilde, 278</h2><p class="local">4815-471 Vizela</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=MTH+Barber,+Av.+Abade+de+Tagilde+278,+4815-471+Vizela" target="_blank" rel="noopener">Como chegar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="tel:+351926459374">+351 926 459 374</a></div>
+  <dl><div data-dia="1"><dt>Segunda</dt><dd>Fechado</dd></div><div data-dia="2"><dt>Terça</dt><dd>9:30 às 12:00 e 14:00 às 19:30</dd></div><div data-dia="3"><dt>Quarta</dt><dd>9:30 às 12:00 e 14:00 às 19:30</dd></div><div data-dia="4"><dt>Quinta</dt><dd>9:30 às 12:00 e 14:00 às 19:30</dd></div><div data-dia="6"><dt>Sábado</dt><dd>9:30 às 19:00</dd></div><div data-dia="0"><dt>Domingo</dt><dd>Fechado</dd></div></dl><p class="nota-h">À sexta, confirma o horário por telefone.</p></div>
+</section>
+</main>
+<footer>
+  <img src="m/logo.svg" alt="MTH Barber" width="428" height="480" loading="lazy">
+  <nav aria-label="Contactos"><a href="https://www.instagram.com/mth.barber/" target="_blank" rel="noopener">Instagram</a><a href="tel:+351926459374">Telefone</a></nav>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da MTH Barber.</small>
+</footer>
+<div id="barra"><a class="botao grande" href="https://buk.pt/mth-barber" target="_blank" rel="noopener">Marcar no buk.pt</a><a class="botao grande vaz" href="tel:+351926459374">Ligar</a></div>
+<script>window.D={"horario": {"1": null, "2": [9.5, 12, 14, 19.5], "3": [9.5, 12, 14, 19.5], "4": [9.5, 12, 14, 19.5], "6": [9.5, 19], "0": null}, "nome": "MTH Barber"};
+/* linha de luz: uma linha dobrada, como a do teto da casa, atravessa o ecrã e destapa a cena seguinte */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const S=[...document.querySelectorAll('.linha')].map(L=>{const A=[...L.querySelectorAll('article')],o=L.id==='obra';L.classList.add('viva');L.style.height=100+(A.length-1)*(o?78:115)+'vh';return{L,A,P:L.querySelectorAll('.led path'),T:L.querySelector('.tela'),o}}),ease=t=>t*t*(3-2*t);
+window.cenaExtra=()=>{const h=innerHeight;S.forEach(({L,A,P,T,o})=>{const r=L.getBoundingClientRect();if(r.top>h*1.2||r.bottom<-h*.2)return;const w=T.clientWidth,H=T.clientHeight,n=A.length,q=Math.min(1,Math.max(0,-r.top/(r.height-h)))*(n-1+(o?.25:.3));let d='';
+A.forEach((a,i)=>{if(!i)return;const t=Math.min(1,Math.max(0,(q-i+(o?.75:.62))/(o?.75:.62)));if(t<=0){a.style.clipPath='polygon(0 0,0 0,0 0)';return}if(t>=1){a.style.clipPath='none';return}
+const k=Math.min(w*.55,H*.42),x=w+40-ease(t)*(w+k*1.5+80),m=i%2===0,X=v=>m?w-v:v,p=[[x+k*1.15,-40],[x,H*.34],[x+k*1.5,H+40]].map(([u,v])=>[X(u).toFixed(1),v.toFixed(1)]),f=X(w*2+k*2+80);
+a.style.clipPath=`polygon(${p.map(([u,v])=>u+'px '+v+'px').join(',')},${f}px ${H+40}px,${f}px -40px)`;d='M'+p.map(u=>u.join(' ')).join('L')});
+P.forEach(p=>p.setAttribute('d',d))})}}
+(()=>{'use strict';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,largo=matchMedia('(min-width:900px)');
+/* sem zoom no telemóvel, sem prejudicar o scroll */
+['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
+/* vídeos: só carregam perto do ecrã e só tocam à vista */
+const tocar=v=>{if(calmo)return;if(!v.src&&v.dataset.src)v.src=v.dataset.src;const p=v.play();p&&p.catch(()=>{})};
+if(calmo)$$('video[autoplay]').forEach(v=>v.pause());
+const vis=new Set(),io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:i})=>{if(i&&!(v.dataset.so&&(v.dataset.so==='largo')!==largo.matches)){vis.add(v);tocar(v)}else{vis.delete(v);v.pause()}}),{rootMargin:'15% 0px'});
+$$('video:not([data-cena])').forEach(v=>{v.muted=true;io.observe(v)});
+/* poupança de energia no iPhone recusa o autoplay: tenta ao primeiro toque */
+addEventListener('touchend',()=>vis.forEach(v=>v.paused&&tocar(v)),{once:true,passive:true});
+/* scroll */
+const topo=$('#topo'),barra=$('#barra'),rit=$('#ritual'),cena=$('.cena'),ps=$$('.passo'),lados=$$('.lado'),mar=$('#marcar');let at=0,pede=0;
+const quadro=()=>{pede=0;const y=scrollY,h=innerHeight;topo.classList.toggle('cheio',y>h*.8);
+ const m=mar.getBoundingClientRect();barra.classList.toggle('on',y>h*.8&&(m.top>h*.7||m.bottom<h*.2));
+ if(largo.matches&&!calmo&&y<h*1.1)lados.forEach(l=>l.firstElementChild.style.transform=`translateY(${y*l.dataset.ritmo}px)`);
+ window.cenaExtra&&cenaExtra(calmo);if(!rit)return;const r=rit.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-h)));cena.style.setProperty('--p',p.toFixed(3));
+ const i=Math.min(ps.length-1,Math.floor(p*ps.length));if(i!==at){ps[at].classList.remove('on');ps[i].classList.add('on');at=i}};
+const mov=()=>{if(!pede)pede=requestAnimationFrame(quadro)};addEventListener('scroll',mov,{passive:true});addEventListener('resize',mov);quadro();
+/* aberto agora, na hora de Lisboa (dia sem informação: undefined; fechado: null) */
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const agora=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Lisbon'})),H=D.horario,pares=h=>h?h.reduce((r,v,i)=>i%2?r:[...r,[v,h[i+1]]],[]):[],hm=v=>`${Math.floor(v)}:${v%1?'30':'00'}`;
+{const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
+ const P=pares(h),ab=P.find(x=>t>=x[0]&&t<x[1]),px=P.find(x=>t<x[0]);
+ if(ab){a='Aberto agora';b=`até às ${hm(ab[1])}`}
+ else if(px){a=px===P[0]?'Abre hoje':'Reabre hoje';b=`às ${hm(px[0])}`}
+ else if(h===undefined){a=cap(nm[d]);b='confirma o horário por telefone'}
+ else{let k=1;while(!H[(d+k)%7])k++;const x=(d+k)%7;a='Fechado agora';b=`abre ${k===1?'amanhã':nm[x]} às ${hm(H[x][0])}`}
+ $('#estado').textContent=a;$('#estado-txt').textContent=b;const l=$(`dl [data-dia="${d}"]`);l&&l.classList.add('hoje')}
+/* marcação (casas sem WhatsApp não têm formulário) */
+if(!$('#q-servico'))return;
+const S=$('#q-servico'),B=$('#q-barbeiro'),qd=$('#q-dia'),qh=$('#q-hora'),R=$('#resumo'),E=$('#enviar'),prem=new Set((D.premium||[]).map(p=>p[0]));let dia=null,hora=null;
+const n0=agora(),dias=[];for(let k=0;dias.length<10;k++){const x=new Date(n0);x.setDate(x.getDate()+k);dias.push(x)}
+const sem=x=>x.toLocaleDateString('pt-PT',{weekday:'short'}).replace('.',''),dm=x=>x.toLocaleDateString('pt-PT',{day:'numeric',month:'long'});
+const horas=x=>{const h=H[x.getDay()];if(!h)return[];const r=[],hj=x.toDateString()===n0.toDateString(),t=n0.getHours()+n0.getMinutes()/60;for(const[i,f]of pares(h))for(let q=i;q<f;q+=.5)if(!hj||q>t+.5)r.push(hm(q));return r};
+const botoes=(el,l,sel,f)=>{el.replaceChildren(...l.map(([v,html,off])=>{const b=document.createElement('button');b.type='button';b.innerHTML=html;b.disabled=!!off;b.setAttribute('aria-pressed',v===sel);b.onclick=()=>{$$('button',el).forEach(o=>o.setAttribute('aria-pressed',o===b));f(v)};return b}))};
+const verHoras=()=>{const l=horas(dia);if(!l.includes(hora))hora=null;botoes(qh,l.map(h=>[h,h]),hora,h=>{hora=h;resumo()})};
+const resumo=()=>{const s=S.value,b=B?B.value:'',q=dia&&hora?`${cap(sem(dia))}, ${dm(dia)}, às ${hora}`:null;
+ R.textContent=q?`${s}${b?' com '+b:''}. ${q}.`.replace(/com o Alejandro com .*?\./,'com o Alejandro.'):`${s}. Falta escolher a hora.`;
+ const sv=prem.has(s)||!b?s:`${s} com ${b}`;
+ E.href='https://wa.me/'+D.whatsapp+'?text='+encodeURIComponent(q?`Olá! Queria marcar: ${sv}. ${q}. Têm vaga?`:`Olá! Queria marcar: ${sv}. Que horas têm livres?`)};
+const serv=()=>{const p=prem.has(S.value);if(B){if(p)B.value=B.options[1].value;B.disabled=p}resumo()};
+S.onchange=serv;if(B)B.onchange=resumo;
+dia=dias.find(x=>horas(x).length);
+botoes(qd,dias.map(x=>[x,`${cap(sem(x))}<small>${x.getDate()}/${x.getMonth()+1}${H[x.getDay()]===null?' fechado':''}</small>`,!horas(x).length]),dia,x=>{dia=x;verHoras();resumo()});verHoras();
+$$('[data-servico]').forEach(a=>a.addEventListener('click',()=>{S.value=a.dataset.servico;serv()}));serv();
+})();
+</script>
+</body>
+</html>
