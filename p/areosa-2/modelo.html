@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>{{TITULO}}</title>
+<meta name="description" content="{{DESCRICAO}}">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b0b0b">
+<meta property="og:title" content="{{TITULO}}">
+<meta property="og:description" content="{{DESCRICAO}}">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/areosa-2/m/og.jpg">
+<link rel="icon" href="m/logo.svg" type="image/svg+xml">
+<link rel="preload" href="m/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header id="topo">
+  <a href="#inicio" class="marca" aria-label="{{NOME}}, início"><img src="m/nome.svg" alt="" width="144" height="20"></a>
+  <nav aria-label="Principal"><a href="#servicos">Preços</a><a href="#casa">A casa</a><a href="#opinioes">Opiniões</a><a href="#visita">Visita</a></nav>
+  <a class="botao" href="#marcar">Marcar</a>
+</header>
+<main>
+<section id="inicio"><div class="tela">
+  <div class="capa"><div class="sinal"><img src="m/palco.webp" alt="Logótipo da Barbearia Areosa sobre uma parede de ripas de pinho" fetchpriority="high"></div>
+    <div class="fala"><h1><span>Corte certo.</span> <span>Barba certa.</span></h1><p>Barbearia em Pedrouços, junto ao Porto, desde 2018.</p><div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="botao grande vaz" href="#servicos">Ver preços</a></div></div></div>
+    <article class="passo"><img src="m/degrade.webp" alt="Degradê a ser acertado à máquina, com pente" loading="lazy" data-foco="0.5,0.3" style="object-position:50% 30%"><div><h2>Cabelo</h2><p><b class="valor">15&nbsp;€</b> <span>À tesoura ou à máquina.</span> <a class="liga" href="#marcar" data-servico="Cabelo">Marcar {{SETA}}</a></p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/barba.webp" data-src="m/barba.mp4" aria-label="Barba a ser aparada à máquina" data-foco="0.5,0.5" style="object-position:50% 50%"></video><div><h2>Barba</h2><p><b class="valor">12,50&nbsp;€</b> <span>Aparada e desenhada ao rosto.</span> <a class="liga" href="#marcar" data-servico="Barba">Marcar {{SETA}}</a></p></div></article>
+    <article class="passo"><img src="m/tesoura.webp" alt="Barbeiro a cortar à tesoura, com pente azul" loading="lazy" data-foco="0.55,0.4" style="object-position:55% 40%"><div><h2>Cabelo e barba</h2><p><b class="valor">22&nbsp;€</b> <span>Os dois na mesma visita.</span> <a class="liga" href="#marcar" data-servico="Cabelo e barba">Marcar {{SETA}}</a></p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/pele.webp" data-src="m/pele.mp4" aria-label="Barbeiro a tratar da pele de um cliente recostado" data-foco="0.5,0.5" style="object-position:50% 50%"></video><div><h2>Cabelo, barba e pele</h2><p><b class="valor">40&nbsp;€</b> <span>O serviço completo, com tratamento de pele.</span> <a class="liga" href="#marcar" data-servico="Cabelo, barba e pele">Marcar {{SETA}}</a></p></div></article>
+  <canvas aria-hidden="true"></canvas><div class="fio" aria-hidden="true"><i></i></div>
+</div></section>
+
+<section id="servicos">
+  <div class="oficio"><h2>Preços</h2><ul class="lista">{{GRUPOS}}</ul><p class="nota-p">Em vigor desde 1 de dezembro de 2026.</p></div>
+  <figure><img src="m/franja.webp" alt="Franja a ser cortada à tesoura" loading="lazy" width="1080" height="1440"></figure>
+</section>
+<section id="casa">
+  <h2>Ripas de madeira, luz a direito e um avião</h2>
+  <div class="tira">
+    <figure><video muted loop playsinline preload="none" poster="m/camisola.webp" data-src="m/camisola.mp4" aria-label="Camisola preta da equipa, com o nome Barbearia Areosa nas costas"></video></figure>
+    <figure><img src="m/aviao.webp" alt="Avião de coleção em miniatura na parede" loading="lazy"></figure>
+    <figure><video muted loop playsinline preload="none" poster="m/sala.webp" data-src="m/sala.mp4" aria-label="A sala da barbearia, com luzes lineares no teto"></video></figure>
+    <figure><img src="m/perfil.webp" alt="Cliente de perfil com o corte acabado, em frente às ripas de madeira" loading="lazy"></figure>
+  </div>
+</section>
+<section id="opinioes">
+  <div class="nota"><b>5,0</b><p>898 avaliações no Google</p><a class="liga" href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+Areosa+Pedrou%C3%A7os" target="_blank" rel="noopener">Ler no Google {{SETA}}</a></div>
+  <div>
+    <blockquote><p>Há dúvidas que há melhor barbearia? Óbvio que não.</p><cite>Filipe Sousa</cite></blockquote>
+    <blockquote><p>Excelente espaço, bom ambiente e com bons profissionais</p><cite>Pedro Silva</cite></blockquote>
+    <blockquote><p>5 estrelas! Serviço de qualidade! Adorei! Recomendo!</p><cite>Mariana Namorado</cite></blockquote>
+  </div>
+</section>
+<section id="marcar">
+  <div class="cartao">
+  <h2>Marca a tua hora</h2><p class="sub">Escolhe aqui e envia o pedido por WhatsApp. A hora fica marcada quando a barbearia responder.</p>
+  <form id="pedido">
+    <label>Serviço<select id="q-servico">{{OPCOES}}</select></label>
+    <fieldset><legend>Dia</legend><div class="fila" id="q-dia"></div></fieldset>
+    <fieldset><legend>Hora preferida</legend><div class="fila" id="q-hora"></div></fieldset>
+    <div class="fecho"><p id="resumo" aria-live="polite">Diz-nos o serviço, o dia e a hora que preferes.</p>
+    <a class="botao grande" id="enviar" href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">Enviar por WhatsApp {{SETA}}</a><a class="liga" href="{{AGENDA}}" target="_blank" rel="noopener">Ou marcar na agenda online</a></div>
+  </form></div>
+</section>
+<section id="visita">
+  <div class="mapa"><img src="m/fachada.webp" alt="Fachada preta da Barbearia Areosa" loading="lazy"></div>
+  <div class="info"><p class="agora"><b id="estado">De terça a sábado</b> <span id="estado-txt"></span></p>
+    <h2>{{MORADA}}</h2><p class="local">{{LOCAL}}</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=Barbearia+Areosa,+Rua+Dom+Afonso+Henriques+372,+4435-006+Pedrouços" target="_blank" rel="noopener">Como chegar {{SETA}}</a><a class="liga" href="tel:{{TEL}}">{{TELEFONE}}</a></div>
+  <dl>{{HORARIO}}</dl></div>
+</section>
+</main>
+<footer>
+  <img src="m/logo.svg" alt="Barbearia Areosa" width="900" height="410" loading="lazy">
+  <nav aria-label="Contactos"><a href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">WhatsApp</a><a href="tel:{{TEL}}">Telefone</a></nav>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da Barbearia Areosa.</small>
+</footer>
+<div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:{{TEL}}">Ligar</a></div>
+<script>window.D={{DADOS}};
+{{JS}}</script>
+</body>
+</html>

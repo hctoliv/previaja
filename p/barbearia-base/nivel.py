@@ -10,6 +10,8 @@ def monta(velho, novo, h1, p, passos, sinal_alt, fim, css='', js='', troca=(), b
     v, n = P/velho, P/novo; (n/'m').mkdir(parents=True, exist_ok=True)
     for f in (v/'m').iterdir():
         if f.is_file() and not (n/'m'/f.name).exists(): shutil.copy(f, n/'m'/f.name)
+    for x in passos:
+        if '/' in x[2]: (n/'m'/x[2]).parent.mkdir(exist_ok=True); shutil.copy(v/'m'/x[2], n/'m'/x[2])
     shutil.copy(v/'dados.json', n/'dados.json')
     h = (v/'modelo.html').read_text().replace(f'/p/{velho}/m/og', f'/p/{novo}/m/og')
     a = h.index('<section id="inicio"'); b = h.index(fim)
@@ -24,6 +26,7 @@ def monta(velho, novo, h1, p, passos, sinal_alt, fim, css='', js='', troca=(), b
 ''' + h[b:]
     for x, y in troca:
         assert x in h, x[:80]; h = h.replace(x, y)
+    import re; ids=set(re.findall(r'id="([^"]+)"',h)); h=re.sub(r'href="#([a-z]+)"',lambda m:m[0] if m[1] in ids else 'href="#inicio"',h)
     (n/'modelo.html').write_text(h)
     (n/'estilo.css').write_text((v/'estilo.css').read_text() + (B/'palco.css').read_text() + css)
     (n/'cena.js').write_text(js + (B/'realce.js').read_text() + (B/'palco.js').read_text())
