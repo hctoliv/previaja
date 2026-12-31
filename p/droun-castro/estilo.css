@@ -195,3 +195,8 @@ h1{font-size:clamp(2.7rem,14.6vw,8rem)}h2{font-size:clamp(3.1rem,7vw,7rem)}.pass
 .hist li{grid-template-columns:140px 1fr}.hist li b{font-size:2.1rem}#marcar p{font-size:1.4rem}.mapa img{min-height:640px}.hist{align-self:center}}
 @media(max-height:640px) and (max-width:899px){h1{font-size:3rem}.passo h2,#navalha h2{font-size:3rem}}
 .junto{white-space:nowrap}@media(max-width:340px){h1{font-size:2.75rem}}
+/* abertura com três vídeos: lado a lado no computador, um a seguir ao outro no telemóvel */
+.lado video{will-change:auto}
+@media(max-width:899px){.lado{display:block}.lado:first-child::after{display:none}.palco .painel{opacity:0;transition:opacity .7s}.palco .painel.on{opacity:1}.painel video{position:static;height:80%;width:100%;object-position:50% 20%}}
+@media(min-width:900px){.meio video{object-position:50% 0!important}.lado:first-child video{object-position:60% 50%}.lado:last-child video{object-position:62% 50%}}
+@media(max-width:899px) and (max-height:640px){.painel video{height:62%}#inicio::after{background:linear-gradient(#0d0d0f00 24%,#0d0d0fd9 46%,#0d0d0f 60%)}}

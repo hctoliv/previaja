@@ -1,3 +1,9 @@
+/* abertura: três vídeos ao mesmo tempo no ecrã largo; no telemóvel passam um de cada vez */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const S=document.querySelector('#inicio'),P=[...S.querySelectorAll('.painel')],O=[P[1],P[0],P[2]],lg=matchMedia('(min-width:900px)'),vd=p=>p.firstElementChild,pega=p=>{const v=vd(p);v.muted=true;if(!v.src)v.src=v.dataset.src;return v},toca=p=>{const v=pega(p);v.preload='auto';const r=v.play();r&&r.catch(()=>{})};let k=0,vis=false;
+const anda=()=>{if(!vis)return P.forEach(p=>vd(p).pause());if(lg.matches)P.forEach(toca);else P.forEach(p=>p===O[k]?toca(p):vd(p).pause())};
+const vira=()=>{k=(k+1)%3;P.forEach(p=>p.classList.toggle('on',p===O[k]));vd(O[k]).currentTime=0;anda();pega(O[(k+1)%3]).preload='auto'};
+P.forEach(p=>vd(p).addEventListener('ended',()=>{if(lg.matches){vd(p).currentTime=0;vis&&toca(p)}else if(p===O[k])vira()}));
+new IntersectionObserver(l=>{vis=l[l.length-1].isIntersecting;anda()}).observe(S);lg.addEventListener('change',anda);addEventListener('touchend',()=>vis&&anda(),{once:true,passive:true})}else document.querySelector('#inicio video[autoplay]').removeAttribute('autoplay');
 /* a navalha do logótipo rapa o amarelo, faixa a faixa, e a sala aparece por baixo */
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const L=document.querySelector('#navalha'),Q=L.querySelector('.quadro'),K=L.querySelector('canvas'),g=K.getContext('2d'),T=L.querySelector('.dito'),cl=v=>Math.min(1,Math.max(0,v)),N=new Image,G=new Image,n=3,tg=.2175;let W,H,d,q=0,ant=-1;L.classList.add('viva');L.style.height='330vh';
 const pinta=()=>{if(!W||!N.naturalWidth||!G.naturalWidth)return;g.setTransform(d,0,0,d,0,0);g.globalCompositeOperation='source-over';g.fillStyle='#fdd600';g.fillRect(0,0,W,H);const lg=innerWidth>=900,t0=lg?76:64,lw=Math.min(W*.8,(H-t0)*.86),lh=lw*G.naturalHeight/G.naturalWidth;g.drawImage(G,(W-lw)/2,t0+(H-t0-lh)/2,lw,lh);
