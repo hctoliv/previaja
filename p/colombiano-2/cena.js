@@ -1,0 +1,14 @@
+/* abertura: letreiro em 3D e corredor de quadros; sem 3D ficam as imagens */
+{const q=s=>document.querySelector(s),S=q('#inicio'),T=S.querySelector('.tela'),C=S.querySelector('canvas'),K=S.querySelector('.capa'),SI=S.querySelector('.sinal img'),PA=[...S.querySelectorAll('.passo')],FI=S.querySelector('.fio'),cl=v=>Math.min(1,Math.max(0,v)),N=PA.length,TOT=N+.35,calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calmo){S.classList.add('viva');S.style.height=TOT*88+100+'vh';let alvo=0,at=-1,corre=0,pal=null,mx=0,my=0,ax=0,ay=0,ant=-2;
+const sem3d=()=>{pal=null;C.style.display='none';S.classList.remove('com3d')};
+const pinta=u=>{const i=u<.96?-1:Math.max(0,Math.min(N-1,Math.round(u)-1));if(i!==ant){ant=i;PA.forEach((p,n)=>p.classList.toggle('on',n===i))}K.style.setProperty('--k',cl(u*2.4).toFixed(3));K.style.visibility=u>.6?'hidden':'';FI.style.setProperty('--p',cl((u-.6)/(N-.6)).toFixed(3));FI.style.opacity=u>.6?1:0;
+if(pal){const w=T.clientWidth,h=T.clientHeight,l=w>=900,s=SI.getBoundingClientRect(),t=T.getBoundingClientRect();pal.pinta(u,w,h,l?{x:w*.47,y:h*.13,w:w*.49,h:h*.77}:{x:w*.045,y:76,w:w*.91,h:h*(h<660?.41:.5)-30},{x:s.left-t.left,y:s.top-t.top,w:s.width,h:s.height},ax,ay)}};
+const gira=()=>{if(corre)return;corre=1;const f=()=>{const d=alvo-at;at=at<0||Math.abs(d)>2.5||Math.abs(d)<.0012?alvo:at+d*.16;ax+=(mx-ax)*.07;ay+=(my-ay)*.07;try{pinta(at)}catch(e){sem3d()}if(at!==alvo||Math.abs(mx-ax)+Math.abs(my-ay)>.004)requestAnimationFrame(f);else corre=0};requestAnimationFrame(f)};
+if(matchMedia('(hover:hover)').matches)S.addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1;gira()});
+const n=navigator;if(!((n.deviceMemory&&n.deviceMemory<2)||(n.connection&&n.connection.saveData))){C.addEventListener('webglcontextlost',sem3d);const g=innerWidth>=900?'1600':'800';import('./m/palco3d.js').then(m=>m.monta(C,PA.map(p=>{const i=p.querySelector('img');return{src:i.getAttribute('src').replace('1600',g),foco:i.dataset.foco.split(',').map(Number)}}),()=>{at-=1e-4;gira()})).then(p=>{pal=p;S.classList.add('com3d');at-=1e-4;gira()}).catch(sem3d)}
+addEventListener('resize',()=>{at-=1e-4;gira()});
+const M=[...document.querySelectorAll('.col')],MU=q('.mural'),AN=q('.ano'),LI=[...document.querySelectorAll('.hist li')];
+window.cenaExtra=()=>{const h=innerHeight;let r=S.getBoundingClientRect();if(r.bottom>-h){const v=cl(-r.top/(r.height-h))*TOT;if(v!==alvo||at===-1){alvo=v;gira()}}
+r=MU.getBoundingClientRect();if(r.top<h&&r.bottom>0){const p=(h/2-r.top-r.height/2)/(h+r.height);M.forEach(c=>c.style.transform=`translate3d(0,${((p*c.dataset.v+.5)*(innerWidth>=900?260:100)).toFixed(1)}px,0)`)}
+let a=0;LI.forEach((l,i)=>{const b=l.getBoundingClientRect();if(b.top<h*.62)a=i});LI.forEach((l,i)=>l.classList.toggle('on',i===a));const t=LI[a].querySelector('b').textContent;if(AN.textContent!==t)AN.textContent=t}}}
