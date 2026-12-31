@@ -21,24 +21,16 @@
   <a class="botao" href="#marcar">Marcar</a>
 </header>
 <main>
-<section id="inicio">
-  <div class="janela"><video muted loop playsinline autoplay preload="auto" poster="m/abertura.webp" src="m/abertura.mp4" aria-label="Barbeiros da Areosa a trabalhar"></video></div>
-  <div class="fala">
-    <img class="logo" src="m/logo.svg" alt="Barbearia Areosa, desde 2018" width="1396" height="464">
-    <h1><span>Corte certo.</span> <span>Barba certa.</span></h1>
-    <p>Barbearia em Pedrouços, junto ao Porto, desde 2018.</p>
-    <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="liga" href="#servicos">Ver preços</a></div>
-  </div>
-</section>
-<section id="ripas" aria-label="Serviços">
-  <div class="tela">
-    <article><div class="foto"><img src="m/degrade.webp" alt="Degradê a ser acertado à máquina, com pente" style="object-position:50% 30%"></div><div class="dito"><h2>Cabelo</h2><b class="valor">15&nbsp;€</b><p>À tesoura ou à máquina.</p><a class="liga" href="#marcar" data-servico="Cabelo">Marcar {{SETA}}</a></div></article>
-    <article><div class="foto"><video muted loop playsinline preload="none" poster="m/barba.webp" data-src="m/barba.mp4" aria-label="Barba a ser aparada à máquina"></video></div><div class="dito"><h2>Barba</h2><b class="valor">12,50&nbsp;€</b><p>Aparada e desenhada ao rosto.</p><a class="liga" href="#marcar" data-servico="Barba">Marcar {{SETA}}</a></div></article>
-    <article><div class="foto"><img src="m/tesoura.webp" alt="Barbeiro a cortar à tesoura, com pente azul" style="object-position:55% 40%"></div><div class="dito"><h2>Cabelo e barba</h2><b class="valor">22&nbsp;€</b><p>Os dois na mesma visita.</p><a class="liga" href="#marcar" data-servico="Cabelo e barba">Marcar {{SETA}}</a></div></article>
-    <article><div class="foto"><video muted loop playsinline preload="none" poster="m/pele.webp" data-src="m/pele.mp4" aria-label="Barbeiro a tratar da pele de um cliente recostado"></video></div><div class="dito"><h2>Cabelo, barba e pele</h2><b class="valor">40&nbsp;€</b><p>O serviço completo, com tratamento de pele.</p><a class="liga" href="#marcar" data-servico="Cabelo, barba e pele">Marcar {{SETA}}</a></div></article>
-    <div class="pontas" aria-hidden="true"></div>
-  </div>
-</section>
+<section id="inicio"><div class="tela">
+  <div class="capa"><div class="sinal"><img src="m/palco.webp" alt="Logótipo da Barbearia Areosa sobre uma parede de ripas de pinho" fetchpriority="high"></div>
+    <div class="fala"><h1><span>Corte certo.</span> <span>Barba certa.</span></h1><p>Barbearia em Pedrouços, junto ao Porto, desde 2018.</p><div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="botao grande vaz" href="#servicos">Ver preços</a></div></div></div>
+    <article class="passo"><img src="m/degrade.webp" alt="Degradê a ser acertado à máquina, com pente" loading="lazy" data-foco="0.5,0.3" style="object-position:50% 30%"><div><h2>Cabelo</h2><p><b class="valor">15&nbsp;€</b> <span>À tesoura ou à máquina.</span> <a class="liga" href="#marcar" data-servico="Cabelo">Marcar {{SETA}}</a></p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/barba.webp" data-src="m/barba.mp4" aria-label="Barba a ser aparada à máquina" data-foco="0.5,0.5" style="object-position:50% 50%"></video><div><h2>Barba</h2><p><b class="valor">12,50&nbsp;€</b> <span>Aparada e desenhada ao rosto.</span> <a class="liga" href="#marcar" data-servico="Barba">Marcar {{SETA}}</a></p></div></article>
+    <article class="passo"><img src="m/tesoura.webp" alt="Barbeiro a cortar à tesoura, com pente azul" loading="lazy" data-foco="0.55,0.4" style="object-position:55% 40%"><div><h2>Cabelo e barba</h2><p><b class="valor">22&nbsp;€</b> <span>Os dois na mesma visita.</span> <a class="liga" href="#marcar" data-servico="Cabelo e barba">Marcar {{SETA}}</a></p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/pele.webp" data-src="m/pele.mp4" aria-label="Barbeiro a tratar da pele de um cliente recostado" data-foco="0.5,0.5" style="object-position:50% 50%"></video><div><h2>Cabelo, barba e pele</h2><p><b class="valor">40&nbsp;€</b> <span>O serviço completo, com tratamento de pele.</span> <a class="liga" href="#marcar" data-servico="Cabelo, barba e pele">Marcar {{SETA}}</a></p></div></article>
+  <canvas aria-hidden="true"></canvas><div class="fio" aria-hidden="true"><i></i></div>
+</div></section>
+
 <section id="servicos">
   <div class="oficio"><h2>Preços</h2><ul class="lista">{{GRUPOS}}</ul><p class="nota-p">Em vigor desde 1 de dezembro de 2026.</p></div>
   <figure><img src="m/franja.webp" alt="Franja a ser cortada à tesoura" loading="lazy" width="1080" height="1440"></figure>

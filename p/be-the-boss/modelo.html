@@ -17,29 +17,20 @@
 <body>
 <header id="topo">
   <a href="#inicio" class="marca" aria-label="{{NOME}}, início"><img src="m/logo.svg" alt="" width="66" height="56"></a>
-  <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#parede">Cortes</a><a href="#opinioes">Opiniões</a><a href="#visita">Visita</a></nav>
+  <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#inicio">Cortes</a><a href="#opinioes">Opiniões</a><a href="#visita">Visita</a></nav>
   <a class="botao" href="#marcar">Marcar</a>
 </header>
 <main>
-<section id="inicio"><div class="palco">
-  <img class="pb" src="m/abertura-pb.webp" alt="">
-  <img class="janela" src="m/abertura.webp" alt="Cliente de cabelo penteado para trás, junto à parede de quadros da Be The Boss" fetchpriority="high">
-  <svg class="losango" viewBox="-118 -100 236 200" aria-hidden="true"><path d="M0-99 117 0 0 99-117 0z"/><path class="t" d="M0-90 106 0 0 90-106 0z"/><path d="M0-86 101.500 0 0 86-101.500 0z"/></svg>
-  <div class="fala"><img class="logo" src="m/logo.svg" alt="Be The Boss Barber Shop" width="957" height="811">
-    <div><h1><span>Be the</span> <span>Boss</span></h1>
-    <p>Barbearia moderna na Rua Formosa, Porto. Desde 2015.</p>
-    <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="liga" href="#parede">Ver cortes</a></div></div>
-  </div>
+<section id="inicio"><div class="tela">
+  <div class="capa"><div class="sinal"><img src="m/palco.webp" alt="Logótipo dourado da Be The Boss em frente à parede de quadros" fetchpriority="high"></div>
+    <div class="fala"><h1><span>Be the</span> <span>Boss</span></h1><p>Barbearia moderna na Rua Formosa, Porto. Desde 2015.</p><div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="botao grande vaz" href="#servicos">Ver serviços</a></div></div></div>
+    <article class="passo"><img src="m/classico-grisalho.webp" alt="Cabelo grisalho penteado para trás e barba cheia aparada" loading="lazy" data-foco="0.5,0.5" style="object-position:50% 50%"><div><h2>Clássico com barba</h2><p>Penteado para trás, barba cheia e aparada.</p></div></article>
+    <article class="passo"><img src="m/risca.webp" alt="Corte com risca marcada" loading="lazy" data-foco="0.5,0.4" style="object-position:50% 40%"><div><h2>Risca marcada</h2><p>Uma linha limpa, da testa à nuca.</p></div></article>
+    <article class="passo"><img src="m/caracois-riscas.webp" alt="Caracóis com degradê na nuca" loading="lazy" data-foco="0.5,0.4" style="object-position:50% 40%"><div><h2>Caracóis soltos</h2><p>Volume em cima, degradê na nuca.</p></div></article>
+    <article class="passo"><img src="m/penteado-atras.webp" alt="Cabelo penteado para trás" loading="lazy" data-foco="0.5,0.4" style="object-position:50% 40%"><div><h2>Todo para trás</h2><p>Comprimento em cima, pescoço limpo.</p></div></article>
+  <canvas aria-hidden="true"></canvas><div class="fio" aria-hidden="true"><i></i></div>
 </div></section>
-<section id="parede" aria-label="Cortes da casa"><div class="tela">
-  <div class="muro"><figure class="q" data-x="-1" data-y="0.18" aria-hidden="true"><div><img src="m/corte-curto-pb.webp" alt=""></div></figure><figure class="q cena-q" data-x="0" data-y="0"><div><img src="m/classico-grisalho-pb.webp" alt="" style="object-position:50% 50%"><img class="cor" src="m/classico-grisalho.webp" alt="Cabelo grisalho penteado para trás e barba cheia aparada" style="object-position:50% 50%"></div></figure><figure class="q" data-x="1" data-y="0.18" aria-hidden="true"><div><img src="m/degrade-loiro-pb.webp" alt=""></div></figure><figure class="q cena-q" data-x="2" data-y="0"><div><img src="m/risca-pb.webp" alt="" style="object-position:40% 50%"><img class="cor" src="m/risca.webp" alt="Cabelo curto com risca marcada e barba desenhada" style="object-position:40% 50%"></div></figure><figure class="q lg" data-x="3" data-y=".18" aria-hidden="true"><div><img src="m/logo.svg" alt=""></div></figure><figure class="q" data-x="-1" data-y="1.4" aria-hidden="true"><div><img src="m/nuca-barba-pb.webp" alt=""></div></figure><figure class="q cena-q" data-x="2" data-y="1.22"><div><img src="m/caracois-riscas-pb.webp" alt="" style="object-position:50% 50%"><img class="cor" src="m/caracois-riscas.webp" alt="Cabelo encaracolado com degradê na nuca" style="object-position:50% 50%"></div></figure><figure class="q" data-x="1" data-y="1.4" aria-hidden="true"><div><img src="m/barba-grisalha-pb.webp" alt=""></div></figure><figure class="q cena-q" data-x="0" data-y="1.22"><div><img src="m/penteado-atras-pb.webp" alt="" style="object-position:42% 50%"><img class="cor" src="m/penteado-atras.webp" alt="Cabelo penteado para trás, com o espelho redondo da sala ao fundo" style="object-position:42% 50%"></div></figure><figure class="q" data-x="3" data-y="1.4" aria-hidden="true"><div><img src="m/corte-curto-pb.webp" alt=""></div></figure></div>
-  <div class="ditos">
-    <div><h2>Clássico com barba</h2><p>Penteado para trás, barba cheia e aparada.</p></div>
-    <div><h2>Risca marcada</h2><p>Uma linha limpa, da testa à nuca.</p></div>
-    <div><h2>Caracóis soltos</h2><p>Volume em cima, degradê na nuca.</p></div>
-    <div><h2>Todo para trás</h2><p>Comprimento em cima, pescoço limpo.</p></div>
-  </div>
-</div></section>
+
 <section id="servicos">
   <div class="oficio"><h2>Senta-te.<br>O que vai ser?</h2><ul class="lista">{{GRUPOS}}</ul></div>
   <figure><svg class="losango" viewBox="-118 -100 236 200" aria-hidden="true"><path d="M0-99 117 0 0 99-117 0z"/><path class="t" d="M0-90 106 0 0 90-106 0z"/><path d="M0-86 101.500 0 0 86-101.500 0z"/></svg><div><video muted loop playsinline preload="none" poster="m/sala.webp" data-src="m/sala.mp4" aria-label="A placa de madeira da Be The Boss pendurada na sala"></video></div></figure>

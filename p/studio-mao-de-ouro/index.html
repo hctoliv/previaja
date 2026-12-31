@@ -209,6 +209,26 @@ body{font-size:18px}.fala-pe p,.passo p{font-weight:500;color:#fff}.passo p{font
 @media(max-width:379px){.hist li{grid-template-columns:78px 1fr}.hist li b{font-size:1.25rem}.cab h2{font-size:2.1rem}}.viva .r{bottom:34px}
 @media(max-width:340px){#factos a{gap:10px}#factos b{font-size:1.35rem}#factos span{min-width:0}}
 @media(max-width:379px){h1{font-size:2.25rem}}
+
+/* ===== palco 3D ===== */
+#inicio{display:block;height:auto;min-height:0;overflow:visible;position:relative}#inicio::after,.tela::after,.tela::before{display:none!important}
+.capa{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding-top:74px}.sinal{flex:1;min-height:0;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;padding:6px 6vw}.sinal img{width:100%;height:100%;object-fit:contain;max-height:56vh}
+.capa .fala{position:relative;inset:auto;transform:none;height:auto;text-align:left;display:block;min-height:0;width:100%;padding:0 var(--m) calc(22px + env(safe-area-inset-bottom))}#inicio h1{font-size:var(--h1,3.4rem);white-space:normal}.capa .fala p{margin:12px 0 18px;max-width:36ch;font-size:1.08rem}.capa .acoes{gap:10px;margin:0;flex-wrap:nowrap}.capa .botao{flex:1;padding:0 12px}
+.passo{position:relative}.passo img,.passo video{aspect-ratio:1}.passo>div{text-align:left;padding:22px var(--m) 60px}.fio,#inicio canvas{display:none}
+#inicio.viva .tela{min-height:0}.viva .tela{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--fundo,var(--preto))}.viva .capa{position:absolute;inset:0;min-height:0;z-index:2}.viva .capa .fala{opacity:calc(1 - var(--k,0));transform:translateY(calc(var(--k,0)*-40px))}.viva .sinal img{opacity:calc(1 - var(--k,0))}.com3d .sinal img{visibility:hidden}
+.viva .passo{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .1s,visibility 0s .1s}.viva .passo.on{opacity:1;visibility:visible;transition:opacity .3s .08s}.viva .passo img,.viva .passo video{position:absolute;inset:76px 4.5% auto;width:91%;height:calc(var(--f,50svh) - 30px);aspect-ratio:auto}.com3d .passo img,.com3d .passo video{opacity:0;pointer-events:none}
+.viva .passo>div{position:absolute;z-index:3;inset:calc(var(--f,50svh) + 72px) var(--m) auto;padding:0}.passo h2{font-size:var(--h2,3.4rem);margin-bottom:12px}.passo p{font-size:1.15rem;max-width:32ch}
+#inicio.com3d canvas{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;animation:luz .5s}@keyframes luz{from{opacity:0}}
+.fio i{display:block;height:100%;background:var(--ouro);transform-origin:left;transform:scaleX(var(--p,0))}.viva .fio{display:block;position:absolute;z-index:3;left:var(--m);right:var(--m);bottom:calc(86px + env(safe-area-inset-bottom));height:2px;background:#ffffff2e;transition:opacity .3s}
+#topo .marca img{opacity:1}
+@media(min-width:900px){.capa{padding-top:78px}.sinal{padding:0 var(--m)}.sinal img{max-height:none}.capa .fala{display:grid;grid-template-columns:1fr auto;align-items:end;gap:0 60px;padding-bottom:44px}.capa .fala h1{grid-row:1/3}#inicio h1{font-size:var(--h1g,clamp(4.4rem,min(7.8vw,17vh),10rem))}.capa .fala p{font-size:1.2rem}.capa .botao{flex:none;padding:0 28px}
+.passo{display:grid;grid-template-columns:1fr 1.1fr;align-items:center}.passo img,.passo video{order:2}.viva .passo{display:block}.viva .passo img,.viva .passo video{inset:13% 4% auto auto;width:49%;height:77%}.viva .passo>div{inset:0 auto 0 var(--m);width:41%;display:flex;flex-direction:column;justify-content:center}.passo h2{font-size:var(--h2g,clamp(5rem,min(8.6vw,19vh),10rem));margin-bottom:22px}.passo p{font-size:1.45rem;max-width:28ch}.viva .fio{right:auto;width:28%;bottom:9vh}}
+@media(max-height:660px) and (max-width:899px){.tela{--f:41svh}#inicio h1{font-size:var(--h1p,2.9rem)}.capa{padding-top:62px}.capa .fala p{font-size:1rem;line-height:1.4;margin:8px 0 12px}.passo h2{font-size:var(--h2p,2.9rem)}.passo p{font-size:1.05rem}}
+@media(max-height:480px) and (max-width:899px){.viva .fio,.viva .passo p{display:none}}
+#detalhes figure{overflow:hidden}blockquote p span{transition:opacity .25s}.nota b{font-variant-numeric:tabular-nums}
+.passo p b{display:block;font:400 min(15vw,4rem)/1 Titulo,sans-serif;color:var(--ouro);margin:0 0 8px}@media(min-width:900px){.passo p b{font-size:clamp(4.6rem,min(7.6vw,18vh),9.4rem);margin:4px 0 16px}}@media(max-height:660px) and (max-width:899px){.passo p b{font-size:2.8rem}}
+
+:root{--h1:min(9.9vw,2.6rem);--h1p:min(9.4vw,2.1rem);--h1g:clamp(4rem,min(7vw,15.5vh),9rem);--h2:min(13vw,3.5rem);--h2p:2.5rem;--h2g:clamp(4rem,min(6.4vw,14vh),8rem);--fundo:#0c0a07}#inicio h1{white-space:nowrap}#topo{background:var(--preto)}
 </style>
 </head>
 <body>
@@ -218,36 +238,21 @@ body{font-size:18px}.fala-pe p,.passo p{font-weight:500;color:#fff}.passo p{font
   <a class="botao" href="#marcar">Marcar</a>
 </header>
 <main>
-<section id="inicio">
-  <div class="palco">
-    <div class="painel lado" data-ritmo="-.10"><img src="m/degrade.webp" alt=""></div>
-    <div class="painel meio"><img src="m/oculos.webp" alt="Cliente com o corte e a barba acabados" fetchpriority="high"></div>
-    <div class="painel lado" data-ritmo=".10"><img src="m/penteado.webp" alt=""></div>
-  </div>
-  <div class="fala">
-    <h1><span>O teu estilo,</span> <span>a nossa arte.</span></h1>
-    <div class="fala-pe">
-      <p>Barbearia e estética masculina em Vila Nova de Gaia.</p>
-      <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="#servicos">Ver preços</a></div>
-    </div>
-  </div>
-</section>
+<section id="inicio"><div class="tela">
+  <div class="capa"><div class="sinal"><img src="m/palco.webp" alt="Logótipo do Studio Mão de Ouro com ouro líquido a escorrer" fetchpriority="high"></div>
+    <div class="fala"><h1><span>O teu estilo,</span> <span>a nossa arte.</span></h1><p>Barbearia e estética masculina em Vila Nova de Gaia.</p><div class="acoes"><a class="botao grande" href="#marcar">Marcar hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="botao grande vaz" href="#servicos">Ver preços</a></div></div></div>
+    <article class="passo"><img src="m/texturizado.webp" alt="Corte texturizado com degradê" loading="lazy" data-foco="0.5,0.3" style="object-position:50% 30%"><div><h2>O corte</h2><p><b>15 €</b>Pensado para o teu cabelo e para o teu estilo.</p></div></article>
+    <article class="passo"><img src="m/degrade.webp" alt="Barba alinhada e degradê" loading="lazy" data-foco="0.5,0.3" style="object-position:50% 30%"><div><h2>A navalha</h2><p><b>10 €</b>Barba com navalha e vapor de ozono.</p></div></article>
+    <article class="passo"><img src="m/oculos.webp" alt="Corte e barba acabados, de óculos" loading="lazy" data-foco="0.4,0.3" style="object-position:40% 30%"><div><h2>Os dois</h2><p><b>22 €</b>Corte e barba na mesma visita.</p></div></article>
+    <article class="passo"><img src="m/penteado.webp" alt="Penteado para trás com barba curta" loading="lazy" data-foco="0.6,0.3" style="object-position:60% 30%"><div><h2>Combo de Ouro</h2><p><b>25 €</b>Corte, barba e sobrancelha.</p></div></article>
+  <canvas aria-hidden="true"></canvas><div class="fio" aria-hidden="true"><i></i></div>
+</div></section>
 
 <div id="factos">
   <a href="#opinioes"><b>5,0</b><span>no Google, com 292 avaliações</span></a>
   <a href="#visita"><b id="estado">Aberto</b><span id="estado-txt">de segunda a sábado</span></a>
   <a href="#visita"><b>Gaia</b><span>Rua da Escola de Laborim, 188</span></a>
 </div>
-
-<section id="ritual" aria-label="Como é uma visita">
-  <div class="cena">
-    <article class="passo on"><img src="m/texturizado.webp" alt="Corte texturizado com degradê" style="object-position:50% 30%"><div><h2>O corte</h2><p><b>15 €</b>Pensado para o teu cabelo e para o teu estilo.</p></div></article>
-    <article class="passo"><img src="m/degrade.webp" alt="Barba alinhada e degradê" style="object-position:50% 30%"><div><h2>A navalha</h2><p><b>10 €</b>Barba com navalha e vapor de ozono.</p></div></article>
-    <article class="passo"><img src="m/oculos.webp" alt="Corte e barba acabados, de óculos" style="object-position:40% 30%"><div><h2>Os dois</h2><p><b>22 €</b>Corte e barba na mesma visita.</p></div></article>
-    <article class="passo"><img src="m/penteado.webp" alt="Penteado para trás com barba curta" style="object-position:60% 30%"><div><h2>Combo de Ouro</h2><p><b>25 €</b>Corte, barba e sobrancelha.</p></div></article>
-    <div class="fio" aria-hidden="true"><i></i></div>
-  </div>
-</section>
 
 <section id="antes" aria-label="Prótese capilar, antes e depois"><div class="tela">
   <div class="quadro"><figure><img src="m/antes-1.webp" alt="Cliente 1 antes da prótese capilar"><img class="dep" src="m/depois-1.webp" alt="Cliente 1 depois da prótese capilar"></figure><figure><img src="m/antes-2.webp" alt="Cliente 2 antes da prótese capilar"><img class="dep" src="m/depois-2.webp" alt="Cliente 2 depois da prótese capilar"></figure><figure><img src="m/antes-3.webp" alt="Cliente 3 antes da prótese capilar"><img class="dep" src="m/depois-3.webp" alt="Cliente 3 depois da prótese capilar"></figure><i class="corte" aria-hidden="true"></i><span class="r a">Antes</span><span class="r d">Depois</span></div>
@@ -325,6 +330,29 @@ body{font-size:18px}.fala-pe p,.passo p{font-weight:500;color:#fff}.passo p{font
 /* o fio dourado percorre o rosto e revela o depois; três clientes, um de cada vez */
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const L=document.querySelector('#antes'),Q=L.querySelector('.quadro'),F=[...Q.querySelectorAll('figure')],A=Q.querySelector('.r.a'),D=Q.querySelector('.r.d'),n=F.length;L.classList.add('viva');L.style.height=100+n*105+'vh';
 window.cenaExtra=()=>{const r=L.getBoundingClientRect(),h=innerHeight;if(r.top>h||r.bottom<0)return;Q.style.bottom=innerWidth<900?L.querySelector('.dito').offsetHeight+92-6+'px':'';const q=Math.min(n-.001,Math.max(0,-r.top/(r.height-h)*n)),i=Math.floor(q),t=Math.min(1,Math.max(0,(q-i-.1)/.55)),c=(8+(t*t*(3-2*t))*92);F.forEach((f,j)=>f.style.opacity=j===i?1:0);Q.style.setProperty('--c',c.toFixed(1));A.style.opacity=c>72?0:1;D.style.opacity=c<34?0:1}}
+
+window.cenaVelha=window.cenaExtra;
+/* resto da página: imagens que se abrem, frases que acendem palavra a palavra, nota que conta */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const $=s=>[...document.querySelectorAll(s)],AB=$('#casa img,#casa video'),DE=$('#detalhes figure'),FR=$('blockquote p').map(p=>{const w=p.textContent.split(' ');p.textContent='';return{p,w:w.map((t,i)=>{const s=document.createElement('span');s.textContent=t;s.style.opacity=.2;p.append(s,i<w.length-1?' ':'');return s}),n:-1}}),NO=document.querySelector('.nota b'),ALVO=NO?parseFloat(NO.textContent.replace(',','.')):0;let conta=0;
+window.maisCena=(h,cl)=>{const s=t=>t*t*(3-2*t),T=(e,a,b)=>{const r=e.getBoundingClientRect();return r.top>h*1.3||r.bottom<-h*.3?-1:cl((h*a-r.top)/(h*(a-b)))};
+AB.forEach(e=>{const t=T(e.parentNode,1,.18);if(t<0)return;const k=s(t),i=1-k;e.style.clipPath=k<1?`inset(${(i*16).toFixed(2)}% ${(i*24).toFixed(2)}%)`:'';e.style.transform=k<1?`scale(${(1+i*.22).toFixed(4)})`:''});
+DE.forEach((f,n)=>{const m=f.firstElementChild,r=f.parentNode.getBoundingClientRect();if(r.top>h*1.3||r.bottom<-h*.3)return;const t=cl((h*(1-n*.07)-r.top)/(h*.62)),c=cl((h-r.top)/(h+r.height))-.5;f.style.clipPath=t<1?(n%2?`inset(0 0 ${((1-s(t))*100).toFixed(1)}% 0)`:`inset(${((1-s(t))*100).toFixed(1)}% 0 0 0)`):'';m.style.transform=`translate3d(0,${(c*(n%2?-9:9)).toFixed(2)}%,0) scale(1.12)`});
+FR.forEach(f=>{const t=T(f.p,.95,.5);if(t<0)return;const n=Math.ceil(t*f.w.length);if(n!==f.n){f.n=n;f.w.forEach((w,i)=>w.style.opacity=i<n?1:.2)}});
+if(NO&&!conta&&NO.getBoundingClientRect().top<h*.85){conta=1;const t0=performance.now(),v=()=>{const k=cl((performance.now()-t0)/1300),q=1-(1-k)**3;NO.textContent=(ALVO*q).toFixed(1).replace('.',',');k<1&&requestAnimationFrame(v)};v()}}}
+/* palco 3D: abertura + cenas presas ao ecrã. Sem 3D ficam as imagens. Configuração em PALCO (opcional) */
+{const O=window.PALCO||{},q=s=>document.querySelector(s),S=q('#inicio'),T=S.querySelector('.tela'),C=S.querySelector('canvas'),K=S.querySelector('.capa'),SI=S.querySelector('.sinal img'),PA=[...S.querySelectorAll('.passo')],FI=S.querySelector('.fio'),cl=v=>Math.min(1,Math.max(0,v)),N=PA.length,TOT=N+.35,calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calmo){S.classList.add('viva');S.style.height=TOT*(O.passo||88)+100+'vh';let alvo=0,at=-1,corre=0,pal=null,mx=0,my=0,ax=0,ay=0,ant=-2,ver=true,t0=0;const V=PA.map(p=>p.querySelector('video'));
+const sem3d=()=>{pal=null;C.style.display='none';S.classList.remove('com3d')};
+const pinta=u=>{const i=u<(pal?O.entra||.96:.55)?-1:Math.max(0,Math.min(N-1,Math.round(u)-1));if(i!==ant){ant=i;V.forEach((v,n)=>{if(!v)return;if(n===i&&ver){if(!v.src)v.src=v.dataset.src;const r=v.play();r&&r.catch(()=>{})}else v.pause()})}
+const J=O.janela&&pal?O.janela:9;PA.forEach((p,n)=>p.classList.toggle('on',n===i&&(Math.abs(u-1-n)<J||(n===N-1&&u>N-J))));
+K.style.setProperty('--k',cl(u*(O.capa||2.4)).toFixed(3));K.style.visibility=u>.6?'hidden':'';FI.style.setProperty('--p',cl((u-.6)/(N-.6)).toFixed(3));FI.style.opacity=u>.6?1:0;
+if(pal){const w=T.clientWidth,h=T.clientHeight,l=w>=900,s=SI.getBoundingClientRect(),t=T.getBoundingClientRect(),f=h<480?.36:h<660?.41:.5;pal.pinta(u,w,h,l?{x:w*.47,y:h*.13,w:w*.49,h:h*.77}:{x:w*.045,y:76,w:w*.91,h:h*f-30},{x:s.left-t.left,y:s.top-t.top,w:s.width,h:s.height},ax,ay,(performance.now()-t0)/1000)}};
+const gira=()=>{if(corre)return;corre=1;const f=()=>{const d=alvo-at;at=at<0||Math.abs(d)>2.5||Math.abs(d)<.0012?alvo:at+d*.16;ax+=(mx-ax)*.07;ay+=(my-ay)*.07;try{pinta(at)}catch(e){console.warn(e);sem3d()}if(ver&&(at!==alvo||Math.abs(mx-ax)+Math.abs(my-ay)>.004||(pal&&(pal.vivo||(ant>=0&&V[ant]&&!V[ant].paused)))))requestAnimationFrame(f);else corre=0};requestAnimationFrame(f)};
+if(matchMedia('(hover:hover)').matches)S.addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1;gira()});
+new IntersectionObserver(l=>{ver=l[l.length-1].isIntersecting;if(ver){ant=-2;gira()}else V.forEach(v=>v&&v.pause())}).observe(S);addEventListener('touchend',()=>{ant=-2;gira()},{once:true,passive:true});
+const n=navigator;if(!((n.deviceMemory&&n.deviceMemory<2)||(n.connection&&n.connection.saveData))){C.addEventListener('webglcontextlost',sem3d);const g=innerWidth>=900;import('./m/palco3d.js').then(m=>m.monta(C,PA.map((p,k)=>{const i=p.querySelector('img,video');return{src:(g&&i.dataset.g)||i.getAttribute('src')||i.getAttribute('poster'),video:V[k],foco:(i.dataset.foco||'.5,.5').split(',').map(Number)}}),()=>{at-=1e-4;gira()})).then(p=>{pal=p;t0=performance.now();S.classList.add('com3d');at-=1e-4;gira()}).catch(e=>{console.warn(e);sem3d()})}
+addEventListener('resize',()=>{at-=1e-4;gira()});
+window.cenaExtra=()=>{const r=S.getBoundingClientRect(),h=innerHeight;if(r.bottom>-h){const v=cl(-r.top/(r.height-h))*TOT;if(v!==alvo||at===-1){alvo=v;gira()}}window.maisCena&&maisCena(h,cl);window.cenaVelha&&cenaVelha()}}}
 (()=>{'use strict';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,largo=matchMedia('(min-width:900px)');
 /* sem zoom no telemóvel, sem prejudicar o scroll */
@@ -347,7 +375,7 @@ const mov=()=>{if(!pede)pede=requestAnimationFrame(quadro)};addEventListener('sc
 /* aberto agora, na hora de Lisboa (dia sem informação: undefined; fechado: null) */
 const cap=s=>s[0].toUpperCase()+s.slice(1);
 const agora=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Lisbon'})),H=D.horario,pares=h=>h?h.reduce((r,v,i)=>i%2?r:[...r,[v,h[i+1]]],[]):[],hm=v=>`${Math.floor(v)}:${v%1?'30':'00'}`;
-{const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
+if($('#estado')){const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
  const P=pares(h),ab=P.find(x=>t>=x[0]&&t<x[1]),px=P.find(x=>t<x[0]);
  if(ab){a='Aberto agora';b=`até às ${hm(ab[1])}`}
  else if(px){a=px===P[0]?'Abre hoje':'Reabre hoje';b=`às ${hm(px[0])}`}

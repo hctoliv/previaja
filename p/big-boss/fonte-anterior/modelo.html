@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>{{TITULO}}</title>
+<meta name="description" content="{{DESCRICAO}}">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0a0a0c">
+<meta property="og:title" content="{{TITULO}}">
+<meta property="og:description" content="{{DESCRICAO}}">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/big-boss/m/og.jpg">
+<link rel="icon" href="m/logo.svg" type="image/svg+xml">
+<link rel="preload" href="m/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header id="topo">
+  <a href="#inicio" class="marca" aria-label="{{NOME}}, início"><img src="m/logo.svg" alt="" width="44" height="54"></a>
+  <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#noite">A casa</a><a href="#opinioes">Opiniões</a><a href="#visita">Visita</a></nav>
+  <a class="botao" href="#marcar">Marcar</a>
+</header>
+<main>
+<section id="inicio">
+  <div class="teto" aria-hidden="true"></div>
+  <div class="hexas">
+    <div class="hx e"><div><img src="m/degrade.webp" alt="" width="1080" height="1920"></div></div>
+    <div class="hx c"><div><video muted loop playsinline autoplay preload="auto" poster="m/abertura.webp" src="m/abertura.mp4" aria-label="O poste da Big Boss a rodar e barbeiros a trabalhar"></video></div></div>
+    <div class="hx d"><div><img src="m/caracois.webp" alt="" width="1080" height="1920"></div></div>
+  </div>
+  <div class="fala">
+    <img class="logo" src="m/logo.svg" alt="Big Boss Barber Shop" width="440" height="540">
+    <h1><small>Muito mais que uma</small> <span><em>BAR</em>bearia</span></h1>
+    <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="liga" href="#servicos">Ver serviços</a></div>
+  </div>
+</section>
+<section id="favo" aria-label="Na cadeira">
+  <div class="tela"><div class="teto" aria-hidden="true"></div>
+    <article><div class="foto"><img src="m/capa.webp" alt="Cliente com a capa preta da Big Boss, de logótipo grande ao peito" style="object-position:50% 78%"></div><div class="dito"><h2>Veste a capa</h2><p>O logótipo ao peito e a cadeira só para ti.</p></div></article>
+    <article><div class="foto"><img src="m/degrade.webp" alt="Degradê e barba acabados, de perfil"></div><div class="dito"><h2>Degradê no ponto</h2><p>Linha limpa, da nuca à barba.</p></div></article>
+    <article><div class="foto"><video muted loop playsinline preload="none" poster="m/navalha.webp" data-src="m/navalha.mp4" aria-label="Barba feita à navalha, vista de cima"></video></div><div class="dito"><h2>Barba à navalha</h2><p>Cadeira para trás e mão firme.</p></div></article>
+    <article><div class="foto"><img src="m/caracois.webp" alt="Cabelo encaracolado com degradê nas laterais" style="object-position:50% 30%"></div><div class="dito"><h2>Caracóis também</h2><p>Volume em cima, laterais bem curtas.</p></div></article>
+    <svg class="neon" aria-hidden="true"><path/><path/></svg>
+  </div>
+</section>
+<section id="servicos">
+  <figure><video muted loop playsinline preload="none" poster="m/poste.webp" data-src="m/poste.mp4" aria-label="Poste de barbeiro a rodar junto à parede de tijolo"></video></figure>
+  <div class="oficio"><h2>O que vai ser?</h2><ul class="lista">{{GRUPOS}}</ul><a class="liga" href="#marcar">Escolher dia e hora {{SETA}}</a></div>
+</section>
+<section id="noite">
+  <div class="fundo"><video muted loop playsinline preload="none" poster="m/sala.webp" data-src="m/sala.mp4" aria-label="A sala da Big Boss, com vários clientes a cortar o cabelo"></video></div>
+  <div class="txt"><b>23h</b><h2>Aberta até tarde, com lounge bar</h2><p>De terça a sábado, a casa só fecha às 23h.</p></div>
+</section>
+<section id="opinioes">
+  <figure class="hx"><div><img src="m/sorriso.webp" alt="Cliente a sorrir na cadeira, com a parede de tijolo atrás" loading="lazy" width="902" height="1100"></div></figure>
+  <div><div class="nota"><b>4,8</b><p>204 avaliações no Google</p></div>
+    <blockquote><p>Venho desde que abriu e fui sempre muitíssimo bem recebido. Excelentes profissionais, com ótimos preços e espaço!</p><cite>Tiago Almeida</cite></blockquote>
+    <a class="liga" href="https://www.google.com/maps/search/?api=1&amp;query=Big+Boss+Barber+Shop+Carvalhido+Porto" target="_blank" rel="noopener">Ler no Google {{SETA}}</a></div>
+</section>
+<section id="marcar">
+  <div class="cartao">
+  <h2>Marca a tua hora</h2><p class="sub">Escolhe aqui e envia o pedido por WhatsApp. A hora fica marcada quando a barbearia responder.</p>
+  <form id="pedido">
+    <label>Serviço<select id="q-servico">{{OPCOES}}</select></label>
+    <fieldset><legend>Dia</legend><div class="fila" id="q-dia"></div></fieldset>
+    <fieldset><legend>Hora preferida</legend><div class="fila" id="q-hora"></div></fieldset>
+    <div class="fecho"><p id="resumo" aria-live="polite">Diz-nos o serviço, o dia e a hora que preferes.</p>
+    <a class="botao grande" id="enviar" href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">Enviar por WhatsApp {{SETA}}</a></div>
+  </form></div>
+</section>
+<section id="visita">
+  <div class="mapa"><img src="m/fachada.webp" alt="Fachada da Big Boss, com o poste de barbeiro à porta" loading="lazy"></div>
+  <div class="info"><p class="agora"><b id="estado">De segunda a sábado</b> <span id="estado-txt"></span></p>
+    <h2>{{MORADA}}</h2><p class="local">{{LOCAL}}</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=Big+Boss+Barber+Shop,+Rua+do+Carvalhido+103,+4250-100+Porto" target="_blank" rel="noopener">Como chegar {{SETA}}</a><a class="liga" href="tel:{{TEL}}">{{TELEFONE}}</a></div>
+  <dl>{{HORARIO}}</dl></div>
+</section>
+</main>
+<footer>
+  <img src="m/logo.svg" alt="Big Boss Barber Shop" width="900" height="410" loading="lazy">
+  <nav aria-label="Contactos"><a href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">WhatsApp</a><a href="tel:{{TEL}}">Telefone</a></nav>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da Big Boss Barber Shop.</small>
+</footer>
+<div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:{{TEL}}">Ligar</a></div>
+<script>window.D={{DADOS}};
+{{JS}}</script>
+</body>
+</html>

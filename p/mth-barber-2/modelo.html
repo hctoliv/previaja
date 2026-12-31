@@ -21,36 +21,21 @@
   <a class="botao" href="#marcar">Marcar</a>
 </header>
 <main>
-<section id="inicio">
-  <div class="palco">
-    <div class="painel lado" data-ritmo="-.10"><video muted loop playsinline preload="none" poster="m/corte.webp" data-src="m/corte.mp4" data-so="largo" aria-hidden="true"></video></div>
-    <div class="painel meio"><video id="v-abertura" muted loop playsinline autoplay preload="auto" poster="m/sala.webp" src="m/sala.mp4" aria-hidden="true"></video></div>
-    <div class="painel lado" data-ritmo=".10"><video muted loop playsinline preload="none" poster="m/barba.webp" data-src="m/barba.mp4" data-so="largo" aria-hidden="true"></video></div>
-  </div>
-  <div class="fala">
-    <h1><span>Luz acesa.</span> <span>Cadeira pronta.</span></h1>
-    <div class="fala-pe">
-      <p>Corte, barba e tratamento de rosto na MTH Barber, em Vizela.</p>
-      <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="liga" href="#servicos">Ver preços</a></div>
-    </div>
-  </div>
-</section>
+<section id="inicio"><div class="tela">
+  <div class="capa"><div class="sinal"><img src="m/palco.webp" alt="Logótipo da MTH Barber dentro de anéis de luz" fetchpriority="high"></div>
+    <div class="fala"><h1><span>Luz acesa.</span> <span>Cadeira pronta.</span></h1><p>Corte, barba e tratamento de rosto na MTH Barber, em Vizela.</p><div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="botao grande vaz" href="#servicos">Ver preços</a></div></div></div>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/corte.webp" data-src="m/corte.mp4" aria-label="Corte à tesoura na cadeira da MTH Barber" data-foco="0.5,0.4" style="object-position:50% 40%"></video><div><h2>Primeiro, o corte</h2><p><b>14 a 17 €</b>À tesoura ou à máquina. O preço depende do barbeiro.</p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/barba.webp" data-src="m/barba.mp4" aria-label="Degradê e barba acabados, de perfil" data-foco="0.5,0.4" style="object-position:50% 40%"></video><div><h2>Depois, a barba</h2><p><b>16 a 20 €</b>Corte e barba juntos, conforme o barbeiro.</p></div></article>
+    <article class="passo"><img src="m/degrade.webp" alt="Degradê de perfil, com os anéis de luz da sala ao fundo" loading="lazy" data-foco="0.5,0.5" style="object-position:50% 50%"><div><h2>Detalhe à luz</h2><p>Anéis de luz por cima da cadeira, para ver cada linha.</p></div></article>
+    <article class="passo"><img src="m/corte-2.webp" alt="Cabelo encaracolado curto com degradê" loading="lazy" data-foco="0.5,0.3" style="object-position:50% 30%"><div><h2>E o resultado</h2><p>Marca a tua hora e sai daqui pronto.</p></div></article>
+  <canvas aria-hidden="true"></canvas><div class="fio" aria-hidden="true"><i></i></div>
+</div></section>
 
 <div id="factos">
   <a href="#opinioes"><b>5,0</b><span>no Google, com 188 avaliações</span></a>
   <a href="#visita"><b id="estado">Aberto</b><span id="estado-txt">de terça a sábado</span></a>
   <a href="#visita"><b>Vizela</b><span>{{MORADA}}</span></a>
 </div>
-
-<section id="ritual" aria-label="Como é uma visita">
-  <div class="cena">
-    <article class="passo on"><video muted loop playsinline preload="none" poster="m/corte.webp" data-src="m/corte.mp4" aria-label="Corte à tesoura na cadeira da MTH Barber"></video><div><h2>Primeiro, o corte</h2><p><b>14 a 17 €</b>À tesoura ou à máquina. O preço depende do barbeiro.</p></div></article>
-    <article class="passo"><video muted loop playsinline preload="none" poster="m/barba.webp" data-src="m/barba.mp4" aria-label="Degradê e barba acabados, de perfil"></video><div><h2>Depois, a barba</h2><p><b>16 a 20 €</b>Corte e barba juntos, conforme o barbeiro.</p></div></article>
-    <article class="passo"><img src="m/degrade.webp" alt="Degradê de perfil, com os anéis de luz da sala ao fundo"><div><h2>Detalhe à luz</h2><p>Anéis de luz por cima da cadeira, para ver cada linha.</p></div></article>
-    <article class="passo"><img src="m/corte-2.webp" alt="Cabelo encaracolado curto com degradê" style="object-position:50% 30%"><div><h2>E o resultado</h2><p>Marca a tua hora e sai daqui pronto.</p></div></article>
-    <div class="fio" aria-hidden="true"><i></i></div>
-  </div>
-</section>
 
 <section id="servicos">
   <div class="cab"><h2>Serviços e preços</h2><p>Toca num serviço para o levar para a marcação.</p></div>

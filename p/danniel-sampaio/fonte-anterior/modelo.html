@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>{{TITULO}}</title>
+<meta name="description" content="{{DESCRICAO}}">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0d0f10">
+<meta property="og:title" content="{{TITULO}}">
+<meta property="og:description" content="{{DESCRICAO}}">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/danniel-sampaio/m/og.jpg">
+<link rel="icon" href="m/gota.svg" type="image/svg+xml">
+<link rel="preload" href="m/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header id="topo">
+  <a href="#inicio" class="marca" aria-label="{{NOME}}, início"><img src="m/logo-linha.svg" alt="" width="200" height="28"></a>
+  <nav aria-label="Principal"><a href="#servicos">Preços</a><a href="#casa">A casa</a><a href="#opinioes">Opiniões</a><a href="#visita">Visita</a></nav>
+  <a class="botao" href="{{BOOKSY}}" target="_blank" rel="noopener">Marcar</a>
+</header>
+<main>
+<section id="chapa" aria-label="Na cadeira"><div class="tela">
+<article><div class="foto"><video muted loop playsinline autoplay preload=auto src="m/abertura.mp4" poster="m/abertura.webp" aria-label="Barbeiro a trabalhar em frente à chapa ondulada e ao jardim vertical"></video></div><div class="dito"><h1>Danniel<br>Sampaio</h1><p>Barbearia em Famalicão.</p><div class="acoes"><a class="botao grande" href="{{BOOKSY}}" target="_blank" rel="noopener">Marcar hora {{SETA}}</a><a class="liga" href="#servicos">Ver preços</a></div></div></article>
+<article><div class="foto"><video muted loop playsinline preload=none data-src="m/barba.mp4" poster="m/barba.webp" aria-label="Barbeiro a mostrar a barba acabada, debaixo das luzes em hexágono"></video></div><div class="dito"><h2>Cabelo e barba</h2><p><b>18 a 30 €</b> conforme o barbeiro.</p></div></article>
+<article><div class="foto"><img src="m/corte-texturizado.webp" alt="Corte texturizado com degradê, a ser acabado à tesoura"></div><div class="dito"><h2>Corte</h2><p><b>13 a 20 €</b> com ou sem shaver.</p></div></article>
+<article><div class="foto"><video muted loop playsinline preload=none data-src="m/deitado.mp4" poster="m/deitado.webp" aria-label="Cliente recostado na cadeira durante o serviço"></video></div><div class="dito"><h2>Experiência única</h2><p><b>35 €</b> por 1 h 15: lavagem, corte, barba com toalha quente e black mask.</p></div></article>
+<canvas aria-hidden="true"></canvas></div></section>
+<section id="servicos">
+  <div class="cab"><h2>Preços</h2><p>Onde há dois valores, o preço depende do barbeiro.</p></div>
+  <ul class="lista">{{GRUPOS}}</ul>
+</section>
+<section id="casa"><img src="m/equipa.webp" alt="A equipa sentada por baixo do logótipo Danniel &amp; Sampaio" loading="lazy" width="1080" height="945">
+  <blockquote><p>Ambiente calmo e música boa.</p><cite>Avaliação no Google</cite></blockquote></section>
+<section id="opinioes">
+  <ul class="notas"><li><b>4,9</b><span>171 avaliações no Google</span></li><li><b>5,0</b><span>1070 avaliações no Booksy</span></li></ul>
+  <div class="vozes"><blockquote><p>Vim de Londres para cortar o cabelo com o Daniel Sampaio, um barbeiro excelente que garantiu que eu ficasse com um visual impecável.</p><cite>Avaliação no Google, traduzida</cite></blockquote>
+  <blockquote><p>A comunicação foi excelente, assim como o resultado do corte.</p><cite>Avaliação no Google</cite></blockquote></div>
+</section>
+<section id="marcar"><img src="m/capa-unotacto.webp" alt="Cliente na cadeira, debaixo das luzes em hexágono" loading="lazy">
+  <div><h2>Escolhe o barbeiro e a hora</h2><p>A agenda está no Booksy, com as vagas de cada barbeiro.</p><div class="acoes"><a class="botao grande" href="{{BOOKSY}}" target="_blank" rel="noopener">Marcar no Booksy {{SETA}}</a><a class="liga" href="tel:{{TEL}}">{{TELEFONE}}</a></div></div>
+</section>
+<section id="visita">
+  <div class="mapa"><video muted loop playsinline preload="none" poster="m/sala.webp" data-src="m/sala.mp4" aria-label="A sala com o teto de luzes, a chapa ondulada e o jardim vertical"></video></div>
+  <div class="info"><p class="agora"><b id="estado">De segunda a sábado</b> <span id="estado-txt"></span></p><h2>{{MORADA}}</h2><p class="local">{{LOCAL}}</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=Danniel+Sampaio+Barbearia,+Rua+Ana+Plácido+236,+4760-120+Vila+Nova+de+Famalicão" target="_blank" rel="noopener">Como chegar {{SETA}}</a><a class="liga" href="tel:{{TEL}}">{{TELEFONE}}</a></div>
+  <dl>{{HORARIO}}</dl><p class="nota-h">Atendimento por marcação.</p></div>
+</section>
+</main>
+<footer>
+  <img src="m/logo.svg" alt="Danniel &amp; Sampaio, Barber and Men's Care" width="1572" height="330" loading="lazy">
+  <nav aria-label="Contactos"><a href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener">Instagram</a><a href="tel:{{TEL}}">Telefone</a></nav>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da Danniel Sampaio Barbearia.</small>
+</footer>
+<div id="barra"><a class="botao grande" href="{{BOOKSY}}" target="_blank" rel="noopener">Marcar no Booksy</a><a class="botao grande vaz" href="tel:{{TEL}}">Ligar</a></div>
+<script>window.D={{DADOS}};
+{{JS}}</script>
+</body>
+</html>

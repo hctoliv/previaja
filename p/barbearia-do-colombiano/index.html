@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#0f1211">
 <meta property="og:title" content="Barbearia do Colombiano | Telheiras, Lisboa">
 <meta property="og:description" content="Corte, barba e toalha quente em Telheiras. Marcação online ou por WhatsApp.">
-<meta property="og:image" content="https://hctoliv.github.io/previaja/p/colombiano/m/og.jpg">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/barbearia-do-colombiano/m/og.jpg">
 <link rel="icon" href="m/simbolo.svg" type="image/svg+xml">
 <link rel="preload" href="m/titulo.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:Titulo;src:url(m/titulo.woff2) format("woff2");font-display:swap}
@@ -176,6 +176,32 @@ h1{font-size:clamp(4.6rem,min(8.6vw,20vh),11rem)}.fala-pe{flex:none;margin:0 0 1
 #opinioes .nota b,#servicos h2,#trabalho h2,#marcar h2,.info h2{animation:entra linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
 @keyframes entra{from{transform:translateY(60px)}}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* ===== nova versão: letreiro 3D, corredor, colunas ===== */
+#inicio{display:block;height:auto;min-height:0;overflow:visible}#inicio::after{display:none}
+.capa{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding-top:74px}.sinal{flex:1;min-height:0;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;padding:6px 7vw}.sinal img{width:100%;height:100%;object-fit:contain;max-height:52vh}
+.fala{padding-bottom:calc(22px + env(safe-area-inset-bottom))}h1{font-size:clamp(3.5rem,17.4vw,7.4rem)}.fala-pe p{max-width:36ch;color:#d5d8d2}.fala-pe p b{color:var(--ouro2)}.fala-pe .botao{flex:1;padding:0 12px}.fala-pe .acoes{gap:10px}
+.botao{border-radius:99px}.passo{position:relative;opacity:1;visibility:visible}.passo img{position:static;height:auto;aspect-ratio:1;transform:none}.passo::after{display:none}.passo div{position:static;padding:22px var(--m) 60px}.fio,#inicio canvas{display:none}
+.viva .tela{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(90% 60% at 50% 34%,#1d2320,#0f1211 72%)}.viva .capa{position:absolute;inset:0;min-height:0}.viva .fala{opacity:calc(1 - var(--k,0));transform:translateY(calc(var(--k,0)*-40px))}.viva .sinal img{transform:scale(calc(1 + var(--k,0)*.5));opacity:calc(1 - var(--k,0))}.com3d .sinal img{visibility:hidden}
+.viva .passo{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .1s,visibility 0s .1s}.viva .passo.on{opacity:1;visibility:visible;transition:opacity .3s .08s}.viva .passo img{position:absolute;inset:76px 4.5% auto;width:91%;height:calc(var(--f,50svh) - 30px);aspect-ratio:auto;border:3px solid #a97f31}.com3d .passo img{display:none}
+.viva .passo div{position:absolute;z-index:3;inset:calc(var(--f,50svh) + 72px) var(--m) auto;padding:0}.viva .passo h2{font-size:clamp(3.4rem,15.5vw,6rem);margin-bottom:12px}.viva .passo p{font-size:1.15rem;color:#d5d8d2}
+#inicio.com3d canvas{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;animation:luz .5s}@keyframes luz{from{opacity:0}}.viva .capa{z-index:2}.viva .fio{display:block;z-index:3;transition:opacity .3s}
+#factos{grid-template-columns:1fr 1fr}#factos a{flex-direction:column;gap:4px;border-top:0;padding-block:24px}#factos a+a{border-left:1px solid #ffffff1c}
+/* colunas de fotografias */
+#trabalho{overflow:hidden}.mural{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 8px 100px;margin-bottom:calc(var(--ar)*-.4);align-items:start}.col{display:grid;gap:8px;will-change:transform}.col:nth-child(3){display:none}.mural .col figure:nth-child(n){aspect-ratio:3/4;height:auto;border-radius:14px}.mural .col figure.v:nth-child(n){aspect-ratio:9/15}
+/* anos a passar no retrato */
+.retrato{position:relative}.ano{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:.16em .12em 0 var(--m);font:400 clamp(8rem,42vw,12rem)/.86 Titulo,sans-serif;color:var(--creme);background:var(--verde);width:max-content}.hist li{transition:opacity .35s}.hist li b{transition:transform .35s;transform-origin:0 100%}
+#equipa ul{display:block;margin-top:26px}#equipa li{font:400 clamp(2.5rem,11vw,6.6rem)/1 Titulo,sans-serif;text-transform:uppercase;padding:14px 0 10px;border-top:1px solid #ffffff24}
+#equipa li a{display:flex;justify-content:space-between;align-items:center}
+.grupos,.premium,.plano{border-radius:22px}.grupo h3{font-size:2.6rem}#servicos li a{padding:17px 0}.s-nome{font-size:1.2rem}.s-preco{font-size:1.35rem;color:var(--ouro2)}
+@media(min-width:900px){.capa{padding-top:70px}.sinal{padding:0 24vw}.sinal img{max-height:58vh}.fala-pe{width:min(34vw,460px)}.fala-pe .botao{flex:none;padding:0 26px}h1{font-size:clamp(4.4rem,min(7.8vw,17vh),10rem)}
+.passo{display:grid;grid-template-columns:1fr 1.1fr;align-items:center}.passo img{order:2;aspect-ratio:4/3;width:100%;left:auto}.viva .passo{display:block}.viva .passo img{inset:13% 4% auto auto;width:49%;height:77%}.passo div{width:auto}.viva .passo div{inset:0 auto 0 var(--m);width:41%;display:flex;flex-direction:column;justify-content:center}.viva .passo h2{font-size:clamp(5rem,min(8.6vw,19vh),10rem)}.viva .passo p{font-size:1.45rem;max-width:28ch}
+.mural{grid-template-columns:1fr 1fr 1fr;gap:14px;padding:0 var(--m) 260px}#trabalho{padding-bottom:0}.col{gap:14px}.col:nth-child(3){display:grid}.mural .col figure:nth-child(n){border-radius:22px}
+.retrato{position:sticky;top:0;height:100vh}.retrato img{position:static}.ano{font-size:clamp(12rem,22vw,24rem)}.hist li{padding:34px 0;opacity:.5}.hist li.on{opacity:1}.hist li b{font-size:3rem}.hist li.on b{transform:scale(1.5)}.hist li{grid-template-columns:150px 1fr}.hist li p{font-size:1.25rem}.abre{font-size:1.6rem}
+#equipa::after{display:none}#equipa img{height:min(94vh,64vw)}#equipa div.nomes{position:static;padding:var(--ar) var(--m) 0;display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:start}#equipa ul{margin:0}#equipa li{transition:padding .3s,color .3s}#equipa li:hover{padding-left:24px;color:var(--ouro2)}}
+@media(prefers-reduced-motion:reduce){.hist li{opacity:1}}
+@media(max-height:660px) and (max-width:899px){.tela{--f:41svh}#inicio h1{font-size:2.9rem}.capa{padding-top:62px}.fala-pe{margin-top:10px}.fala-pe p{font-size:1rem;line-height:1.4;margin-bottom:12px}.viva .passo h2{font-size:2.9rem}.viva .passo p{font-size:1.05rem}}
+@media(max-height:480px) and (max-width:899px){.viva .fio,.viva .passo p{display:none}}
 </style>
 </head>
 <body>
@@ -185,37 +211,28 @@ h1{font-size:clamp(4.6rem,min(8.6vw,20vh),11rem)}.fala-pe{flex:none;margin:0 0 1
   <a class="botao" href="#marcar">Marcar</a>
 </header>
 <main>
-<section id="inicio">
-  <div class="palco">
-    <div class="painel lado" data-ritmo="-.10"><video muted loop playsinline preload="none" poster="m/tesoura.webp" data-src="m/tesoura.mp4" data-so="largo" aria-hidden="true"></video></div>
-    <div class="painel meio"><video id="v-abertura" muted loop playsinline autoplay preload="auto" poster="m/abertura.webp" src="m/abertura.mp4" aria-hidden="true"></video></div>
-    <div class="painel lado" data-ritmo=".10"><video muted loop playsinline preload="none" poster="m/maquina.webp" data-src="m/maquina.mp4" data-so="largo" aria-hidden="true"></video></div>
-  </div>
-  <div class="fala">
-    <h1><span>Senta-te.</span> <span>O resto é connosco.</span></h1>
-    <div class="fala-pe">
-      <p>Corte, barba e toalha quente em Telheiras, Lisboa.</p>
-      <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="#servicos">Ver preços</a></div>
+<section id="inicio" aria-label="A visita"><div class="tela">
+  <div class="capa">
+    <div class="sinal"><img src="m/letreiro3d.webp" alt="Letreiro de latão: Colombiano Barbearia"></div>
+    <div class="fala">
+      <h1><span>Senta-te.</span> <span>O resto é connosco.</span></h1>
+      <div class="fala-pe"><p>Corte, barba e toalha quente em Telheiras, Lisboa. <a href="#opinioes"><b>5,0 no Google</b>, com 553 avaliações.</a></p>
+      <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="botao grande vaz" href="#servicos">Ver preços</a></div></div>
     </div>
   </div>
-</section>
+    <article class="passo"><img loading="lazy" data-foco="0.6,0.3" src="m/conversa-1600.webp" srcset="m/conversa-800.webp 800w,m/conversa-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Barbeiro a ouvir o cliente em frente ao espelho" style="object-position:60% 30%"><div><h2>Primeiro, ouvimos</h2><p>Como usas o cabelo, o que te incomoda e o que queres mudar. Só depois pegamos na tesoura.</p></div></article>
+    <article class="passo"><img loading="lazy" data-foco="0.5,0.5" src="m/pente-1600.webp" srcset="m/pente-800.webp 800w,m/pente-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Barbeiro concentrado a cortar cabelo encaracolado"><div><h2>Depois, o corte</h2><p>À tesoura ou à máquina, adaptado ao teu tipo de cabelo e à forma como o penteias.</p></div></article>
+    <article class="passo"><img loading="lazy" data-foco="0.5,0.7" src="m/espuma-1600.webp" srcset="m/espuma-800.webp 800w,m/espuma-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Alejandro a massajar a barba de um cliente com espuma" style="object-position:50% 70%"><div><h2>Toalha quente e espuma</h2><p>Esfoliação, massagem e calor. A pele descansa antes da lâmina.</p></div></article>
+    <article class="passo"><img loading="lazy" data-foco="0.3,0.5" src="m/navalha-1600.webp" srcset="m/navalha-800.webp 800w,m/navalha-1600.webp 1600w" sizes="(min-width:900px) 60vw,180vw" alt="Barba feita à navalha" style="object-position:30% 50%"><div><h2>A navalha, com calma</h2><p>Contornos limpos e barba alinhada ao desenho do teu rosto.</p></div></article>
+    <article class="passo"><img loading="lazy" data-foco="0.5,0.5" src="m/espelho-1600.webp" srcset="m/espelho-800.webp 800w,m/espelho-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Alejandro a mostrar o resultado ao cliente num espelho"><div><h2>E o espelho</h2><p>Vês de todos os lados e levas para casa a forma de o repetir.</p></div></article>
+  <canvas aria-hidden="true"></canvas>
+  <div class="fio" aria-hidden="true"><i></i></div>
+</div></section>
 
 <div id="factos">
-  <a href="#opinioes"><b>5,0</b><span>no Google, com 553 avaliações</span></a>
   <a href="#visita"><b id="estado">10h às 20h</b><span id="estado-txt">de segunda a sexta</span></a>
   <a href="#visita"><b>Telheiras</b><span>Rua Professor Francisco Gentil 24B</span></a>
 </div>
-
-<section id="ritual" aria-label="Como é uma visita">
-  <div class="cena">
-    <article class="passo on"><img src="m/conversa-1600.webp" srcset="m/conversa-800.webp 800w,m/conversa-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Barbeiro a ouvir o cliente em frente ao espelho" style="object-position:60% 30%"><div><h2>Primeiro, ouvimos</h2><p>Como usas o cabelo, o que te incomoda e o que queres mudar. Só depois pegamos na tesoura.</p></div></article>
-    <article class="passo"><img src="m/pente-1600.webp" srcset="m/pente-800.webp 800w,m/pente-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Barbeiro concentrado a cortar cabelo encaracolado"><div><h2>Depois, o corte</h2><p>À tesoura ou à máquina, adaptado ao teu tipo de cabelo e à forma como o penteias.</p></div></article>
-    <article class="passo"><img src="m/espuma-1600.webp" srcset="m/espuma-800.webp 800w,m/espuma-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Alejandro a massajar a barba de um cliente com espuma" style="object-position:50% 70%"><div><h2>Toalha quente e espuma</h2><p>Esfoliação, massagem e calor. A pele descansa antes da lâmina.</p></div></article>
-    <article class="passo"><img src="m/navalha-1600.webp" srcset="m/navalha-800.webp 800w,m/navalha-1600.webp 1600w" sizes="(min-width:900px) 60vw,180vw" alt="Barba feita à navalha" style="object-position:30% 50%"><div><h2>A navalha, com calma</h2><p>Contornos limpos e barba alinhada ao desenho do teu rosto.</p></div></article>
-    <article class="passo"><img src="m/espelho-1600.webp" srcset="m/espelho-800.webp 800w,m/espelho-1600.webp 1600w" sizes="(min-width:900px) 60vw,100vw" alt="Alejandro a mostrar o resultado ao cliente num espelho"><div><h2>E o espelho</h2><p>Vês de todos os lados e levas para casa a forma de o repetir.</p></div></article>
-    <div class="fio" aria-hidden="true"><i></i></div>
-  </div>
-</section>
 
 <section id="servicos">
   <div class="cab"><h2>Serviços e preços</h2><p>Toca num serviço para o levar para a marcação.</p></div>
@@ -229,18 +246,15 @@ h1{font-size:clamp(4.6rem,min(8.6vw,20vh),11rem)}.fala-pe{flex:none;margin:0 0 1
 
 <section id="trabalho">
   <div class="cab"><h2>Saído destas cadeiras</h2><a class="liga" href="https://www.instagram.com/barbeariadocolombiano_/" target="_blank" rel="noopener">@barbeariadocolombiano_</a></div>
-  <div class="mural">
-    <figure class="alto"><video muted loop playsinline preload="none" poster="m/resultado.webp" data-src="m/resultado.mp4" aria-label="Resultado de um corte clássico, com o letreiro da casa ao fundo"></video></figure>
-    <figure><img src="m/caracois-800.webp" alt="Cabelo encaracolado com risco desenhado na lateral" loading="lazy"></figure>
-    <figure class="largo"><img src="m/cadeiras-1600.webp" srcset="m/cadeiras-800.webp 800w,m/cadeiras-1600.webp 1152w" sizes="(min-width:900px) 50vw,100vw" alt="Cadeiras verdes em capitoné e azulejo verde" loading="lazy" style="object-position:50% 62%"></figure>
-    <figure class="alto"><video muted loop playsinline preload="none" poster="m/acabamento.webp" data-src="m/acabamento.mp4" aria-label="Corte e acabamento à tesoura"></video></figure>
-    <figure><img src="m/veado-800.webp" alt="O veado de cachecol, na parede da barbearia" loading="lazy"></figure>
-    <figure class="largo"><img src="m/salapb-800.webp" srcset="m/salapb-800.webp 800w,m/salapb-1600.webp 1200w" sizes="(min-width:900px) 50vw,100vw" alt="Três barbeiros a trabalhar lado a lado" loading="lazy" style="object-position:50% 45%"></figure>
-  </div>
+<div class="mural">
+<div class="col" data-v="-1"><figure class="v"><video muted loop playsinline preload="none" poster="m/resultado.webp" data-src="m/resultado.mp4" aria-label="Resultado de um corte clássico"></video></figure><figure><img src="m/caracois-800.webp" alt="Cabelo encaracolado com risco desenhado na lateral" loading="lazy"></figure><figure><img src="m/salapb-1600.webp" alt="Três barbeiros a trabalhar lado a lado" loading="lazy"></figure></div>
+<div class="col" data-v="1"><figure><img src="m/veado-800.webp" alt="O veado de cachecol, na parede da barbearia" loading="lazy"></figure><figure class="v"><video muted loop playsinline preload="none" poster="m/maquina.webp" data-src="m/maquina.mp4" aria-label="Corte à máquina"></video></figure><figure><img src="m/cadeiras-1600.webp" alt="Cadeiras verdes em capitoné e azulejo verde" loading="lazy"></figure></div>
+<div class="col" data-v="-1"><figure class="v"><video muted loop playsinline preload="none" poster="m/acabamento.webp" data-src="m/acabamento.mp4" aria-label="Corte e acabamento à tesoura"></video></figure><figure><img src="m/riso-800.webp" alt="Barbeiro a sorrir" loading="lazy"></figure><figure class="v"><video muted loop playsinline preload="none" poster="m/tesoura.webp" data-src="m/tesoura.mp4" aria-label="Corte à tesoura"></video></figure></div>
+</div>
 </section>
 
 <section id="alejandro">
-  <div class="retrato"><img src="m/alejandro-1600.webp" srcset="m/alejandro-800.webp 800w,m/alejandro-1600.webp 1066w" sizes="(min-width:900px) 50vw,100vw" alt="Alejandro Rendón sentado numa das cadeiras verdes da barbearia" loading="lazy"></div>
+  <div class="retrato"><b class="ano" aria-hidden="true">1999</b><img src="m/alejandro-1600.webp" srcset="m/alejandro-800.webp 800w,m/alejandro-1600.webp 1066w" sizes="(min-width:900px) 50vw,100vw" alt="Alejandro Rendón sentado numa das cadeiras verdes da barbearia" loading="lazy"></div>
   <div class="hist">
     <h2>De Salgar a Telheiras</h2>
     <p class="abre">Alejandro Rendón aprendeu o ofício na Colômbia, ensinou-o no Brasil e trouxe-o para Lisboa.</p>
@@ -256,7 +270,7 @@ h1{font-size:clamp(4.6rem,min(8.6vw,20vh),11rem)}.fala-pe{flex:none;margin:0 0 1
 
 <section id="equipa">
   <img src="m/equipa-1600.webp" srcset="m/equipa-800.webp 800w,m/equipa-1600.webp 1600w" sizes="100vw" alt="Equipa da Barbearia do Colombiano, de preto, sentada à porta da casa" loading="lazy">
-  <div><h2>Escolhe o teu barbeiro</h2><ul><li>Alejandro Rendón</li><li>Matheus Moreira</li><li>Johny Melo</li><li>Samuel Leandro</li><li>Diego Oliveira</li></ul></div>
+  <div class="nomes"><h2>Escolhe o teu barbeiro</h2><ul><li>Alejandro Rendón</li><li>Matheus Moreira</li><li>Johny Melo</li><li>Samuel Leandro</li><li>Diego Oliveira</li></ul></div>
 </section>
 
 <section id="opinioes">
@@ -300,15 +314,29 @@ h1{font-size:clamp(4.6rem,min(8.6vw,20vh),11rem)}.fala-pe{flex:none;margin:0 0 1
 </footer>
 <div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:+351924013128">Ligar</a></div>
 <script>window.D={"whatsapp": "351924013128", "horario": {"1": [10, 20], "2": [10, 20], "3": [10, 20], "4": [10, 20], "5": [10, 20], "6": null, "0": [10, 18]}, "premium": [["Corte com o Alejandro", "20", 45], ["Barba com o Alejandro", "17", 45], ["Corte e barba com o Alejandro", "35", 90]], "nome": "Barbearia do Colombiano"};
+/* abertura: letreiro em 3D e corredor de quadros; sem 3D ficam as imagens */
+{const q=s=>document.querySelector(s),S=q('#inicio'),T=S.querySelector('.tela'),C=S.querySelector('canvas'),K=S.querySelector('.capa'),SI=S.querySelector('.sinal img'),PA=[...S.querySelectorAll('.passo')],FI=S.querySelector('.fio'),cl=v=>Math.min(1,Math.max(0,v)),N=PA.length,TOT=N+.35,calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calmo){S.classList.add('viva');S.style.height=TOT*88+100+'vh';let alvo=0,at=-1,corre=0,pal=null,mx=0,my=0,ax=0,ay=0,ant=-2;
+const sem3d=()=>{pal=null;C.style.display='none';S.classList.remove('com3d')};
+const pinta=u=>{const i=u<.96?-1:Math.max(0,Math.min(N-1,Math.round(u)-1));if(i!==ant){ant=i;PA.forEach((p,n)=>p.classList.toggle('on',n===i))}K.style.setProperty('--k',cl(u*2.4).toFixed(3));K.style.visibility=u>.6?'hidden':'';FI.style.setProperty('--p',cl((u-.6)/(N-.6)).toFixed(3));FI.style.opacity=u>.6?1:0;
+if(pal){const w=T.clientWidth,h=T.clientHeight,l=w>=900,s=SI.getBoundingClientRect(),t=T.getBoundingClientRect();pal.pinta(u,w,h,l?{x:w*.47,y:h*.13,w:w*.49,h:h*.77}:{x:w*.045,y:76,w:w*.91,h:h*(h<660?.41:.5)-30},{x:s.left-t.left,y:s.top-t.top,w:s.width,h:s.height},ax,ay)}};
+const gira=()=>{if(corre)return;corre=1;const f=()=>{const d=alvo-at;at=at<0||Math.abs(d)>2.5||Math.abs(d)<.0012?alvo:at+d*.16;ax+=(mx-ax)*.07;ay+=(my-ay)*.07;try{pinta(at)}catch(e){sem3d()}if(at!==alvo||Math.abs(mx-ax)+Math.abs(my-ay)>.004)requestAnimationFrame(f);else corre=0};requestAnimationFrame(f)};
+if(matchMedia('(hover:hover)').matches)S.addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1;gira()});
+const n=navigator;if(!((n.deviceMemory&&n.deviceMemory<2)||(n.connection&&n.connection.saveData))){C.addEventListener('webglcontextlost',sem3d);const g=innerWidth>=900?'1600':'800';import('./m/palco3d.js').then(m=>m.monta(C,PA.map(p=>{const i=p.querySelector('img');return{src:i.getAttribute('src').replace('1600',g),foco:i.dataset.foco.split(',').map(Number)}}),()=>{at-=1e-4;gira()})).then(p=>{pal=p;S.classList.add('com3d');at-=1e-4;gira()}).catch(sem3d)}
+addEventListener('resize',()=>{at-=1e-4;gira()});
+const M=[...document.querySelectorAll('.col')],MU=q('.mural'),AN=q('.ano'),LI=[...document.querySelectorAll('.hist li')];
+window.cenaExtra=()=>{const h=innerHeight;let r=S.getBoundingClientRect();if(r.bottom>-h){const v=cl(-r.top/(r.height-h))*TOT;if(v!==alvo||at===-1){alvo=v;gira()}}
+r=MU.getBoundingClientRect();if(r.top<h&&r.bottom>0){const p=(h/2-r.top-r.height/2)/(h+r.height);M.forEach(c=>c.style.transform=`translate3d(0,${((p*c.dataset.v+.5)*(innerWidth>=900?260:100)).toFixed(1)}px,0)`)}
+let a=0;LI.forEach((l,i)=>{const b=l.getBoundingClientRect();if(b.top<h*.62)a=i});LI.forEach((l,i)=>l.classList.toggle('on',i===a));const t=LI[a].querySelector('b').textContent;if(AN.textContent!==t)AN.textContent=t}}}
 (()=>{'use strict';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,largo=matchMedia('(min-width:900px)');
 /* sem zoom no telemóvel, sem prejudicar o scroll */
 ['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
 /* vídeos: só carregam perto do ecrã e só tocam à vista */
 const tocar=v=>{if(calmo)return;if(!v.src&&v.dataset.src)v.src=v.dataset.src;const p=v.play();p&&p.catch(()=>{})};
-if(calmo)$('#v-abertura').pause();
-const vis=new Set(),io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:i})=>{if(i&&!(v.dataset.so==='largo'&&!largo.matches)){vis.add(v);tocar(v)}else{vis.delete(v);v.pause()}}),{rootMargin:'15% 0px'});
-$$('video').forEach(v=>{v.muted=true;io.observe(v)});
+if(calmo)$$('video[autoplay]').forEach(v=>v.pause());
+const vis=new Set(),io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:i})=>{if(i&&!(v.dataset.so&&(v.dataset.so==='largo')!==largo.matches)){vis.add(v);tocar(v)}else{vis.delete(v);v.pause()}}),{rootMargin:'15% 0px'});
+$$('video:not([data-cena])').forEach(v=>{v.muted=true;io.observe(v)});
 /* poupança de energia no iPhone recusa o autoplay: tenta ao primeiro toque */
 addEventListener('touchend',()=>vis.forEach(v=>v.paused&&tocar(v)),{once:true,passive:true});
 /* scroll */
@@ -316,31 +344,35 @@ const topo=$('#topo'),barra=$('#barra'),rit=$('#ritual'),cena=$('.cena'),ps=$$('
 const quadro=()=>{pede=0;const y=scrollY,h=innerHeight;topo.classList.toggle('cheio',y>h*.8);
  const m=mar.getBoundingClientRect();barra.classList.toggle('on',y>h*.8&&(m.top>h*.7||m.bottom<h*.2));
  if(largo.matches&&!calmo&&y<h*1.1)lados.forEach(l=>l.firstElementChild.style.transform=`translateY(${y*l.dataset.ritmo}px)`);
- const r=rit.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-h)));cena.style.setProperty('--p',p.toFixed(3));
+ window.cenaExtra&&cenaExtra(calmo);if(!rit)return;const r=rit.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-h)));cena.style.setProperty('--p',p.toFixed(3));
  const i=Math.min(ps.length-1,Math.floor(p*ps.length));if(i!==at){ps[at].classList.remove('on');ps[i].classList.add('on');at=i}};
 const mov=()=>{if(!pede)pede=requestAnimationFrame(quadro)};addEventListener('scroll',mov,{passive:true});addEventListener('resize',mov);quadro();
-/* aberto agora, na hora de Lisboa */
-const agora=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Lisbon'})),H=D.horario;
-{const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
- if(h&&t>=h[0]&&t<h[1]){a='Aberto agora';b=`até às ${h[1]}:00`}
- else if(h&&t<h[0]){a='Abre hoje';b=`às ${h[0]}:00`}
- else{let k=1;while(!H[(d+k)%7])k++;const x=(d+k)%7;a='Fechado agora';b=`abre ${k===1?'amanhã':nm[x]} às ${H[x][0]}:00`}
+/* aberto agora, na hora de Lisboa (dia sem informação: undefined; fechado: null) */
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const agora=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Lisbon'})),H=D.horario,pares=h=>h?h.reduce((r,v,i)=>i%2?r:[...r,[v,h[i+1]]],[]):[],hm=v=>`${Math.floor(v)}:${v%1?'30':'00'}`;
+if($('#estado')){const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
+ const P=pares(h),ab=P.find(x=>t>=x[0]&&t<x[1]),px=P.find(x=>t<x[0]);
+ if(ab){a='Aberto agora';b=`até às ${hm(ab[1])}`}
+ else if(px){a=px===P[0]?'Abre hoje':'Reabre hoje';b=`às ${hm(px[0])}`}
+ else if(h===undefined){a=cap(nm[d]);b='confirma o horário por telefone'}
+ else{let k=1;while(!H[(d+k)%7])k++;const x=(d+k)%7;a='Fechado agora';b=`abre ${k===1?'amanhã':nm[x]} às ${hm(H[x][0])}`}
  $('#estado').textContent=a;$('#estado-txt').textContent=b;const l=$(`dl [data-dia="${d}"]`);l&&l.classList.add('hoje')}
-/* marcação */
-const S=$('#q-servico'),B=$('#q-barbeiro'),qd=$('#q-dia'),qh=$('#q-hora'),R=$('#resumo'),E=$('#enviar'),prem=new Set(D.premium.map(p=>p[0]));let dia=null,hora=null;
+/* marcação (casas sem WhatsApp não têm formulário) */
+if(!$('#q-servico'))return;
+const S=$('#q-servico'),B=$('#q-barbeiro'),qd=$('#q-dia'),qh=$('#q-hora'),R=$('#resumo'),E=$('#enviar'),prem=new Set((D.premium||[]).map(p=>p[0]));let dia=null,hora=null;
 const n0=agora(),dias=[];for(let k=0;dias.length<10;k++){const x=new Date(n0);x.setDate(x.getDate()+k);dias.push(x)}
-const cap=s=>s[0].toUpperCase()+s.slice(1),sem=x=>x.toLocaleDateString('pt-PT',{weekday:'short'}).replace('.',''),dm=x=>x.toLocaleDateString('pt-PT',{day:'numeric',month:'long'});
-const horas=x=>{const h=H[x.getDay()];if(!h)return[];const r=[],hj=x.toDateString()===n0.toDateString(),t=n0.getHours()+n0.getMinutes()/60;for(let q=h[0];q<h[1];q+=.5)if(!hj||q>t+.5)r.push(`${Math.floor(q)}:${q%1?'30':'00'}`);return r};
+const sem=x=>x.toLocaleDateString('pt-PT',{weekday:'short'}).replace('.',''),dm=x=>x.toLocaleDateString('pt-PT',{day:'numeric',month:'long'});
+const horas=x=>{const h=H[x.getDay()];if(!h)return[];const r=[],hj=x.toDateString()===n0.toDateString(),t=n0.getHours()+n0.getMinutes()/60;for(const[i,f]of pares(h))for(let q=i;q<f;q+=.5)if(!hj||q>t+.5)r.push(hm(q));return r};
 const botoes=(el,l,sel,f)=>{el.replaceChildren(...l.map(([v,html,off])=>{const b=document.createElement('button');b.type='button';b.innerHTML=html;b.disabled=!!off;b.setAttribute('aria-pressed',v===sel);b.onclick=()=>{$$('button',el).forEach(o=>o.setAttribute('aria-pressed',o===b));f(v)};return b}))};
 const verHoras=()=>{const l=horas(dia);if(!l.includes(hora))hora=null;botoes(qh,l.map(h=>[h,h]),hora,h=>{hora=h;resumo()})};
-const resumo=()=>{const s=S.value,b=B.value,q=dia&&hora?`${cap(sem(dia))}, ${dm(dia)}, às ${hora}`:null;
+const resumo=()=>{const s=S.value,b=B?B.value:'',q=dia&&hora?`${cap(sem(dia))}, ${dm(dia)}, às ${hora}`:null;
  R.textContent=q?`${s}${b?' com '+b:''}. ${q}.`.replace(/com o Alejandro com .*?\./,'com o Alejandro.'):`${s}. Falta escolher a hora.`;
  const sv=prem.has(s)||!b?s:`${s} com ${b}`;
  E.href='https://wa.me/'+D.whatsapp+'?text='+encodeURIComponent(q?`Olá! Queria marcar: ${sv}. ${q}. Têm vaga?`:`Olá! Queria marcar: ${sv}. Que horas têm livres?`)};
-const serv=()=>{const p=prem.has(S.value);if(p)B.value=B.options[1].value;B.disabled=p;resumo()};
-S.onchange=serv;B.onchange=resumo;
+const serv=()=>{const p=prem.has(S.value);if(B){if(p)B.value=B.options[1].value;B.disabled=p}resumo()};
+S.onchange=serv;if(B)B.onchange=resumo;
 dia=dias.find(x=>horas(x).length);
-botoes(qd,dias.map(x=>[x,`${cap(sem(x))}<small>${x.getDate()}/${x.getMonth()+1}${H[x.getDay()]?'':' fechado'}</small>`,!horas(x).length]),dia,x=>{dia=x;verHoras();resumo()});verHoras();
+botoes(qd,dias.map(x=>[x,`${cap(sem(x))}<small>${x.getDate()}/${x.getMonth()+1}${H[x.getDay()]===null?' fechado':''}</small>`,!horas(x).length]),dia,x=>{dia=x;verHoras();resumo()});verHoras();
 $$('[data-servico]').forEach(a=>a.addEventListener('click',()=>{S.value=a.dataset.servico;serv()}));serv();
 })();
 </script>

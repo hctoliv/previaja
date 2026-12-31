@@ -21,28 +21,16 @@
   <a class="botao" href="#marcar">Marcar</a>
 </header>
 <main>
-<section id="inicio">
-  <div class="teto" aria-hidden="true"></div>
-  <div class="hexas">
-    <div class="hx e"><div><img src="m/degrade.webp" alt="" width="1080" height="1920"></div></div>
-    <div class="hx c"><div><video muted loop playsinline autoplay preload="auto" poster="m/abertura.webp" src="m/abertura.mp4" aria-label="O poste da Big Boss a rodar e barbeiros a trabalhar"></video></div></div>
-    <div class="hx d"><div><img src="m/caracois.webp" alt="" width="1080" height="1920"></div></div>
-  </div>
-  <div class="fala">
-    <img class="logo" src="m/logo.svg" alt="Big Boss Barber Shop" width="440" height="540">
-    <h1><small>Muito mais que uma</small> <span><em>BAR</em>bearia</span></h1>
-    <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="liga" href="#servicos">Ver serviços</a></div>
-  </div>
-</section>
-<section id="favo" aria-label="Na cadeira">
-  <div class="tela"><div class="teto" aria-hidden="true"></div>
-    <article><div class="foto"><img src="m/capa.webp" alt="Cliente com a capa preta da Big Boss, de logótipo grande ao peito" style="object-position:50% 78%"></div><div class="dito"><h2>Veste a capa</h2><p>O logótipo ao peito e a cadeira só para ti.</p></div></article>
-    <article><div class="foto"><img src="m/degrade.webp" alt="Degradê e barba acabados, de perfil"></div><div class="dito"><h2>Degradê no ponto</h2><p>Linha limpa, da nuca à barba.</p></div></article>
-    <article><div class="foto"><video muted loop playsinline preload="none" poster="m/navalha.webp" data-src="m/navalha.mp4" aria-label="Barba feita à navalha, vista de cima"></video></div><div class="dito"><h2>Barba à navalha</h2><p>Cadeira para trás e mão firme.</p></div></article>
-    <article><div class="foto"><img src="m/caracois.webp" alt="Cabelo encaracolado com degradê nas laterais" style="object-position:50% 30%"></div><div class="dito"><h2>Caracóis também</h2><p>Volume em cima, laterais bem curtas.</p></div></article>
-    <svg class="neon" aria-hidden="true"><path/><path/></svg>
-  </div>
-</section>
+<section id="inicio"><div class="tela">
+  <div class="capa"><div class="sinal"><img src="m/palco.webp" alt="Logótipo da Big Boss Barber Shop em frente a um favo de luzes" fetchpriority="high"></div>
+    <div class="fala"><h1><small>Muito mais que uma</small> <span><em>BAR</em>bearia</span></h1><p>Corte e barba à navalha, debaixo das luzes hexagonais da casa.</p><div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="botao grande vaz" href="#servicos">Ver serviços</a></div></div></div>
+    <article class="passo"><img src="m/capa.webp" alt="Cliente com a capa preta da Big Boss, de logótipo grande ao peito" loading="lazy" data-foco="0.5,0.78" style="object-position:50% 78%"><div><h2>Veste a capa</h2><p>O logótipo ao peito e a cadeira só para ti.</p></div></article>
+    <article class="passo"><img src="m/degrade.webp" alt="Degradê e barba acabados, de perfil" loading="lazy" data-foco="0.5,0.5" style="object-position:50% 50%"><div><h2>Degradê no ponto</h2><p>Linha limpa, da nuca à barba.</p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/navalha.webp" data-src="m/navalha.mp4" aria-label="Barba feita à navalha, vista de cima" data-foco="0.5,0.5" style="object-position:50% 50%"></video><div><h2>Barba à navalha</h2><p>Cadeira para trás e mão firme.</p></div></article>
+    <article class="passo"><img src="m/caracois.webp" alt="Cabelo encaracolado com degradê nas laterais" loading="lazy" data-foco="0.5,0.3" style="object-position:50% 30%"><div><h2>Caracóis também</h2><p>Volume em cima, laterais bem curtas.</p></div></article>
+  <canvas aria-hidden="true"></canvas><div class="fio" aria-hidden="true"><i></i></div>
+</div></section>
+
 <section id="servicos">
   <figure><video muted loop playsinline preload="none" poster="m/poste.webp" data-src="m/poste.mp4" aria-label="Poste de barbeiro a rodar junto à parede de tijolo"></video></figure>
   <div class="oficio"><h2>O que vai ser?</h2><ul class="lista">{{GRUPOS}}</ul><a class="liga" href="#marcar">Escolher dia e hora {{SETA}}</a></div>

@@ -21,12 +21,15 @@
   <a class="botao" href="{{BOOKSY}}" target="_blank" rel="noopener">Marcar</a>
 </header>
 <main>
-<section id="chapa" aria-label="Na cadeira"><div class="tela">
-<article><div class="foto"><video muted loop playsinline autoplay preload=auto src="m/abertura.mp4" poster="m/abertura.webp" aria-label="Barbeiro a trabalhar em frente à chapa ondulada e ao jardim vertical"></video></div><div class="dito"><h1>Danniel<br>Sampaio</h1><p>Barbearia em Famalicão.</p><div class="acoes"><a class="botao grande" href="{{BOOKSY}}" target="_blank" rel="noopener">Marcar hora {{SETA}}</a><a class="liga" href="#servicos">Ver preços</a></div></div></article>
-<article><div class="foto"><video muted loop playsinline preload=none data-src="m/barba.mp4" poster="m/barba.webp" aria-label="Barbeiro a mostrar a barba acabada, debaixo das luzes em hexágono"></video></div><div class="dito"><h2>Cabelo e barba</h2><p><b>18 a 30 €</b> conforme o barbeiro.</p></div></article>
-<article><div class="foto"><img src="m/corte-texturizado.webp" alt="Corte texturizado com degradê, a ser acabado à tesoura"></div><div class="dito"><h2>Corte</h2><p><b>13 a 20 €</b> com ou sem shaver.</p></div></article>
-<article><div class="foto"><video muted loop playsinline preload=none data-src="m/deitado.mp4" poster="m/deitado.webp" aria-label="Cliente recostado na cadeira durante o serviço"></video></div><div class="dito"><h2>Experiência única</h2><p><b>35 €</b> por 1 h 15: lavagem, corte, barba com toalha quente e black mask.</p></div></article>
-<canvas aria-hidden="true"></canvas></div></section>
+<section id="inicio"><div class="tela">
+  <div class="capa"><div class="sinal"><img src="m/palco.webp" alt="Nome Danniel Sampaio sobre a chapa ondulada da barbearia" fetchpriority="high"></div>
+    <div class="fala"><h1>Danniel<br>Sampaio</h1><p>Barbearia em Famalicão. Corte, barba e a experiência completa.</p><div class="acoes"><a class="botao grande" href="{{BOOKSY}}" target="_blank" rel="noopener">Marcar hora {{SETA}}</a><a class="botao grande vaz" href="#servicos">Ver preços</a></div></div></div>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/barba.webp" data-src="m/barba.mp4" aria-label="Barbeiro a mostrar a barba acabada, debaixo das luzes em hexágono" data-foco="0.5,0.45" style="object-position:50% 45%"></video><div><h2>Cabelo e barba</h2><p><b>18 a 30 €</b>Conforme o barbeiro.</p></div></article>
+    <article class="passo"><img src="m/corte-texturizado.webp" alt="Corte texturizado com degradê, a ser acabado à tesoura" loading="lazy" data-foco="0.5,0.45" style="object-position:50% 45%"><div><h2>Corte</h2><p><b>13 a 20 €</b>Com ou sem shaver.</p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/deitado.webp" data-src="m/deitado.mp4" aria-label="Cliente recostado na cadeira durante o serviço" data-foco="0.5,0.4" style="object-position:50% 40%"></video><div><h2>Experiência única</h2><p><b>35 €</b>1 h 15 de lavagem, corte, barba com toalha quente e black mask.</p></div></article>
+  <canvas aria-hidden="true"></canvas><div class="fio" aria-hidden="true"><i></i></div>
+</div></section>
+
 <section id="servicos">
   <div class="cab"><h2>Preços</h2><p>Onde há dois valores, o preço depende do barbeiro.</p></div>
   <ul class="lista">{{GRUPOS}}</ul>

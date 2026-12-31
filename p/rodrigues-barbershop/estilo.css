@@ -188,3 +188,23 @@ body{font-size:18.5px}h2{font-size:clamp(2.7rem,6vw,6rem)}h1{font-size:clamp(3re
 }
 @media(max-height:640px) and (max-width:899px){.dito h2{font-size:2.7rem}.dito b{font-size:2.3rem}h1{font-size:2.9rem}}
 .nota b{line-height:1.2}#topo nav{font-weight:600;text-shadow:0 1px 8px #000}blockquote p{font-weight:600}
+
+/* ===== palco 3D ===== */
+#inicio{display:block;height:auto;min-height:0;overflow:visible;position:relative}#inicio::after,.tela::after,.tela::before{display:none!important}
+.capa{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding-top:74px}.sinal{flex:1;min-height:0;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;padding:6px 6vw}.sinal img{width:100%;height:100%;object-fit:contain;max-height:56vh}
+.capa .fala{position:relative;inset:auto;transform:none;height:auto;text-align:left;display:block;min-height:0;width:100%;padding:0 var(--m) calc(22px + env(safe-area-inset-bottom))}#inicio h1{font-size:var(--h1,3.4rem);white-space:normal}.capa .fala p{margin:12px 0 18px;max-width:36ch;font-size:1.08rem}.capa .acoes{gap:10px;margin:0;flex-wrap:nowrap}.capa .botao{flex:1;padding:0 12px}
+.passo{position:relative}.passo img,.passo video{aspect-ratio:1}.passo>div{text-align:left;padding:22px var(--m) 60px}.fio,#inicio canvas{display:none}
+#inicio.viva .tela{min-height:0}.viva .tela{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--fundo,var(--preto))}.viva .capa{position:absolute;inset:0;min-height:0;z-index:2}.viva .capa .fala{opacity:calc(1 - var(--k,0));transform:translateY(calc(var(--k,0)*-40px))}.viva .sinal img{opacity:calc(1 - var(--k,0))}.com3d .sinal img{visibility:hidden}
+.viva .passo{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .1s,visibility 0s .1s}.viva .passo.on{opacity:1;visibility:visible;transition:opacity .3s .08s}.viva .passo img,.viva .passo video{position:absolute;inset:76px 4.5% auto;width:91%;height:calc(var(--f,50svh) - 30px);aspect-ratio:auto}.com3d .passo img,.com3d .passo video{opacity:0;pointer-events:none}
+.viva .passo>div{position:absolute;z-index:3;inset:calc(var(--f,50svh) + 72px) var(--m) auto;padding:0}.passo h2{font-size:var(--h2,3.4rem);margin-bottom:12px}.passo p{font-size:1.15rem;max-width:32ch}
+#inicio.com3d canvas{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;animation:luz .5s}@keyframes luz{from{opacity:0}}
+.fio i{display:block;height:100%;background:var(--ouro);transform-origin:left;transform:scaleX(var(--p,0))}.viva .fio{display:block;position:absolute;z-index:3;left:var(--m);right:var(--m);bottom:calc(86px + env(safe-area-inset-bottom));height:2px;background:#ffffff2e;transition:opacity .3s}
+#topo .marca img{opacity:1}
+@media(min-width:900px){.capa{padding-top:78px}.sinal{padding:0 var(--m)}.sinal img{max-height:none}.capa .fala{display:grid;grid-template-columns:1fr auto;align-items:end;gap:0 60px;padding-bottom:44px}.capa .fala h1{grid-row:1/3}#inicio h1{font-size:var(--h1g,clamp(4.4rem,min(7.8vw,17vh),10rem))}.capa .fala p{font-size:1.2rem}.capa .botao{flex:none;padding:0 28px}
+.passo{display:grid;grid-template-columns:1fr 1.1fr;align-items:center}.passo img,.passo video{order:2}.viva .passo{display:block}.viva .passo img,.viva .passo video{inset:13% 4% auto auto;width:49%;height:77%}.viva .passo>div{inset:0 auto 0 var(--m);width:41%;display:flex;flex-direction:column;justify-content:center}.passo h2{font-size:var(--h2g,clamp(5rem,min(8.6vw,19vh),10rem));margin-bottom:22px}.passo p{font-size:1.45rem;max-width:28ch}.viva .fio{right:auto;width:28%;bottom:9vh}}
+@media(max-height:660px) and (max-width:899px){.tela{--f:41svh}#inicio h1{font-size:var(--h1p,2.9rem)}.capa{padding-top:62px}.capa .fala p{font-size:1rem;line-height:1.4;margin:8px 0 12px}.passo h2{font-size:var(--h2p,2.9rem)}.passo p{font-size:1.05rem}}
+@media(max-height:480px) and (max-width:899px){.viva .fio,.viva .passo p{display:none}}
+#detalhes figure{overflow:hidden}blockquote p span{transition:opacity .25s}.nota b{font-variant-numeric:tabular-nums}
+.passo p b{display:block;font:400 min(15vw,4rem)/1 Titulo,sans-serif;color:var(--ouro2);margin:0 0 8px}@media(min-width:900px){.passo p b{font-size:clamp(4.6rem,min(7.6vw,18vh),9.4rem);margin:4px 0 16px}}@media(max-height:660px) and (max-width:899px){.passo p b{font-size:2.8rem}}
+
+:root{--h1:min(12.4vw,3.3rem);--h1p:2.6rem;--h1g:clamp(3.8rem,min(6.4vw,14vh),8.4rem);--h2:min(12vw,3.2rem);--h2p:2.4rem;--h2g:clamp(3.8rem,min(5.8vw,13vh),7.4rem);--fundo:#12070a}

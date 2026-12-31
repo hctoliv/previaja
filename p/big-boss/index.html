@@ -159,6 +159,28 @@ h1 small{font-size:clamp(2rem,min(4.2vw,7.5svh),5rem)}h1 span{font-size:clamp(8r
 #topo::before{display:none}
 #marcar .liga{color:#17110d;text-decoration-color:currentColor}.info h2{font-size:clamp(2.8rem,6vw,6rem)!important}
 .hexas .e img,.hexas .d img{filter:brightness(.62)}
+
+/* ===== palco 3D ===== */
+#inicio{display:block;height:auto;min-height:0;overflow:visible;position:relative}#inicio::after,.tela::after,.tela::before{display:none!important}
+.capa{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding-top:74px}.sinal{flex:1;min-height:0;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;padding:6px 6vw}.sinal img{width:100%;height:100%;object-fit:contain;max-height:56vh}
+.capa .fala{position:relative;inset:auto;transform:none;height:auto;text-align:left;display:block;min-height:0;width:100%;padding:0 var(--m) calc(22px + env(safe-area-inset-bottom))}#inicio h1{font-size:var(--h1,3.4rem);white-space:normal}.capa .fala p{margin:12px 0 18px;max-width:36ch;font-size:1.08rem}.capa .acoes{gap:10px;margin:0;flex-wrap:nowrap}.capa .botao{flex:1;padding:0 12px}
+.passo{position:relative}.passo img,.passo video{aspect-ratio:1}.passo>div{text-align:left;padding:22px var(--m) 60px}.fio,#inicio canvas{display:none}
+#inicio.viva .tela{min-height:0}.viva .tela{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--fundo,var(--preto))}.viva .capa{position:absolute;inset:0;min-height:0;z-index:2}.viva .capa .fala{opacity:calc(1 - var(--k,0));transform:translateY(calc(var(--k,0)*-40px))}.viva .sinal img{opacity:calc(1 - var(--k,0))}.com3d .sinal img{visibility:hidden}
+.viva .passo{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .1s,visibility 0s .1s}.viva .passo.on{opacity:1;visibility:visible;transition:opacity .3s .08s}.viva .passo img,.viva .passo video{position:absolute;inset:76px 4.5% auto;width:91%;height:calc(var(--f,50svh) - 30px);aspect-ratio:auto}.com3d .passo img,.com3d .passo video{opacity:0;pointer-events:none}
+.viva .passo>div{position:absolute;z-index:3;inset:calc(var(--f,50svh) + 72px) var(--m) auto;padding:0}.passo h2{font-size:var(--h2,3.4rem);margin-bottom:12px}.passo p{font-size:1.15rem;max-width:32ch}
+#inicio.com3d canvas{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;animation:luz .5s}@keyframes luz{from{opacity:0}}
+.fio i{display:block;height:100%;background:var(--ouro);transform-origin:left;transform:scaleX(var(--p,0))}.viva .fio{display:block;position:absolute;z-index:3;left:var(--m);right:var(--m);bottom:calc(86px + env(safe-area-inset-bottom));height:2px;background:#ffffff2e;transition:opacity .3s}
+#topo .marca img{opacity:1}
+@media(min-width:900px){.capa{padding-top:78px}.sinal{padding:0 var(--m)}.sinal img{max-height:none}.capa .fala{display:grid;grid-template-columns:1fr auto;align-items:end;gap:0 60px;padding-bottom:44px}.capa .fala h1{grid-row:1/3}#inicio h1{font-size:var(--h1g,clamp(4.4rem,min(7.8vw,17vh),10rem))}.capa .fala p{font-size:1.2rem}.capa .botao{flex:none;padding:0 28px}
+.passo{display:grid;grid-template-columns:1fr 1.1fr;align-items:center}.passo img,.passo video{order:2}.viva .passo{display:block}.viva .passo img,.viva .passo video{inset:13% 4% auto auto;width:49%;height:77%}.viva .passo>div{inset:0 auto 0 var(--m);width:41%;display:flex;flex-direction:column;justify-content:center}.passo h2{font-size:var(--h2g,clamp(5rem,min(8.6vw,19vh),10rem));margin-bottom:22px}.passo p{font-size:1.45rem;max-width:28ch}.viva .fio{right:auto;width:28%;bottom:9vh}}
+@media(max-height:660px) and (max-width:899px){.tela{--f:41svh}#inicio h1{font-size:var(--h1p,2.9rem)}.capa{padding-top:62px}.capa .fala p{font-size:1rem;line-height:1.4;margin:8px 0 12px}.passo h2{font-size:var(--h2p,2.9rem)}.passo p{font-size:1.05rem}}
+@media(max-height:480px) and (max-width:899px){.viva .fio,.viva .passo p{display:none}}
+#detalhes figure{overflow:hidden}blockquote p span{transition:opacity .25s}.nota b{font-variant-numeric:tabular-nums}
+
+:root{--h2:min(14vw,3.9rem);--h2p:2.9rem;--h2g:clamp(4.6rem,min(7.4vw,17vh),9.4rem);--fundo:#0a0a0c}#inicio h1 small{margin-bottom:.22em}.capa .fala{background:linear-gradient(#0a0a0c00,#0a0a0c 40%);padding-top:40px!important}.capa .sinal{margin-bottom:-26px}
+#inicio h1 small{font-size:min(7.2vw,1.8rem)}#inicio h1 span{font-size:min(20vw,5.2rem)}
+@media(min-width:900px){#inicio h1 small{font-size:clamp(1.8rem,min(2.9vw,6vh),3.6rem)}#inicio h1 span{font-size:clamp(5rem,min(9.6vw,21vh),12.5rem)}}
+@media(max-height:660px) and (max-width:899px){#inicio h1 small{font-size:1.4rem}#inicio h1 span{font-size:3.7rem}}
 </style>
 </head>
 <body>
@@ -168,28 +190,16 @@ h1 small{font-size:clamp(2rem,min(4.2vw,7.5svh),5rem)}h1 span{font-size:clamp(8r
   <a class="botao" href="#marcar">Marcar</a>
 </header>
 <main>
-<section id="inicio">
-  <div class="teto" aria-hidden="true"></div>
-  <div class="hexas">
-    <div class="hx e"><div><img src="m/degrade.webp" alt="" width="1080" height="1920"></div></div>
-    <div class="hx c"><div><video muted loop playsinline autoplay preload="auto" poster="m/abertura.webp" src="m/abertura.mp4" aria-label="O poste da Big Boss a rodar e barbeiros a trabalhar"></video></div></div>
-    <div class="hx d"><div><img src="m/caracois.webp" alt="" width="1080" height="1920"></div></div>
-  </div>
-  <div class="fala">
-    <img class="logo" src="m/logo.svg" alt="Big Boss Barber Shop" width="440" height="540">
-    <h1><small>Muito mais que uma</small> <span><em>BAR</em>bearia</span></h1>
-    <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="liga" href="#servicos">Ver serviços</a></div>
-  </div>
-</section>
-<section id="favo" aria-label="Na cadeira">
-  <div class="tela"><div class="teto" aria-hidden="true"></div>
-    <article><div class="foto"><img src="m/capa.webp" alt="Cliente com a capa preta da Big Boss, de logótipo grande ao peito" style="object-position:50% 78%"></div><div class="dito"><h2>Veste a capa</h2><p>O logótipo ao peito e a cadeira só para ti.</p></div></article>
-    <article><div class="foto"><img src="m/degrade.webp" alt="Degradê e barba acabados, de perfil"></div><div class="dito"><h2>Degradê no ponto</h2><p>Linha limpa, da nuca à barba.</p></div></article>
-    <article><div class="foto"><video muted loop playsinline preload="none" poster="m/navalha.webp" data-src="m/navalha.mp4" aria-label="Barba feita à navalha, vista de cima"></video></div><div class="dito"><h2>Barba à navalha</h2><p>Cadeira para trás e mão firme.</p></div></article>
-    <article><div class="foto"><img src="m/caracois.webp" alt="Cabelo encaracolado com degradê nas laterais" style="object-position:50% 30%"></div><div class="dito"><h2>Caracóis também</h2><p>Volume em cima, laterais bem curtas.</p></div></article>
-    <svg class="neon" aria-hidden="true"><path/><path/></svg>
-  </div>
-</section>
+<section id="inicio"><div class="tela">
+  <div class="capa"><div class="sinal"><img src="m/palco.webp" alt="Logótipo da Big Boss Barber Shop em frente a um favo de luzes" fetchpriority="high"></div>
+    <div class="fala"><h1><small>Muito mais que uma</small> <span><em>BAR</em>bearia</span></h1><p>Corte e barba à navalha, debaixo das luzes hexagonais da casa.</p><div class="acoes"><a class="botao grande" href="#marcar">Marcar hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="botao grande vaz" href="#servicos">Ver serviços</a></div></div></div>
+    <article class="passo"><img src="m/capa.webp" alt="Cliente com a capa preta da Big Boss, de logótipo grande ao peito" loading="lazy" data-foco="0.5,0.78" style="object-position:50% 78%"><div><h2>Veste a capa</h2><p>O logótipo ao peito e a cadeira só para ti.</p></div></article>
+    <article class="passo"><img src="m/degrade.webp" alt="Degradê e barba acabados, de perfil" loading="lazy" data-foco="0.5,0.5" style="object-position:50% 50%"><div><h2>Degradê no ponto</h2><p>Linha limpa, da nuca à barba.</p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/navalha.webp" data-src="m/navalha.mp4" aria-label="Barba feita à navalha, vista de cima" data-foco="0.5,0.5" style="object-position:50% 50%"></video><div><h2>Barba à navalha</h2><p>Cadeira para trás e mão firme.</p></div></article>
+    <article class="passo"><img src="m/caracois.webp" alt="Cabelo encaracolado com degradê nas laterais" loading="lazy" data-foco="0.5,0.3" style="object-position:50% 30%"><div><h2>Caracóis também</h2><p>Volume em cima, laterais bem curtas.</p></div></article>
+  <canvas aria-hidden="true"></canvas><div class="fio" aria-hidden="true"><i></i></div>
+</div></section>
+
 <section id="servicos">
   <figure><video muted loop playsinline preload="none" poster="m/poste.webp" data-src="m/poste.mp4" aria-label="Poste de barbeiro a rodar junto à parede de tijolo"></video></figure>
   <div class="oficio"><h2>O que vai ser?</h2><ul class="lista"><li><a href="#marcar" data-servico="Corte"><span class="s-nome">Corte</span></a></li><li><a href="#marcar" data-servico="Barba à navalha"><span class="s-nome">Barba à navalha</span></a></li><li><a href="#marcar" data-servico="Corte e barba"><span class="s-nome">Corte e barba</span></a></li></ul><a class="liga" href="#marcar">Escolher dia e hora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
@@ -230,17 +240,27 @@ h1 small{font-size:clamp(2rem,min(4.2vw,7.5svh),5rem)}h1 span{font-size:clamp(8r
 </footer>
 <div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:+351916160440">Ligar</a></div>
 <script>window.D={"whatsapp": "351916160440", "horario": {"1": [9, 20], "2": [9, 23], "3": [9, 23], "4": [9, 23], "5": [9, 23], "6": [9, 23]}, "nome": "Big Boss Barber Shop"};
-/* favo: hexágonos acendem a partir do centro e trazem a cena seguinte */
-{const L=document.querySelector('#favo'),A=[...L.querySelectorAll('article')],N=L.querySelectorAll('.neon path'),n=A.length;
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){L.classList.add('viva');L.style.height=`${100+n*95}vh`;let G=[],k='';
-const grelha=(w,h)=>{G=[];const R=Math.max(w/3.1,h/5.4),dx=R*1.732,dy=R*1.5;let m=0;for(let j=-1,y=0;y<h+R;y+=dy,j++)for(let x=(j&1?dx/2:0);x<w+dx;x+=dx){const d=Math.hypot(x-w/2,y-h*.4);m=Math.max(m,d);G.push([x,y,d,R])}G.forEach(g=>g[2]/=m)};
-const hex=(x,y,r)=>{const a=r*.866,b=r/2;return`M${x.toFixed(1)} ${(y-r).toFixed(1)}l${a.toFixed(1)} ${b.toFixed(1)}v${r.toFixed(1)}l${(-a).toFixed(1)} ${b.toFixed(1)}l${(-a).toFixed(1)} ${(-b).toFixed(1)}v${(-r).toFixed(1)}z`};
-window.cenaExtra=()=>{const r=L.getBoundingClientRect(),h=innerHeight;if(r.top>h||r.bottom<-h)return;const f0=A[0].querySelector('.foto'),w=f0.offsetWidth,H=f0.offsetHeight;if(k!==w+'x'+H){k=w+'x'+H;grelha(w,H)}
-const q=Math.min(1,Math.max(0,-r.top/(r.height-h)))*n;let at=r.top<h*.45?0:-1,neon='';
-A.forEach((a,i)=>{if(!i)return;const t=Math.min(1,Math.max(0,(q-i+.34)/.6)),f=a.querySelector('.foto');let d='';
-if(t>0&&t<1)G.forEach(([x,y,z,R])=>{const s=Math.min(1,Math.max(0,(t-z*.55)/.45)),e=1-(1-s)*(1-s);if(s>0){d+=hex(x,y,R*e*1.02);if(s<1)neon+=hex(x,y,R*e)}});
-f.style.clipPath=t<=0?'polygon(0 0,0 0,0 0)':t<1?`path("${d||'M0 0'}")`:'none';if(t>.5)at=i});
-N.forEach(p=>p.setAttribute('d',neon));A.forEach((a,i)=>a.classList.toggle('on',i===at))}}}
+/* resto da página: imagens que se abrem, frases que acendem palavra a palavra, nota que conta */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const $=s=>[...document.querySelectorAll(s)],AB=$('#casa img,#casa video'),DE=$('#detalhes figure'),FR=$('blockquote p').map(p=>{const w=p.textContent.split(' ');p.textContent='';return{p,w:w.map((t,i)=>{const s=document.createElement('span');s.textContent=t;s.style.opacity=.2;p.append(s,i<w.length-1?' ':'');return s}),n:-1}}),NO=document.querySelector('.nota b'),ALVO=NO?parseFloat(NO.textContent.replace(',','.')):0;let conta=0;
+window.maisCena=(h,cl)=>{const s=t=>t*t*(3-2*t),T=(e,a,b)=>{const r=e.getBoundingClientRect();return r.top>h*1.3||r.bottom<-h*.3?-1:cl((h*a-r.top)/(h*(a-b)))};
+AB.forEach(e=>{const t=T(e.parentNode,1,.18);if(t<0)return;const k=s(t),i=1-k;e.style.clipPath=k<1?`inset(${(i*16).toFixed(2)}% ${(i*24).toFixed(2)}%)`:'';e.style.transform=k<1?`scale(${(1+i*.22).toFixed(4)})`:''});
+DE.forEach((f,n)=>{const m=f.firstElementChild,r=f.parentNode.getBoundingClientRect();if(r.top>h*1.3||r.bottom<-h*.3)return;const t=cl((h*(1-n*.07)-r.top)/(h*.62)),c=cl((h-r.top)/(h+r.height))-.5;f.style.clipPath=t<1?(n%2?`inset(0 0 ${((1-s(t))*100).toFixed(1)}% 0)`:`inset(${((1-s(t))*100).toFixed(1)}% 0 0 0)`):'';m.style.transform=`translate3d(0,${(c*(n%2?-9:9)).toFixed(2)}%,0) scale(1.12)`});
+FR.forEach(f=>{const t=T(f.p,.95,.5);if(t<0)return;const n=Math.ceil(t*f.w.length);if(n!==f.n){f.n=n;f.w.forEach((w,i)=>w.style.opacity=i<n?1:.2)}});
+if(NO&&!conta&&NO.getBoundingClientRect().top<h*.85){conta=1;const t0=performance.now(),v=()=>{const k=cl((performance.now()-t0)/1300),q=1-(1-k)**3;NO.textContent=(ALVO*q).toFixed(1).replace('.',',');k<1&&requestAnimationFrame(v)};v()}}}
+/* palco 3D: abertura + cenas presas ao ecrã. Sem 3D ficam as imagens. Configuração em PALCO (opcional) */
+{const O=window.PALCO||{},q=s=>document.querySelector(s),S=q('#inicio'),T=S.querySelector('.tela'),C=S.querySelector('canvas'),K=S.querySelector('.capa'),SI=S.querySelector('.sinal img'),PA=[...S.querySelectorAll('.passo')],FI=S.querySelector('.fio'),cl=v=>Math.min(1,Math.max(0,v)),N=PA.length,TOT=N+.35,calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calmo){S.classList.add('viva');S.style.height=TOT*(O.passo||88)+100+'vh';let alvo=0,at=-1,corre=0,pal=null,mx=0,my=0,ax=0,ay=0,ant=-2,ver=true,t0=0;const V=PA.map(p=>p.querySelector('video'));
+const sem3d=()=>{pal=null;C.style.display='none';S.classList.remove('com3d')};
+const pinta=u=>{const i=u<(pal?O.entra||.96:.55)?-1:Math.max(0,Math.min(N-1,Math.round(u)-1));if(i!==ant){ant=i;V.forEach((v,n)=>{if(!v)return;if(n===i&&ver){if(!v.src)v.src=v.dataset.src;const r=v.play();r&&r.catch(()=>{})}else v.pause()})}
+const J=O.janela&&pal?O.janela:9;PA.forEach((p,n)=>p.classList.toggle('on',n===i&&(Math.abs(u-1-n)<J||(n===N-1&&u>N-J))));
+K.style.setProperty('--k',cl(u*(O.capa||2.4)).toFixed(3));K.style.visibility=u>.6?'hidden':'';FI.style.setProperty('--p',cl((u-.6)/(N-.6)).toFixed(3));FI.style.opacity=u>.6?1:0;
+if(pal){const w=T.clientWidth,h=T.clientHeight,l=w>=900,s=SI.getBoundingClientRect(),t=T.getBoundingClientRect(),f=h<480?.36:h<660?.41:.5;pal.pinta(u,w,h,l?{x:w*.47,y:h*.13,w:w*.49,h:h*.77}:{x:w*.045,y:76,w:w*.91,h:h*f-30},{x:s.left-t.left,y:s.top-t.top,w:s.width,h:s.height},ax,ay,(performance.now()-t0)/1000)}};
+const gira=()=>{if(corre)return;corre=1;const f=()=>{const d=alvo-at;at=at<0||Math.abs(d)>2.5||Math.abs(d)<.0012?alvo:at+d*.16;ax+=(mx-ax)*.07;ay+=(my-ay)*.07;try{pinta(at)}catch(e){console.warn(e);sem3d()}if(ver&&(at!==alvo||Math.abs(mx-ax)+Math.abs(my-ay)>.004||(pal&&(pal.vivo||(ant>=0&&V[ant]&&!V[ant].paused)))))requestAnimationFrame(f);else corre=0};requestAnimationFrame(f)};
+if(matchMedia('(hover:hover)').matches)S.addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1;gira()});
+new IntersectionObserver(l=>{ver=l[l.length-1].isIntersecting;if(ver){ant=-2;gira()}else V.forEach(v=>v&&v.pause())}).observe(S);addEventListener('touchend',()=>{ant=-2;gira()},{once:true,passive:true});
+const n=navigator;if(!((n.deviceMemory&&n.deviceMemory<2)||(n.connection&&n.connection.saveData))){C.addEventListener('webglcontextlost',sem3d);const g=innerWidth>=900;import('./m/palco3d.js').then(m=>m.monta(C,PA.map((p,k)=>{const i=p.querySelector('img,video');return{src:(g&&i.dataset.g)||i.getAttribute('src')||i.getAttribute('poster'),video:V[k],foco:(i.dataset.foco||'.5,.5').split(',').map(Number)}}),()=>{at-=1e-4;gira()})).then(p=>{pal=p;t0=performance.now();S.classList.add('com3d');at-=1e-4;gira()}).catch(e=>{console.warn(e);sem3d()})}
+addEventListener('resize',()=>{at-=1e-4;gira()});
+window.cenaExtra=()=>{const r=S.getBoundingClientRect(),h=innerHeight;if(r.bottom>-h){const v=cl(-r.top/(r.height-h))*TOT;if(v!==alvo||at===-1){alvo=v;gira()}}window.maisCena&&maisCena(h,cl);window.cenaVelha&&cenaVelha()}}}
 (()=>{'use strict';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,largo=matchMedia('(min-width:900px)');
 /* sem zoom no telemóvel, sem prejudicar o scroll */
@@ -263,14 +283,15 @@ const mov=()=>{if(!pede)pede=requestAnimationFrame(quadro)};addEventListener('sc
 /* aberto agora, na hora de Lisboa (dia sem informação: undefined; fechado: null) */
 const cap=s=>s[0].toUpperCase()+s.slice(1);
 const agora=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Lisbon'})),H=D.horario,pares=h=>h?h.reduce((r,v,i)=>i%2?r:[...r,[v,h[i+1]]],[]):[],hm=v=>`${Math.floor(v)}:${v%1?'30':'00'}`;
-{const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
+if($('#estado')){const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
  const P=pares(h),ab=P.find(x=>t>=x[0]&&t<x[1]),px=P.find(x=>t<x[0]);
  if(ab){a='Aberto agora';b=`até às ${hm(ab[1])}`}
  else if(px){a=px===P[0]?'Abre hoje':'Reabre hoje';b=`às ${hm(px[0])}`}
  else if(h===undefined){a=cap(nm[d]);b='confirma o horário por telefone'}
  else{let k=1;while(!H[(d+k)%7])k++;const x=(d+k)%7;a='Fechado agora';b=`abre ${k===1?'amanhã':nm[x]} às ${hm(H[x][0])}`}
  $('#estado').textContent=a;$('#estado-txt').textContent=b;const l=$(`dl [data-dia="${d}"]`);l&&l.classList.add('hoje')}
-/* marcação */
+/* marcação (casas sem WhatsApp não têm formulário) */
+if(!$('#q-servico'))return;
 const S=$('#q-servico'),B=$('#q-barbeiro'),qd=$('#q-dia'),qh=$('#q-hora'),R=$('#resumo'),E=$('#enviar'),prem=new Set((D.premium||[]).map(p=>p[0]));let dia=null,hora=null;
 const n0=agora(),dias=[];for(let k=0;dias.length<10;k++){const x=new Date(n0);x.setDate(x.getDate()+k);dias.push(x)}
 const sem=x=>x.toLocaleDateString('pt-PT',{weekday:'short'}).replace('.',''),dm=x=>x.toLocaleDateString('pt-PT',{day:'numeric',month:'long'});

@@ -21,36 +21,21 @@
   <a class="botao" href="#marcar">Marcar</a>
 </header>
 <main>
-<section id="inicio">
-  <div class="palco">
-    <div class="painel lado" data-ritmo="-.10"><video muted loop playsinline preload="none" poster="m/toalha.webp" data-src="m/toalha.mp4" data-so="largo" aria-hidden="true"></video></div>
-    <div class="painel meio"><img src="m/cliente.webp" alt="Cliente com o corte acabado, em frente ao escudo dourado da casa" fetchpriority="high"></div>
-    <div class="painel lado" data-ritmo=".10"><video muted loop playsinline preload="none" poster="m/tesoura.webp" data-src="m/tesoura.mp4" data-so="largo" aria-hidden="true"></video></div>
-  </div>
-  <div class="fala">
-    <h1><span>Para homens</span> <span>exigentes.</span></h1>
-    <div class="fala-pe">
-      <p>Corte, barboterapia e cuidado do rosto na Exclusive Barbershop Prime, em Oeiras.</p>
-      <div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="liga" href="#servicos">Ver preços</a></div>
-    </div>
-  </div>
-</section>
+<section id="inicio"><div class="tela">
+  <div class="capa"><div class="sinal"><img src="m/palco.webp" alt="Escudo da Exclusive Barbershop Prime em ouro" fetchpriority="high"></div>
+    <div class="fala"><h1><span>Para homens</span> <span>exigentes.</span></h1><p>Corte, barboterapia e cuidado do rosto na Exclusive Barbershop Prime, em Oeiras.</p><div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="botao grande vaz" href="#servicos">Ver preços</a></div></div></div>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/pente.webp" data-src="m/pente.mp4" aria-label="Corte ao pente, de perfil" data-foco="0.5,0.4" style="object-position:50% 40%"></video><div><h2>O corte</h2><p><b>desde 20 €</b>À máquina, com pente único, desde 15 €.</p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/toalha.webp" data-src="m/toalha.mp4" aria-label="Toalha quente no rosto, em frente ao escudo dourado" data-foco="0.5,0.4" style="object-position:50% 40%"></video><div><h2>Barboterapia</h2><p><b>desde 17 €</b>Com toalha quente, sem pressa.</p></div></article>
+    <article class="passo"><img src="m/barba.webp" alt="Contorno da barba feito à máquina" loading="lazy" data-foco="0.5,0.4" style="object-position:50% 40%"><div><h2>Contornos</h2><p><b>desde 8 €</b>Linha limpa na barba e no cabelo.</p></div></article>
+    <article class="passo"><img src="m/caracois.webp" alt="Caracóis com degradê e barba cheia" loading="lazy" data-foco="0.5,0.22" style="object-position:50% 22%"><div><h2>Corte e barboterapia</h2><p><b>desde 30 €</b>Os dois na mesma visita.</p></div></article>
+  <canvas aria-hidden="true"></canvas><div class="fio" aria-hidden="true"><i></i></div>
+</div></section>
 
 <div id="factos">
   <a href="#opinioes"><b>5,0</b><span>no Google, com 209 avaliações</span></a>
   <a href="#visita"><b id="estado">Aberto</b><span id="estado-txt">de segunda a sábado</span></a>
   <a href="#visita"><b>Oeiras</b><span>{{MORADA}}</span></a>
 </div>
-
-<section id="ritual" aria-label="Como é uma visita">
-  <div class="cena">
-    <article class="passo on"><video muted loop playsinline preload="none" poster="m/pente.webp" data-src="m/pente.mp4" aria-label="Corte ao pente, de perfil"></video><div><h2>O corte</h2><p><b>desde 20 €</b>À máquina, com pente único, desde 15 €.</p></div></article>
-    <article class="passo"><video muted loop playsinline preload="none" poster="m/toalha.webp" data-src="m/toalha.mp4" aria-label="Toalha quente no rosto, em frente ao escudo dourado"></video><div><h2>Barboterapia</h2><p><b>desde 17 €</b>Com toalha quente, sem pressa.</p></div></article>
-    <article class="passo"><img src="m/barba.webp" alt="Contorno da barba feito à máquina" loading="lazy" style="object-position:50% 40%"><div><h2>Contornos</h2><p><b>desde 8 €</b>Linha limpa na barba e no cabelo.</p></div></article>
-    <article class="passo"><img src="m/caracois.webp" alt="Caracóis com degradê e barba cheia" loading="lazy" style="object-position:50% 22%"><div><h2>Corte e barboterapia</h2><p><b>desde 30 €</b>Os dois na mesma visita.</p></div></article>
-    <div class="fio" aria-hidden="true"><i></i></div>
-  </div>
-</section>
 
 <section id="escudo" aria-label="A casa por dentro"><div class="tela">
   <div class="quadro"><video muted loop playsinline preload="none" poster="m/sala.webp" data-src="m/sala.mp4" aria-label="A sala, do escudo na parede ao sofá Chesterfield"></video>

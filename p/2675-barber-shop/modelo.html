@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>{{TITULO}}</title>
+<meta name="description" content="{{DESCRICAO}}">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#080808">
+<meta property="og:title" content="{{TITULO}}">
+<meta property="og:description" content="{{DESCRICAO}}">
+<meta property="og:image" content="https://hctoliv.github.io/previaja/p/2675-barber-shop/m/og.jpg">
+<link rel="icon" href="m/logo.svg" type="image/svg+xml">
+<link rel="preload" href="m/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header id="topo">
+  <a href="#inicio" class="marca" aria-label="{{NOME}}, início"><img src="m/logo.svg" alt="" width="52" height="55"></a>
+  <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#casa">A casa</a><a href="#opinioes">Opiniões</a><a href="#visita">Visita</a></nav>
+  <a class="botao" href="#marcar">Marcar</a>
+</header>
+<main>
+<section id="inicio"><div class="tela">
+  <div class="capa"><div class="sinal"><img src="m/palco.webp" alt="Número 2675 dourado, o logótipo da barbearia" fetchpriority="high"></div>
+    <div class="fala"><h1><span>Casa nova.</span> <span>O mesmo legado.</span></h1><p>Corte, barba, cor e tatuagem em Odivelas, todos os dias da semana.</p><div class="acoes"><a class="botao grande" href="#marcar">Marcar hora {{SETA}}</a><a class="botao grande vaz" href="#servicos">Ver serviços</a></div></div></div>
+    <article class="passo"><img src="m/montra-alta.webp" alt="Montra da 2675 com o logótipo dourado no vidro" loading="lazy" data-foco="0.5,0.5" style="object-position:50% 50%"><div><h2>Entra</h2><p>O número dourado na montra diz que chegaste.</p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/cadeira-v.webp" data-src="m/cadeira-v.mp4" aria-label="Barbeiro a trabalhar na cadeira preta e dourada" data-foco="0.5,0.5" style="object-position:50% 50%"></video><div><h2>Senta-te</h2><p>Cadeira preta e dourada, espelho de luz à frente.</p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/perfil-v.webp" data-src="m/perfil-v.mp4" aria-label="Corte penteado para trás, de perfil" data-foco="0.5,0.4" style="object-position:50% 40%"></video><div><h2>Corte</h2><p>À tesoura ou à máquina, com o acabamento certo.</p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/barba-v.webp" data-src="m/barba-v2.mp4" aria-label="Contorno da barba junto à montra com o número 2675" data-foco="0.5,0.45" style="object-position:50% 45%"></video><div><h2>Barba</h2><p>Contorno desenhado ao pormenor.</p></div></article>
+    <article class="passo"><video data-cena muted loop playsinline preload="none" poster="m/degrade-v.webp" data-src="m/degrade-v.mp4" aria-label="Degradê com barba, de perfil" data-foco="0.5,0.4" style="object-position:50% 40%"></video><div><h2>Sai assim</h2><p>Degradê e barba acabados de fazer.</p></div></article>
+  <canvas aria-hidden="true"></canvas><div class="fio" aria-hidden="true"><i></i></div>
+</div></section>
+
+<section id="servicos">
+  <div class="cab"><h2>O que fazemos</h2><p>Escolhe um serviço para o levar para a marcação.</p></div>
+  <ul class="lista">{{GRUPOS}}</ul>
+</section>
+<section id="casa">
+  <img src="m/sala.webp" alt="Sala da 2675 com molduras de luz no teto e chão preto espelhado" loading="lazy">
+  <div><h2>Preto, dourado e luz</h2><p>Cadeiras à antiga com o 2675 gravado no apoio dos pés, espelhos de corpo inteiro e um sofá ao centro para quem espera.</p></div>
+</section>
+<section id="opinioes">
+  <div class="nota"><b>4,8</b><p>491 avaliações no Google</p><a class="liga" href="https://www.google.com/maps/search/?api=1&amp;query=2675+Barber+Shop+Odivelas" target="_blank" rel="noopener">Ler no Google {{SETA}}</a></div>
+  <div class="frases">
+    <blockquote><p>Já corto o cabelo aqui há alguns anos e saio sempre satisfeito com o resultado.</p><cite>Tiago Lopes</cite></blockquote>
+    <blockquote><p>Profissionalismo, atenção aos detalhes e um ambiente super acolhedor.</p><cite>Maiko Barreto Barboza</cite></blockquote>
+    <blockquote><p>Sempre 5 estrelas.</p><cite>Bruno Ginja</cite></blockquote>
+  </div>
+</section>
+<section id="marcar">
+  <div class="cab"><h2>Marca a tua hora</h2><p>Escolhe aqui e envia o pedido por WhatsApp. A hora fica marcada quando a barbearia responder.</p></div>
+  <form id="pedido">
+    <label>Serviço<select id="q-servico">{{OPCOES}}</select></label>
+    <fieldset><legend>Dia</legend><div class="fila" id="q-dia"></div></fieldset>
+    <fieldset><legend>Hora preferida</legend><div class="fila" id="q-hora"></div></fieldset>
+    <div class="fecho"><p id="resumo" aria-live="polite">Diz-nos o serviço, o dia e a hora que preferes.</p>
+    <a class="botao grande" id="enviar" href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">Enviar por WhatsApp {{SETA}}</a></div>
+  </form>
+</section>
+<section id="visita">
+  <div class="info">
+    <p class="agora"><b id="estado">Aberta todos os dias</b> <span id="estado-txt"></span></p>
+    <h2>{{MORADA}}</h2>
+    <p class="local">{{LOCAL}}</p>
+    <div class="acoes"><a class="botao grande" href="https://www.google.com/maps/dir/?api=1&amp;destination=2675+Barber+Shop,+Odivelas" target="_blank" rel="noopener">Como chegar {{SETA}}</a><a class="liga" href="tel:{{TEL}}">{{TELEFONE}}</a></div>
+    <dl>{{HORARIO}}</dl>
+  </div>
+  <div class="foto"><div><img src="m/costas.webp" alt="Barbeiro a trabalhar em frente ao espelho iluminado" loading="lazy"></div></div>
+</section>
+</main>
+<footer>
+  <img src="m/logo.svg" alt="2675 Barber Shop" width="2302" height="2452" loading="lazy">
+  <nav aria-label="Contactos"><a href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener">WhatsApp</a><a href="tel:{{TEL}}">Telefone</a></nav>
+  <small>Proposta de site, sem vínculo com a barbearia. Este não é o site oficial. Fotografias, vídeos e logótipo da 2675 Barber Shop.</small>
+</footer>
+<div id="barra"><a class="botao grande" href="#marcar">Marcar hora</a><a class="botao grande vaz" href="tel:{{TEL}}">Ligar</a></div>
+<script>window.D={{DADOS}};
+{{JS}}</script>
+</body>
+</html>

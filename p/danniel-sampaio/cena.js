@@ -1,19 +1,21 @@
-/* chapa ondulada: cada onda aperta um pedaço da imagem, como vidro canelado, e traz a cena seguinte */
-{const L=document.querySelector('#chapa'),T=L.querySelector('.tela'),A=[...L.querySelectorAll('article')],M=A.map(a=>a.querySelector('img,video')),K=L.querySelector('canvas'),g=K.getContext('2d'),n=A.length;
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){L.classList.add('viva');
-const P=M.map(m=>{if(m.tagName!=='VIDEO')return m;const i=new Image;i.src=m.poster;return i});
-const src=i=>{const m=M[i];if(m.tagName==='VIDEO'&&m.readyState>1&&m.currentTime>0)return[m,m.videoWidth,m.videoHeight];const p=P[i];return p.complete&&p.naturalWidth?[p,p.naturalWidth,p.naturalHeight]:null};
-/* brilho de uma onda, desenhado uma vez */
-const B=document.createElement('canvas');B.width=64;B.height=1;{const b=B.getContext('2d'),q=b.createLinearGradient(0,0,64,0);[[0,'#000c'],[.22,'#0006'],[.46,'#ffffff40'],[.56,'#ffffff1c'],[.8,'#0007'],[1,'#000d']].forEach(s=>q.addColorStop(...s));b.fillStyle=q;b.fillRect(0,0,64,1)}
-let raf=0,at=-2,ini=performance.now();const ease=t=>t*t*(3-2*t);
-const pinta=()=>{raf=0;const r=L.getBoundingClientRect(),h=innerHeight;if(r.top>h||r.bottom<0)return;const w=T.clientWidth,H=T.clientHeight,largo=w>=900,d=Math.min(largo?1.5:2,devicePixelRatio||1),W=Math.round(w*d),Z=Math.round(H*d);if(K.width!==W||K.height!==Z){K.width=W;K.height=Z}
-/* no telemóvel a imagem ocupa a parte de cima e o texto fica em fundo liso */
-const zi=largo?Z:Math.round(Z*.68);if(!largo){g.globalAlpha=1;g.fillStyle='#0d0f10';g.fillRect(0,zi,W,Z-zi)}
-const q=Math.min(1,Math.max(0,-r.top/(r.height-h)))*(n-.5),i=Math.min(n-1,Math.floor(q)),t=i<n-1?Math.min(1,Math.max(0,(q-i-.42)/.58)):0,entra=Math.max(0,1-(performance.now()-ini)/1300);
-const N=largo?Math.round(w/38):Math.round(w/26),fw=W/N,x0=largo?Math.round(N*.5):0,x1=largo?Math.round(N*.955):N,pw=(x1-x0)*fw;
-for(let k=0;k<N;k++){const fora=k<x0||k>=x1,z=k/(N-1),l=Math.min(1,Math.max(0,(t*1.7-z*.7))),s=src(l<.5?i:i+1)||src(i);if(!s)continue;const[m,mw,mh]=s,esc=Math.max(pw/mw,zi/mh),sh=zi/esc,sy=(mh-sh)*.32,vis=pw/esc,sx=(mw-vis)/2;
-const e0=Math.max(0,Math.min(1,entra*1.6-z*.6)),a=fora?1:Math.max(Math.sin(Math.PI*l),ease(e0)),u=fora?(k+.5)/N:(k+.5-x0)/(x1-x0),larg=Math.min(vis,fw/esc*(1+a*(largo?7:6))),c=Math.min(sx+vis-larg/2,Math.max(sx+larg/2,sx+u*vis)),X=Math.floor(k*fw),Y=Math.ceil((k+1)*fw)-X;
-g.globalAlpha=1;g.drawImage(m,c-larg/2,sy,larg,sh,X,0,Y,zi);if(a>.01){g.globalAlpha=a*(fora?.9:.8);g.drawImage(B,0,0,64,1,X,0,Y,zi)}if(fora){g.globalAlpha=.88;g.fillStyle='#0d0f10';g.fillRect(X,0,Y,Z)}}
-g.globalAlpha=1;const novo=t<.3?i:t>.7?i+1:-1;if(novo!==at){at=novo;A.forEach((e,j)=>e.classList.toggle('on',j===at))}
-raf=requestAnimationFrame(pinta)};
-window.cenaExtra=()=>{if(!raf)raf=requestAnimationFrame(pinta)};A[0].classList.add('on')}}
+/* resto da página: imagens que se abrem, frases que acendem palavra a palavra, nota que conta */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const $=s=>[...document.querySelectorAll(s)],AB=$('#casa img,#casa video'),DE=$('#detalhes figure'),FR=$('blockquote p').map(p=>{const w=p.textContent.split(' ');p.textContent='';return{p,w:w.map((t,i)=>{const s=document.createElement('span');s.textContent=t;s.style.opacity=.2;p.append(s,i<w.length-1?' ':'');return s}),n:-1}}),NO=document.querySelector('.nota b'),ALVO=NO?parseFloat(NO.textContent.replace(',','.')):0;let conta=0;
+window.maisCena=(h,cl)=>{const s=t=>t*t*(3-2*t),T=(e,a,b)=>{const r=e.getBoundingClientRect();return r.top>h*1.3||r.bottom<-h*.3?-1:cl((h*a-r.top)/(h*(a-b)))};
+AB.forEach(e=>{const t=T(e.parentNode,1,.18);if(t<0)return;const k=s(t),i=1-k;e.style.clipPath=k<1?`inset(${(i*16).toFixed(2)}% ${(i*24).toFixed(2)}%)`:'';e.style.transform=k<1?`scale(${(1+i*.22).toFixed(4)})`:''});
+DE.forEach((f,n)=>{const m=f.firstElementChild,r=f.parentNode.getBoundingClientRect();if(r.top>h*1.3||r.bottom<-h*.3)return;const t=cl((h*(1-n*.07)-r.top)/(h*.62)),c=cl((h-r.top)/(h+r.height))-.5;f.style.clipPath=t<1?(n%2?`inset(0 0 ${((1-s(t))*100).toFixed(1)}% 0)`:`inset(${((1-s(t))*100).toFixed(1)}% 0 0 0)`):'';m.style.transform=`translate3d(0,${(c*(n%2?-9:9)).toFixed(2)}%,0) scale(1.12)`});
+FR.forEach(f=>{const t=T(f.p,.95,.5);if(t<0)return;const n=Math.ceil(t*f.w.length);if(n!==f.n){f.n=n;f.w.forEach((w,i)=>w.style.opacity=i<n?1:.2)}});
+if(NO&&!conta&&NO.getBoundingClientRect().top<h*.85){conta=1;const t0=performance.now(),v=()=>{const k=cl((performance.now()-t0)/1300),q=1-(1-k)**3;NO.textContent=(ALVO*q).toFixed(1).replace('.',',');k<1&&requestAnimationFrame(v)};v()}}}
+/* palco 3D: abertura + cenas presas ao ecrã. Sem 3D ficam as imagens. Configuração em PALCO (opcional) */
+{const O=window.PALCO||{},q=s=>document.querySelector(s),S=q('#inicio'),T=S.querySelector('.tela'),C=S.querySelector('canvas'),K=S.querySelector('.capa'),SI=S.querySelector('.sinal img'),PA=[...S.querySelectorAll('.passo')],FI=S.querySelector('.fio'),cl=v=>Math.min(1,Math.max(0,v)),N=PA.length,TOT=N+.35,calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calmo){S.classList.add('viva');S.style.height=TOT*(O.passo||88)+100+'vh';let alvo=0,at=-1,corre=0,pal=null,mx=0,my=0,ax=0,ay=0,ant=-2,ver=true,t0=0;const V=PA.map(p=>p.querySelector('video'));
+const sem3d=()=>{pal=null;C.style.display='none';S.classList.remove('com3d')};
+const pinta=u=>{const i=u<(pal?O.entra||.96:.55)?-1:Math.max(0,Math.min(N-1,Math.round(u)-1));if(i!==ant){ant=i;V.forEach((v,n)=>{if(!v)return;if(n===i&&ver){if(!v.src)v.src=v.dataset.src;const r=v.play();r&&r.catch(()=>{})}else v.pause()})}
+const J=O.janela&&pal?O.janela:9;PA.forEach((p,n)=>p.classList.toggle('on',n===i&&(Math.abs(u-1-n)<J||(n===N-1&&u>N-J))));
+K.style.setProperty('--k',cl(u*(O.capa||2.4)).toFixed(3));K.style.visibility=u>.6?'hidden':'';FI.style.setProperty('--p',cl((u-.6)/(N-.6)).toFixed(3));FI.style.opacity=u>.6?1:0;
+if(pal){const w=T.clientWidth,h=T.clientHeight,l=w>=900,s=SI.getBoundingClientRect(),t=T.getBoundingClientRect(),f=h<480?.36:h<660?.41:.5;pal.pinta(u,w,h,l?{x:w*.47,y:h*.13,w:w*.49,h:h*.77}:{x:w*.045,y:76,w:w*.91,h:h*f-30},{x:s.left-t.left,y:s.top-t.top,w:s.width,h:s.height},ax,ay,(performance.now()-t0)/1000)}};
+const gira=()=>{if(corre)return;corre=1;const f=()=>{const d=alvo-at;at=at<0||Math.abs(d)>2.5||Math.abs(d)<.0012?alvo:at+d*.16;ax+=(mx-ax)*.07;ay+=(my-ay)*.07;try{pinta(at)}catch(e){console.warn(e);sem3d()}if(ver&&(at!==alvo||Math.abs(mx-ax)+Math.abs(my-ay)>.004||(pal&&(pal.vivo||(ant>=0&&V[ant]&&!V[ant].paused)))))requestAnimationFrame(f);else corre=0};requestAnimationFrame(f)};
+if(matchMedia('(hover:hover)').matches)S.addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1;gira()});
+new IntersectionObserver(l=>{ver=l[l.length-1].isIntersecting;if(ver){ant=-2;gira()}else V.forEach(v=>v&&v.pause())}).observe(S);addEventListener('touchend',()=>{ant=-2;gira()},{once:true,passive:true});
+const n=navigator;if(!((n.deviceMemory&&n.deviceMemory<2)||(n.connection&&n.connection.saveData))){C.addEventListener('webglcontextlost',sem3d);const g=innerWidth>=900;import('./m/palco3d.js').then(m=>m.monta(C,PA.map((p,k)=>{const i=p.querySelector('img,video');return{src:(g&&i.dataset.g)||i.getAttribute('src')||i.getAttribute('poster'),video:V[k],foco:(i.dataset.foco||'.5,.5').split(',').map(Number)}}),()=>{at-=1e-4;gira()})).then(p=>{pal=p;t0=performance.now();S.classList.add('com3d');at-=1e-4;gira()}).catch(e=>{console.warn(e);sem3d()})}
+addEventListener('resize',()=>{at-=1e-4;gira()});
+window.cenaExtra=()=>{const r=S.getBoundingClientRect(),h=innerHeight;if(r.bottom>-h){const v=cl(-r.top/(r.height-h))*TOT;if(v!==alvo||at===-1){alvo=v;gira()}}window.maisCena&&maisCena(h,cl);window.cenaVelha&&cenaVelha()}}}
