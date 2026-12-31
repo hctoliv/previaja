@@ -20,7 +20,7 @@ const mov=()=>{if(!pede)pede=requestAnimationFrame(quadro)};addEventListener('sc
 /* aberto agora, na hora de Lisboa (dia sem informação: undefined; fechado: null) */
 const cap=s=>s[0].toUpperCase()+s.slice(1);
 const agora=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Lisbon'})),H=D.horario,pares=h=>h?h.reduce((r,v,i)=>i%2?r:[...r,[v,h[i+1]]],[]):[],hm=v=>`${Math.floor(v)}:${v%1?'30':'00'}`;
-{const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
+if($('#estado')){const n=agora(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d],nm=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];let a,b;
  const P=pares(h),ab=P.find(x=>t>=x[0]&&t<x[1]),px=P.find(x=>t<x[0]);
  if(ab){a='Aberto agora';b=`até às ${hm(ab[1])}`}
  else if(px){a=px===P[0]?'Abre hoje':'Reabre hoje';b=`às ${hm(px[0])}`}
