@@ -187,3 +187,4 @@ h1{font-size:clamp(4.6rem,min(8.6vw,20vh),11rem)}.fala-pe{flex:none;margin:0 0 1
 #equipa::after{display:none}#equipa img{height:min(94vh,64vw)}#equipa div.nomes{position:static;padding:var(--ar) var(--m) 0;display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:start}#equipa ul{margin:0}#equipa li{transition:padding .3s,color .3s}#equipa li:hover{padding-left:24px;color:var(--ouro2)}}
 @media(prefers-reduced-motion:reduce){.hist li{opacity:1}}
 @media(max-height:660px) and (max-width:899px){.tela{--f:41svh}#inicio h1{font-size:2.9rem}.capa{padding-top:62px}.fala-pe{margin-top:10px}.fala-pe p{font-size:1rem;line-height:1.4;margin-bottom:12px}.viva .passo h2{font-size:2.9rem}.viva .passo p{font-size:1.05rem}}
+@media(max-height:480px) and (max-width:899px){.viva .fio,.viva .passo p{display:none}}
